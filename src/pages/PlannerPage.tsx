@@ -63,7 +63,7 @@ export const PlannerPage: React.FC = () => {
     if (timerSec < 60) return;
     const mins = Math.round(timerSec / 60);
     await db.studySessions.add({
-      subject: days.find((d) => d.day === activeDay)?.phase ?? 'General Study',
+      subject: effectiveDays.find((d) => d.day === activeDay)?.phase ?? 'General Study',
       durationMinutes: mins,
       date: new Date().toISOString().slice(0, 10),
       timestamp: Date.now(),
@@ -87,16 +87,88 @@ export const PlannerPage: React.FC = () => {
     }
   };
 
-  const adaptive = useMemo(() => {
+  const remainingDays = useMemo(() => {
     const targetDate = examCfg.preparation_target_date || examCfg.exam_date || '2027-04-24';
     const cd = computeExamCountdown(targetDate, null, Date.now());
-    const remainingDays = cd ? cd.days : 0;
+    return cd ? cd.days : 0;
+  }, [examCfg]);
+
+  // Dynamically extend the 90-day base study plan up to remainingDays (e.g., D91..D114)
+  // so the planner always covers the full countdown to the exam date.
+  const effectiveDays = useMemo<StudyDay[]>(() => {
+    if (days.length === 0) return [];
+    const totalNeeded = Math.max(days.length, remainingDays);
+    if (totalNeeded <= days.length) return days;
+    const extras: StudyDay[] = [];
+    const rotation = [
+      {
+        phase: 'Full-Length Mock Test & Error Analysis',
+        track: 'Mock & Review',
+        tasks: [
+          { title: 'Attempt 1 Full-Length Mock Test (CBT or Full Paper Mode)', category: 'Mock Test', route: '/mocks', share: 0.4 },
+          { title: 'Review every wrong & skipped question inside Mistake Notebook', category: 'Revision', route: '/revision', share: 0.35 },
+          { title: 'Revise weak Grammar/Literature rules & vocab cards', category: 'Study', route: '/vocabulary', share: 0.25 },
+        ],
+      },
+      {
+        phase: 'Official PYQ Timed Practice & Trends',
+        track: 'PYQ Mastery',
+        tasks: [
+          { title: 'Solve 1 Official BPSC PYQ Paper in Timed Exam Mode', category: 'PYQ', route: '/pyq', share: 0.4 },
+          { title: 'Check high-weightage topics on PYQ Exam Trends', category: 'Strategy', route: '/pyq-trends', share: 0.2 },
+          { title: 'Build a 50-Q Custom Test on Incorrect / Unattempted items', category: 'Practice', route: '/custom-test', share: 0.4 },
+        ],
+      },
+      {
+        phase: 'NCERT & Bihar SCERT Rapid Revision',
+        track: 'Textbook Revision',
+        tasks: [
+          { title: 'Quick-Revise 4–5 NCERT / Bihar SCERT textbook chapters', category: 'Textbooks', route: '/textbooks', share: 0.45 },
+          { title: 'Practise chapter-wise MCQs & verify Hindi summaries', category: 'Practice', route: '/topic-practice', share: 0.35 },
+          { title: 'Revise daily Current Affairs & Bihar Special notes', category: 'Current Affairs', route: '/current-affairs', share: 0.2 },
+        ],
+      },
+      {
+        phase: 'Grammar, Literature & Speed Revision',
+        track: 'Final Revision',
+        tasks: [
+          { title: 'Quick Revision mode on Grammar Rules & Common Traps', category: 'Grammar', route: '/study/grammar', share: 0.35 },
+          { title: 'Revise English Literature timeline, authors & literary terms', category: 'Literature', route: '/study/literature', share: 0.35 },
+          { title: '50-Q mixed speed drill in Book Mode (Instant Feedback)', category: 'Practice', route: '/topic-practice', share: 0.3 },
+        ],
+      },
+    ];
+    for (let d = days.length + 1; d <= totalNeeded; d++) {
+      const slot = rotation[(d - days.length - 1) % rotation.length];
+      extras.push({
+        day: d,
+        week: Math.ceil(d / 7),
+        phase: slot.phase,
+        track: slot.track,
+        plannedHours: dailyHours,
+        vocabTarget: 25,
+        mcqTarget: 100,
+        quizId: `daily-${String(((d - 1) % 90) + 1).padStart(2, '0')}`,
+        tasks: slot.tasks.map((t, i) => ({
+          id: `ext-d${d}-t${i + 1}`,
+          title: t.title,
+          category: t.category,
+          route: t.route,
+          hours: Number((dailyHours * t.share).toFixed(1)),
+        })),
+      });
+    }
+    return [...days, ...extras];
+  }, [days, remainingDays, dailyHours]);
+
+  const adaptive = useMemo(() => {
+    const targetDate = examCfg.preparation_target_date || examCfg.exam_date || '2027-04-24';
     const availableHours = remainingDays * dailyHours;
 
     let totalTasks = 0;
     let completedTasks = 0;
     let remainingHours = 0;
-    for (const d of days) {
+    for (const d of effectiveDays) {
       for (const t of d.tasks) {
         totalTasks++;
         if (doneIds.has(t.id)) {
@@ -121,9 +193,9 @@ export const PlannerPage: React.FC = () => {
       shortfallHours,
       pctDone,
     };
-  }, [days, doneIds, dailyHours, examCfg]);
+  }, [effectiveDays, doneIds, dailyHours, remainingDays, examCfg]);
 
-  const cur = days.find((d) => d.day === activeDay);
+  const cur = effectiveDays.find((d) => d.day === activeDay);
   const fmt = (s: number) =>
     `${String(Math.floor(s / 3600)).padStart(2, '0')}:${String(Math.floor((s % 3600) / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 
@@ -214,7 +286,7 @@ export const PlannerPage: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <div className="card p-4 lg:col-span-1 max-h-[68vh] overflow-y-auto">
           <div className="grid grid-cols-5 gap-1.5">
-            {days.map((d) => {
+            {effectiveDays.map((d) => {
               const allDone = d.tasks.every((t) => doneIds.has(t.id));
               return (
                 <button
