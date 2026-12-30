@@ -17,6 +17,7 @@ const NAV_GROUPS = [
       { to: '/', label: 'Dashboard', icon: Home },
       { to: '/planner', label: 'Study Planner', icon: CalendarDays },
       { to: '/syllabus', label: 'Syllabus Explorer', icon: CheckSquare },
+      { to: '/tutorial', label: 'How to Use (Tutorial)', icon: HelpCircle },
     ],
   },
   {
@@ -71,6 +72,7 @@ const NAV_GROUPS = [
 
 const ADMIN_NAV_ITEMS = [
   { to: '/admin', label: 'Admin Dashboard', icon: ShieldCheck },
+  { to: '/admin?tab=users', label: 'Registered Users', icon: User },
   { to: '/admin?tab=exam-config', label: 'Exam Configuration', icon: CalendarDays },
   { to: '/admin?tab=questions', label: 'Question Bank', icon: FileQuestion },
   { to: '/admin?tab=mocks', label: 'Mock Test Manager', icon: Timer },

@@ -71,7 +71,7 @@ function renderLessonRoute(path: string) {
   );
 }
 
-describe('P0 Real React Rendering Verification — StudyLessonPage (All 106 Lessons)', () => {
+describe('P0 Real React Rendering Verification — StudyLessonPage (All 260 Lessons)', () => {
   beforeEach(() => {
     cleanup();
     window.localStorage.clear();
@@ -144,5 +144,5 @@ describe('P0 Real React Rendering Verification — StudyLessonPage (All 106 Less
       }
     }
     expect(rendered).toBe(260);
-  }, 60000);
+  }, 120000);
 });

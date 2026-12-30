@@ -9,6 +9,7 @@ import { contentService } from '../services/contentService';
 import { isSupabaseConfigured } from '../services/supabaseClient';
 import { checkCurrentUserRole } from '../services/syncEngine';
 import { AdminExamConfigPanel } from '../components/AdminExamConfigPanel';
+import { AdminUsersPanel } from '../components/AdminUsersPanel';
 import {
   parseJsonQuestions,
   parseStructuredTxtQuestions,
@@ -17,7 +18,7 @@ import {
   type BulkParseSummary,
 } from '../utils/bulkImportParser';
 
-type AdminTab = 'dashboard' | 'exam-config' | 'questions' | 'mocks' | 'import' | 'lessons' | 'ca' | 'logs';
+type AdminTab = 'dashboard' | 'users' | 'exam-config' | 'questions' | 'mocks' | 'import' | 'lessons' | 'ca' | 'logs';
 
 interface ImportErrorRow { row: number; reason: string; }
 
@@ -46,7 +47,7 @@ export const AdminPage: React.FC = () => {
 
   useEffect(() => {
     const t = searchParams.get('tab') as AdminTab | null;
-    if (t && ['dashboard', 'exam-config', 'questions', 'mocks', 'import', 'lessons', 'ca', 'logs'].includes(t)) {
+    if (t && ['dashboard', 'users', 'exam-config', 'questions', 'mocks', 'import', 'lessons', 'ca', 'logs'].includes(t)) {
       setTab(t);
     }
   }, [searchParams]);
@@ -258,6 +259,7 @@ export const AdminPage: React.FC = () => {
       <div className="flex flex-wrap gap-1.5">
         {([
           ['dashboard', 'Dashboard'],
+          ['users', 'Users'],
           ['exam-config', 'Exam Configuration'],
           ['questions', 'Add Question'],
           ['mocks', 'Mock Builder'],
@@ -269,6 +271,8 @@ export const AdminPage: React.FC = () => {
           <button key={id} onClick={() => setTab(id)} className={tab === id ? 'btn-primary py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}>{label}</button>
         ))}
       </div>
+
+      {tab === 'users' && <AdminUsersPanel />}
 
       {tab === 'exam-config' && <AdminExamConfigPanel />}
 

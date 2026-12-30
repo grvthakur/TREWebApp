@@ -33,6 +33,7 @@ import { ReferencesPage } from './pages/ReferencesPage';
 import { PYQTrendsPage } from './pages/PYQTrendsPage';
 import { MathematicsPage } from './pages/MathematicsPage';
 import { TextbookLibraryPage } from './pages/TextbookLibraryPage';
+import { TutorialPage } from './pages/TutorialPage';
 
 // Lazy-load Admin Portal so student browsers never even download the admin bundle
 const LazyAdminPage = React.lazy(() =>
@@ -204,6 +205,7 @@ export const App: React.FC = () => {
           <Route path="/pyq-trends" element={<PYQTrendsPage />} />
           <Route path="/mathematics" element={<MathematicsPage />} />
           <Route path="/textbooks" element={<TextbookLibraryPage />} />
+          <Route path="/tutorial" element={<TutorialPage />} />
           <Route path="/mocks" element={<MockTestsPage />} />
           <Route path="/mocks/:mockId" element={<MockExamPage />} />
           <Route path="/custom-test" element={<CustomTestPage />} />
