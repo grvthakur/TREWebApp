@@ -1,8 +1,10 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { BookOpen, CheckCircle2, ExternalLink, Filter, Layers, Search, Sparkles } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { BookMarked, BookOpen, CheckCircle2, ExternalLink, Filter, Layers, Search, Sparkles } from 'lucide-react';
 import { db } from '../storage/db';
 import { contentService } from '../services/contentService';
+import { ACADEMIC_REFERENCES, type ReferenceCategory } from '../data/textbookReferences';
+import { TextbookReferenceCard } from '../components/TextbookReferenceCard';
 
 interface MatrixChapter {
   board: string;
@@ -80,14 +82,25 @@ function sectionFromSourceFiles(sf: Record<string, number>): string {
 }
 
 export const TextbookLibraryPage: React.FC = () => {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const activeTab: 'library' | 'references' = searchParams.get('tab') === 'references' ? 'references' : 'library';
   const [data, setData] = useState<MatrixPayload | null>(null);
   const [board, setBoard] = useState<'ALL' | 'NCERT' | 'Bihar SCERT'>('ALL');
+  const [teachingLevel, setTeachingLevel] = useState<'ALL' | '6-8' | '9-10' | '11-12'>('ALL');
   const [schoolClass, setSchoolClass] = useState<string>('ALL');
+  const [refCat, setRefCat] = useState<'ALL' | ReferenceCategory>('ALL');
   const [search, setSearch] = useState('');
   const [showOverview, setShowOverview] = useState(false);
   const [completedLessons, setCompletedLessons] = useState<Set<string>>(new Set());
   const [attemptedByQid, setAttemptedByQid] = useState<Map<string, boolean>>(new Map());
   const [dynamicRoutes, setDynamicRoutes] = useState<Record<string, string>>({});
+
+  const switchTab = (next: 'library' | 'references') => {
+    const sp = new URLSearchParams(searchParams);
+    if (next === 'references') sp.set('tab', 'references');
+    else sp.delete('tab');
+    setSearchParams(sp, { replace: true });
+  };
 
   useEffect(() => {
     fetch('./data/textbook-chapter-matrix.json')
@@ -123,10 +136,26 @@ export const TextbookLibraryPage: React.FC = () => {
       if (!showOverview && ch.isSeriesOverview) return false;
       if (board !== 'ALL' && ch.board !== board) return false;
       if (schoolClass !== 'ALL' && ch.schoolClass !== schoolClass) return false;
+      if (teachingLevel !== 'ALL' && !(ch.teachingLevels || []).includes(teachingLevel)) return false;
       if (q && !(`${ch.textbook} ${ch.chapterTitle} ${ch.schoolClass} ${ch.board}`.toLowerCase().includes(q))) return false;
       return true;
     });
-  }, [data, board, schoolClass, search, showOverview]);
+  }, [data, board, schoolClass, teachingLevel, search, showOverview]);
+
+  const filteredRefs = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    return ACADEMIC_REFERENCES.filter((r) => {
+      if (teachingLevel !== 'ALL' && !r.levels.includes(teachingLevel)) return false;
+      if (refCat !== 'ALL' && r.category !== refCat) return false;
+      if (!q) return true;
+      return (
+        r.title.toLowerCase().includes(q) ||
+        r.keyChapters.toLowerCase().includes(q) ||
+        r.authority.toLowerCase().includes(q) ||
+        (r.author?.toLowerCase().includes(q) ?? false)
+      );
+    });
+  }, [teachingLevel, refCat, search]);
 
   const classOptions = useMemo(() => {
     if (!data) return [];
@@ -161,20 +190,53 @@ export const TextbookLibraryPage: React.FC = () => {
     <div className="space-y-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold">NCERT &amp; Bihar SCERT Digital Textbook Library</h1>
+          <h1 className="text-2xl font-bold">Unified Textbook Library</h1>
           <p className="text-xs text-muted mt-0.5">
-            Validated hierarchy: <b>Board &rarr; School Class &rarr; Textbook &rarr; Chapter &rarr; Study Notes &amp; Topic Practice</b>.
-            {data?.fixedBoardAssignments ? ` (${data.fixedBoardAssignments} board assignments & ${data.fixedClassAssignments} class labels corrected.)` : ''}
+            One place for <b>NCERT</b>, <b>Bihar SCERT</b> &amp; <b>Additional References</b> &middot; Board &rarr; Class &rarr; Textbook &rarr; Chapter.
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <Link to="/study/ncert-scert" className="btn-primary py-1.5 px-3 text-xs">
-            <BookOpen className="w-3.5 h-3.5" /> Open Textbook Notes
-          </Link>
           <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer" className="btn-ghost py-1.5 px-3 text-xs">
             NCERT Portal <ExternalLink className="w-3 h-3" />
           </a>
+          <a href="https://scert.bihar.gov.in/" target="_blank" rel="noopener noreferrer" className="btn-ghost py-1.5 px-3 text-xs">
+            Bihar SCERT Portal <ExternalLink className="w-3 h-3" />
+          </a>
         </div>
+      </div>
+
+      {/* Unified Primary / Secondary Tabs */}
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b pb-2" style={{ borderColor: 'var(--border)' }}>
+        <div className="flex flex-wrap gap-1.5">
+          <button
+            type="button"
+            onClick={() => { switchTab('library'); setBoard('NCERT'); setSchoolClass('ALL'); }}
+            className={activeTab === 'library' && board === 'NCERT' ? 'btn-primary py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}
+          >
+            <BookOpen className="w-3.5 h-3.5" /> NCERT
+          </button>
+          <button
+            type="button"
+            onClick={() => { switchTab('library'); setBoard('Bihar SCERT'); setSchoolClass('ALL'); }}
+            className={activeTab === 'library' && board === 'Bihar SCERT' ? 'btn-primary py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}
+          >
+            <BookOpen className="w-3.5 h-3.5" /> Bihar SCERT
+          </button>
+          <button
+            type="button"
+            onClick={() => { switchTab('library'); setBoard('ALL'); setSchoolClass('ALL'); }}
+            className={activeTab === 'library' && board === 'ALL' ? 'btn-primary py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}
+          >
+            All Textbooks ({data?.realChapterCount ?? 0})
+          </button>
+        </div>
+        <button
+          type="button"
+          onClick={() => switchTab('references')}
+          className={activeTab === 'references' ? 'btn-teal py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}
+        >
+          <BookMarked className="w-3.5 h-3.5" /> Additional References ({ACADEMIC_REFERENCES.length})
+        </button>
       </div>
 
       {/* Summary KPIs */}
@@ -203,20 +265,23 @@ export const TextbookLibraryPage: React.FC = () => {
 
       {/* Filter Bar */}
       <div className="card p-4 flex flex-wrap items-center gap-3">
-        <div className="flex flex-wrap gap-1.5">
-          {(['ALL', 'NCERT', 'Bihar SCERT'] as const).map((b) => (
-            <button
-              key={b}
-              onClick={() => { setBoard(b); setSchoolClass('ALL'); }}
-              className={board === b ? 'btn-primary py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}
-            >
-              {b === 'ALL' ? 'All Boards' : b}
-            </button>
-          ))}
-        </div>
-
         <div className="flex items-center gap-1.5">
           <Filter className="w-3.5 h-3.5 text-muted" />
+          <select
+            value={teachingLevel}
+            onChange={(e) => setTeachingLevel(e.target.value as 'ALL' | '6-8' | '9-10' | '11-12')}
+            className="rounded-lg border px-2.5 py-1.5 text-xs bg-transparent"
+            style={{ borderColor: 'var(--border)' }}
+            aria-label="Filter by target TRE teaching level"
+          >
+            <option value="ALL">All TRE Levels</option>
+            <option value="6-8">TRE 6–8</option>
+            <option value="9-10">TRE 9–10</option>
+            <option value="11-12">TRE 11–12</option>
+          </select>
+        </div>
+
+        {activeTab === 'library' ? (
           <select
             value={schoolClass}
             onChange={(e) => setSchoolClass(e.target.value)}
@@ -227,7 +292,21 @@ export const TextbookLibraryPage: React.FC = () => {
             <option value="ALL">All Classes (6–12)</option>
             {classOptions.map((c) => <option key={c} value={c}>{c}</option>)}
           </select>
-        </div>
+        ) : (
+          <select
+            value={refCat}
+            onChange={(e) => setRefCat(e.target.value as 'ALL' | ReferenceCategory)}
+            className="rounded-lg border px-2.5 py-1.5 text-xs bg-transparent"
+            style={{ borderColor: 'var(--border)' }}
+            aria-label="Filter references by source type"
+          >
+            <option value="ALL">All Sources</option>
+            <option value="official">Official BPSC</option>
+            <option value="literature">Public-Domain Lit</option>
+            <option value="ncert">NCERT Guides</option>
+            <option value="scert">Bihar SCERT Guides</option>
+          </select>
+        )}
 
         <div className="relative flex-1 min-w-[200px]">
           <Search className="w-3.5 h-3.5 text-muted absolute left-2.5 top-1/2 -translate-y-1/2" />
@@ -235,19 +314,37 @@ export const TextbookLibraryPage: React.FC = () => {
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            placeholder="Search textbook or chapter title..."
+            placeholder={activeTab === 'library' ? 'Search textbook or chapter title...' : 'Search reference, author, or portal...'}
             className="w-full rounded-lg border pl-8 pr-3 py-1.5 text-xs bg-transparent"
             style={{ borderColor: 'var(--border)' }}
           />
         </div>
 
-        <label className="inline-flex items-center gap-1.5 text-xs text-muted cursor-pointer">
-          <input type="checkbox" checked={showOverview} onChange={(e) => setShowOverview(e.target.checked)} />
-          Show series overviews
-        </label>
+        {activeTab === 'library' && (
+          <label className="inline-flex items-center gap-1.5 text-xs text-muted cursor-pointer">
+            <input type="checkbox" checked={showOverview} onChange={(e) => setShowOverview(e.target.checked)} />
+            Show series overviews
+          </label>
+        )}
       </div>
 
-      {/* Directly Visible Textbook & Chapter Cards */}
+      {activeTab === 'references' ? (
+        <div className="space-y-4">
+          <p className="text-xs text-muted">
+            Copyright-compliant bibliographic references to official NCERT, Bihar SCERT, BPSC portals, and legally accessible public-domain literature. No third-party textbooks are mirrored or bundled.
+          </p>
+          {filteredRefs.length === 0 ? (
+            <div className="card p-8 text-center text-sm text-muted">No references match your current filter.</div>
+          ) : (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              {filteredRefs.map((ref) => (
+                <TextbookReferenceCard key={ref.id} reference={ref} />
+              ))}
+            </div>
+          )}
+        </div>
+      ) : (
+      /* Directly Visible Textbook & Chapter Cards */
       <div className="space-y-5">
         {groupedBooks.map((book) => (
           <section key={`${book.board}-${book.schoolClass}-${book.textbook}`} className="card overflow-hidden">
@@ -300,12 +397,15 @@ export const TextbookLibraryPage: React.FC = () => {
                       </div>
                     </div>
                     <div className="flex flex-wrap items-center gap-1.5 shrink-0">
-                      <Link
-                        to={noteRoute || '/study/ncert-scert'}
-                        className={noteRoute ? 'btn-primary py-1 px-2.5 text-xs' : 'btn-ghost py-1 px-2.5 text-xs'}
-                      >
-                        <Sparkles className="w-3.5 h-3.5" /> {noteRoute ? 'Read Notes' : 'Series Guide'}
-                      </Link>
+                      {noteRoute ? (
+                        <Link to={noteRoute} className="btn-primary py-1 px-2.5 text-xs">
+                          <Sparkles className="w-3.5 h-3.5" /> Read Notes
+                        </Link>
+                      ) : (
+                        <span className="text-[11px] font-medium px-2 py-1 rounded border text-muted" style={{ borderColor: 'var(--border)' }}>
+                          Notes Pending
+                        </span>
+                      )}
                       <Link
                         to={`/topic-practice?section=${encodeURIComponent(sec)}&chapter=${encodeURIComponent(ch.chapterId)}&autostart=1`}
                         className="btn-teal py-1 px-2.5 text-xs"
@@ -329,6 +429,7 @@ export const TextbookLibraryPage: React.FC = () => {
           </section>
         ))}
       </div>
+      )}
     </div>
   );
 };

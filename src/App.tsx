@@ -1,5 +1,5 @@
 import React, { Suspense, useEffect, useState } from 'react';
-import { HashRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import type { Session } from '@supabase/supabase-js';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { AppLayout } from './layouts/AppLayout';
@@ -29,7 +29,6 @@ import { NotebookPage } from './pages/NotebookPage';
 import { ProfilePage } from './pages/ProfilePage';
 import { DownloadCentrePage } from './pages/DownloadCentrePage';
 import { FocusTimerPage } from './pages/FocusTimerPage';
-import { ReferencesPage } from './pages/ReferencesPage';
 import { PYQTrendsPage } from './pages/PYQTrendsPage';
 import { MathematicsPage } from './pages/MathematicsPage';
 import { GeneralStudiesPage } from './pages/GeneralStudiesPage';
@@ -237,7 +236,7 @@ export const App: React.FC = () => {
           <Route path="/notebook" element={<NotebookPage />} />
           <Route path="/downloads" element={<DownloadCentrePage />} />
           <Route path="/focus" element={<FocusTimerPage />} />
-          <Route path="/references" element={<ReferencesPage />} />
+          <Route path="/references" element={<Navigate to="/textbooks?tab=references" replace />} />
           <Route path="/profile" element={<ProfilePage profile={profile} userEmail={session?.user.email} userRole={role} onUpdateProfile={updateProfile} onSignOut={isSupabaseConfigured ? handleSignOut : undefined} />} />
           <Route path="/settings" element={<SettingsPage profile={profile} onUpdateProfile={updateProfile} />} />
           <Route path="*" element={<DashboardPage profile={profile} />} />

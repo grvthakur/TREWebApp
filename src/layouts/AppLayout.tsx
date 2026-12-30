@@ -73,7 +73,7 @@ const ADMIN_NAV_ITEMS = [
   { to: '/admin?tab=mocks', label: 'Mock Test Manager', icon: Timer },
   { to: '/admin?tab=import', label: 'Bulk Import (JSON/TXT/XLSX)', icon: Download },
   { to: '/admin?tab=lessons', label: 'Study Material Manager', icon: BookOpen },
-  { to: '/references', label: 'Textbooks & References', icon: Library },
+  { to: '/textbooks?tab=references', label: 'Textbooks & References', icon: Library },
   { to: '/admin?tab=ca', label: 'Current Affairs', icon: Info },
   { to: '/admin?tab=logs', label: 'Audit Logs', icon: ClipboardList },
 ];

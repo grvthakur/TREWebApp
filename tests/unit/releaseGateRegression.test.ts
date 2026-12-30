@@ -13,7 +13,7 @@ import qualifyingData from '../../public/data/questions/qualifying.json';
 describe('Release 1 Gate Regressions', () => {
   it('renders N/A instead of 0/0 FAIL when a paper has no Part-I qualifying section', () => {
     expect(mockExamSrc).toContain("result.qualifyingTotal === 0 ? 'N/A'");
-    expect(mockExamSrc).toContain("sw.total === 0\n                        ? 'N/A'");
+    expect(mockExamSrc).toMatch(/sw\.total\s*===\s*0\s*\?\s*'N\/A'/);
   });
 
   it('exposes all 90 daily quizzes without truncating to 18', () => {
