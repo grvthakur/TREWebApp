@@ -143,6 +143,6 @@ describe('P0 Real React Rendering Verification — StudyLessonPage (All 260 Less
         rendered += 1;
       }
     }
-    expect(rendered).toBe(260);
+    expect(rendered).toBe(266);
   }, 120000);
 });

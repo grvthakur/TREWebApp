@@ -745,6 +745,832 @@
         "section": "general-studies",
         "topic": "Polity"
       }
+    },
+    {
+      "id": "gs-history-inm",
+      "title": "History & Indian National Movement — Complete Revision Guide",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 14,
+      "lastVerified": "2026-12-30",
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "History/INM"
+      },
+      "externalReferences": [
+        {
+          "title": "NCERT History Textbooks (Classes 6–12)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "status": "Verified",
+          "type": "Official"
+        },
+        {
+          "title": "Bihar SCERT Textbooks",
+          "url": "https://scert.bihar.gov.in/",
+          "status": "Verified",
+          "type": "Official"
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php",
+        "https://scert.bihar.gov.in/"
+      ],
+      "sourceRefs": [
+        "NCERT Our Pasts I–III",
+        "NCERT Themes in Indian History I–III",
+        "Bihar SCERT History"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Ancient India — Core Timeline & Bihar Connection"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Era / Topic",
+            "Key Facts for BPSC TRE",
+            "Bihar Link"
+          ],
+          "rows": [
+            [
+              "**Indus Valley Civilization**",
+              "Urban planning, Lothal (dockyard), Dholavira (3-tier city & reservoirs), Kalibangan (ploughed field).",
+              "Later eastern sites near Gangetic plain"
+            ],
+            [
+              "**Vedic Period**",
+              "Rigvedic tribal assemblies: **Sabha** (elders) & **Samiti** (general). Later Vedic: iron use, varna rigidity.",
+              "Videha (Mithila) in later Vedic texts"
+            ],
+            [
+              "**Buddhism & Jainism**",
+              "Buddha's first sermon: **Sarnath**. Jain Triratna: Right Faith, Knowledge, Conduct. 3rd Buddhist Council under Ashoka.",
+              "**Bodh Gaya**, **Rajgir**, **Vaishali**, **Pataliputra**, **Pawapuri**"
+            ],
+            [
+              "**Magadha & Maurya**",
+              "Capital shifted Rajagriha → Pataliputra. **Rock Edict XIII**: Kalinga War. Megasthenes wrote *Indica*.",
+              "Imperial capital **Pataliputra** (Patna); **Barabar Caves**"
+            ],
+            [
+              "**Gupta Empire**",
+              "Samudragupta's *Prayaga Prashasti* by Harishena. **Aryabhata** (*Aryabhatiya*) & **Kalidasa**.",
+              "**Nalanda Mahavihara** founded under Kumaragupta I"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Medieval India — Sultanate, Mughals & Bhakti/Sufi"
+        },
+        {
+          "type": "p",
+          "text": "**Alauddin Khalji** introduced price-control markets (*Shahna-i-Mandi*), horse branding (*Dag*), and soldier rolls (*Chehra*). **Sher Shah Suri** (tomb at Sasaram, Bihar) built the Grand Trunk Road and issued the silver *Rupiya*. **Akbar** institutionalized **Mansabdari** (*zat* + *sawar*). The **Chishti** Sufi order (Moinuddin Chishti, Nizamuddin Auliya) emphasized *sama* (devotional music) and service."
+        },
+        {
+          "type": "h2",
+          "text": "3. Modern India & Indian National Movement (1757–1947)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Year",
+            "Event / Act",
+            "Key Outcome / Leader"
+          ],
+          "rows": [
+            [
+              "**1764**",
+              "Battle of Buxar",
+              "British beat Mir Qasim, Shuja-ud-Daulah & Shah Alam II → **Diwani rights (1765)**"
+            ],
+            [
+              "**1793**",
+              "Permanent Settlement",
+              "Lord Cornwallis; zamindars made hereditary revenue collectors in Bengal/Bihar"
+            ],
+            [
+              "**1855–56**",
+              "Santhal Rebellion (Hul)",
+              "**Sidhu & Kanhu Murmu** against dikus and colonial revenue"
+            ],
+            [
+              "**1857**",
+              "Revolt of 1857",
+              "**Babu Kunwar Singh** (Jagdishpur, Bihar); led to GoI Act 1858 (Crown rule)"
+            ],
+            [
+              "**1885**",
+              "INC Founded (Bombay)",
+              "First President: **W. C. Bonnerjee**; General Secretary: A. O. Hume"
+            ],
+            [
+              "**1905–07**",
+              "Partition of Bengal & Surat Split",
+              "Lord Curzon (1905) sparked Swadeshi; Moderates/Extremists split at Surat (1907)"
+            ],
+            [
+              "**1917**",
+              "Champaran Satyagraha",
+              "**Raj Kumar Shukla** invited Gandhi; ended **tinkathia** (3/20 indigo)"
+            ],
+            [
+              "**1920–22**",
+              "Non-Cooperation Movement",
+              "Withdrawn after **Chauri Chaura** (Feb 1922)"
+            ],
+            [
+              "**1929–30**",
+              "Purna Swaraj & Dandi March",
+              "Lahore session (Nehru); Sabarmati → Dandi salt satyagraha (Mar–Apr 1930)"
+            ],
+            [
+              "**1935**",
+              "Government of India Act",
+              "Provincial Autonomy; abolished provincial dyarchy"
+            ],
+            [
+              "**1942–43**",
+              "Quit India & Azad Hind",
+              "**Jayaprakash Narayan** formed *Azad Dasta*; **Bose** formed Azad Hind (Singapore)"
+            ],
+            [
+              "**1946**",
+              "Cabinet Mission Plan",
+              "Constituent Assembly formed; **Dr. Rajendra Prasad** permanent President"
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "**सरल सारांश:** BPSC TRE Part-II में प्राचीन बिहार (मगध, मौर्य, गुप्त, नालंदा), मध्यकालीन सुधार (शेरशाह, भक्ति-सूफी) और **भारतीय राष्ट्रीय आंदोलन (1857–1947)** — विशेषकर **चंपारण सत्याग्रह (1917), असहयोग, सविनय अवज्ञा, भारत छोड़ो और बिहार के स्वतंत्रता सेनानी** (कुँवर सिंह, राजकुमार शुक्ल, स्वामी सहजानंद, जयप्रकाश नारायण, डॉ. राजेंद्र प्रसाद) सर्वाधिक महत्वपूर्ण हैं।"
+        },
+        {
+          "type": "h2",
+          "text": "4. Common Exam Traps & Quick Revision"
+        },
+        {
+          "type": "p",
+          "text": "Do **not** confuse: (1) First *interim* President of Constituent Assembly (**Dr. Sachchidananda Sinha**) vs first *permanent* President (**Dr. Rajendra Prasad**). (2) Jain **Triratna** (Faith, Knowledge, Conduct) vs Buddhist **Eightfold Path**. (3) **Battle of Plassey (1757)** vs **Battle of Buxar (1764)** — Buxar granted Diwani rights of Bengal, Bihar & Orissa."
+        }
+      ]
+    },
+    {
+      "id": "gs-science-phy-chem",
+      "title": "General Science — Physics & Chemistry Core (NCERT 6–10)",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 12,
+      "lastVerified": "2026-12-30",
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "General Science"
+      },
+      "externalReferences": [
+        {
+          "title": "NCERT Science Textbooks (Classes 6–10)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "status": "Verified",
+          "type": "Official"
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php"
+      ],
+      "sourceRefs": [
+        "NCERT Science Classes 6–10"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Physics — SI Units, Motion, Optics & Electricity"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quantity / Concept",
+            "Unit / Formula",
+            "Exam Application"
+          ],
+          "rows": [
+            [
+              "**Electric Current (I)**",
+              "Ampere (A)",
+              "1 A = 1 C/s; measured by ammeter (in series)"
+            ],
+            [
+              "**Momentum (p)**",
+              "p = m × v (kg·m/s)",
+              "Conserved in isolated collisions"
+            ],
+            [
+              "**Weight on Moon**",
+              "W_moon ≈ W_earth / 6",
+              "Mass stays constant; only weight changes"
+            ],
+            [
+              "**Commercial Energy**",
+              "1 kWh = 3.6 × 10⁶ J",
+              "Household electricity bill unit"
+            ],
+            [
+              "**Celsius = Fahrenheit**",
+              "−40°C = −40°F",
+              "F = (9/5)C + 32"
+            ],
+            [
+              "**Parallel Resistance**",
+              "1/R = 1/R₁ + 1/R₂",
+              "Equivalent R is smaller than smallest branch"
+            ],
+            [
+              "**Mirrors & Lenses**",
+              "Convex mirror → rear-view; Concave lens → myopia",
+              "Stars twinkle due to **atmospheric refraction**"
+            ],
+            [
+              "**Sound Waves**",
+              "Audible: 20 Hz–20,000 Hz",
+              "Cannot travel through **vacuum**"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Chemistry — Reactions, Acids/Bases, Metals & Everyday Chemistry"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Compound / Concept",
+            "Formula / Fact",
+            "Key Use / Trap"
+          ],
+          "rows": [
+            [
+              "**Baking Soda**",
+              "NaHCO₃",
+              "Mild base; releases CO₂ in baking & fire extinguishers"
+            ],
+            [
+              "**Washing Soda**",
+              "Na₂CO₃·10H₂O",
+              "Removes permanent hardness of water"
+            ],
+            [
+              "**Bleaching Powder**",
+              "CaOCl₂",
+              "Prepared from Ca(OH)₂ + Cl₂; disinfects water"
+            ],
+            [
+              "**Plaster of Paris**",
+              "CaSO₄·½H₂O",
+              "Sets into gypsum (CaSO₄·2H₂O) on adding water"
+            ],
+            [
+              "**Natural Acids**",
+              "Tamarind: Tartaric · Vinegar: Acetic · Ant sting: Formic",
+              "Tooth enamel corrodes below **pH 5.5**"
+            ],
+            [
+              "**Alloys**",
+              "Brass = Cu+Zn · Bronze = Cu+Sn · Solder = Pb+Sn",
+              "Galvanisation coats iron with **Zinc**"
+            ],
+            [
+              "**Fuels & Gas**",
+              "CNG / Biogas = **Methane (CH₄)**",
+              "LPG = Butane + Propane"
+            ],
+            [
+              "**Modern Periodic Table**",
+              "Arranged by **Atomic Number** (Moseley)",
+              "Isotopes share atomic number, differ in neutrons"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "text": "1/R_parallel = 1/R₁ + 1/R₂  |  P = Force / Area  |  p = m × v  |  1 kWh = 3.6 × 10⁶ J"
+        },
+        {
+          "type": "hindi",
+          "text": "**सरल सारांश:** भौतिकी और रसायन में **SI मात्रक, दर्पण/लेंस (निकट दृष्टि → अवतल लेंस, वाहन रियर-व्यू → उत्तल दर्पण), विद्युत फ्यूज (कम गलनांक), अम्ल-क्षार सूत्र (NaHCO₃, CaOCl₂), मिश्रधातु (पीतल=Cu+Zn, कांसा=Cu+Sn) और समस्थानिक** सबसे अधिक पूछे जाते हैं।"
+        }
+      ]
+    },
+    {
+      "id": "gs-science-bio",
+      "title": "General Science — Biology, Health & Nutrition (NCERT 6–10)",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 10,
+      "lastVerified": "2026-12-30",
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "General Science"
+      },
+      "externalReferences": [
+        {
+          "title": "NCERT Biology & Science (Classes 6–10)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "status": "Verified",
+          "type": "Official"
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php"
+      ],
+      "sourceRefs": [
+        "NCERT Science Classes 6–10"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Cell, Plant Transport & Human Organ Systems"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "System / Structure",
+            "Key Role",
+            "Exam Fact"
+          ],
+          "rows": [
+            [
+              "**Mitochondria**",
+              "ATP synthesis (aerobic respiration)",
+              "'Powerhouse'; has own DNA & ribosomes"
+            ],
+            [
+              "**Lysosomes**",
+              "Digestive hydrolytic enzymes",
+              "'Suicidal bags' of the cell"
+            ],
+            [
+              "**Xylem vs Phloem**",
+              "Xylem: water/minerals · Phloem: food",
+              "Xylem = unidirectional; Phloem = bidirectional"
+            ],
+            [
+              "**Photosynthesis**",
+              "O₂ released from **splitting of H₂O**",
+              "Not from CO₂ (common trap!)"
+            ],
+            [
+              "**Liver & Bile**",
+              "Emulsifies fats in small intestine",
+              "Stored in gallbladder; no enzymes in bile"
+            ],
+            [
+              "**Platelets & Nephron**",
+              "Platelets: blood clotting · Nephron: kidney unit",
+              "Alveolus = lung gas-exchange unit"
+            ],
+            [
+              "**Spinal Cord & Insulin**",
+              "Spinal cord: reflex arc · Insulin: lowers glucose",
+              "Insulin deficiency → **Diabetes mellitus**"
+            ],
+            [
+              "**Mendel's F₂ Ratio**",
+              "Monohybrid: **3 : 1** phenotypic",
+              "Genotypic ratio: 1 : 2 : 1"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Vitamins, Deficiency Diseases & Microorganisms"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vitamin / Pathogen",
+            "Disease / Vector",
+            "Prevention / Discovery"
+          ],
+          "rows": [
+            [
+              "**Vitamin A**",
+              "Night blindness",
+              "Carrots, green leafy vegetables"
+            ],
+            [
+              "**Vitamin B₁ (Thiamine)**",
+              "Beriberi",
+              "Whole grains, pulses"
+            ],
+            [
+              "**Vitamin C (Ascorbic)**",
+              "Scurvy (bleeding gums)",
+              "Citrus fruits, amla"
+            ],
+            [
+              "**Vitamin D (Calciferol)**",
+              "Rickets (children) / Osteomalacia",
+              "Sunlight, fish liver oil"
+            ],
+            [
+              "**Malaria (*Plasmodium*)**",
+              "Female *Anopheles* mosquito",
+              "Dengue/Chikungunya: *Aedes aegypti*"
+            ],
+            [
+              "**Penicillin (1928)**",
+              "First widely used antibiotic",
+              "**Alexander Fleming**"
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "**सरल सारांश:** जीव विज्ञान में **कोशिकांग (माइटोकॉन्ड्रिया, लाइसोसोम), जाइलम/फ्लोएम, प्रकाश संश्लेषण (O₂ जल से निकलती है), मानव तंत्र (नेफ्रॉन, प्लेटलेट्स, इंसुलिन), मेंडल का 3:1 अनुपात और विटामिन की कमी से होने वाले रोग** सीधे परीक्षा में आते हैं।"
+        }
+      ]
+    },
+    {
+      "id": "gs-geography-polity",
+      "title": "Geography & Indian Polity Essentials (With Bihar Focus)",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 13,
+      "lastVerified": "2026-12-30",
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Polity"
+      },
+      "externalReferences": [
+        {
+          "title": "NCERT Geography & Political Science",
+          "url": "https://ncert.nic.in/textbook.php",
+          "status": "Verified",
+          "type": "Official"
+        },
+        {
+          "title": "Constitution of India — Legislative Dept.",
+          "url": "https://legislative.gov.in/constitution-of-india/",
+          "status": "Verified",
+          "type": "Official"
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php",
+        "https://legislative.gov.in/constitution-of-india/"
+      ],
+      "sourceRefs": [
+        "NCERT Contemporary India I–II",
+        "NCERT Indian Constitution at Work"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Physical, Indian & Bihar Geography"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Domain",
+            "Core Concept",
+            "High-Yield Fact"
+          ],
+          "rows": [
+            [
+              "**Lat/Long & Time**",
+              "Tropic of Cancer (23.5°N) crosses 8 states",
+              "IST = **82°30' E** (GMT + 5:30 hrs)"
+            ],
+            [
+              "**Atmosphere & Rocks**",
+              "Weather occurs in **Troposphere**",
+              "Limestone → Marble; Shale → Slate (Metamorphic)"
+            ],
+            [
+              "**Rivers**",
+              "Narmada/Tapi flow west in rift valleys",
+              "NW-1: Prayagraj to Haldia (via Bihar)"
+            ],
+            [
+              "**Monsoon & Soil**",
+              "Coromandel coast: Retreating (NE) monsoon",
+              "Bihar plains: **Alluvial** (Khadar new / Bhangar old)"
+            ],
+            [
+              "**Bihar Geography**",
+              "Highest peak: **Someshwar Hills** (West Champaran)",
+              "Highest rain: **Kishanganj** · Density (2011): **1,106/km²**"
+            ],
+            [
+              "**Bihar Wildlife**",
+              "**Valmiki Tiger Reserve** (West Champaran)",
+              "**Kabar Tal** (Begusarai) = first Ramsar wetland"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Indian Polity — Articles, Amendments & Institutions"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Article / Amendment",
+            "Subject",
+            "Key Rule / Exam Trap"
+          ],
+          "rows": [
+            [
+              "**42nd Amendment (1976)**",
+              "Preamble & Fundamental Duties",
+              "Added Socialist, Secular, Integrity + **Art. 51A** (Swaran Singh Committee)"
+            ],
+            [
+              "**44th Amendment (1978)**",
+              "Property & Emergency",
+              "Art. 31 → **Art. 300A** (legal right); **Art. 20 & 21** cannot be suspended"
+            ],
+            [
+              "**61st Amendment (1988)**",
+              "Voting Age",
+              "Lowered 21 → **18 years** (Art. 326)"
+            ],
+            [
+              "**73rd & 74th (1992)**",
+              "Local Self-Government",
+              "73rd: **Panchayati Raj** (11th Sch.) · 74th: **Municipalities** (12th Sch.)"
+            ],
+            [
+              "**86th Amendment (2002)**",
+              "Education",
+              "Added **Art. 21A** (6–14 yrs free & compulsory education)"
+            ],
+            [
+              "**92nd Amendment (2003)**",
+              "8th Schedule Languages",
+              "Added **Maithili**, Bodo, Dogri, Santhali (total **22** languages)"
+            ],
+            [
+              "**Art. 108 / 110 / 280 / 324**",
+              "Core Machinery",
+              "108: Joint sitting · 110: Money Bill (Speaker decides) · 280: Finance Comm. · 324: Election Comm."
+            ],
+            [
+              "**Basic Structure (1973)**",
+              "*Kesavananda Bharati* case",
+              "Parliament cannot destroy constitutional basic structure"
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "**सरल सारांश:** भूगोल में **कर्क रेखा, IST (82°30'E), क्षोभमंडल, नर्मदा-तापी, जलोढ़ मिट्टी, बिहार की नदियाँ (गंडक, सोन, कोसी) और वाल्मीकि टाइगर रिजर्व** तथा राजव्यवस्था में **42वाँ, 44वाँ, 61वाँ, 73वाँ, 86वाँ व 92वाँ संविधान संशोधन (मैथिली)** सबसे महत्वपूर्ण हैं।"
+        }
+      ]
+    },
+    {
+      "id": "gs-economy",
+      "title": "Indian Economy — Core Concepts, RBI, Budget & Schemes",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 9,
+      "lastVerified": "2026-12-30",
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Indian Economy"
+      },
+      "externalReferences": [
+        {
+          "title": "NCERT Economics (Classes 9–12)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "status": "Verified",
+          "type": "Official"
+        },
+        {
+          "title": "Reserve Bank of India — Financial Education",
+          "url": "https://www.rbi.org.in/",
+          "status": "Verified",
+          "type": "Official"
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php",
+        "https://www.rbi.org.in/"
+      ],
+      "sourceRefs": [
+        "NCERT Understanding Economic Development",
+        "RBI Official Glossary"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Sectors, National Income & Development"
+        },
+        {
+          "type": "p",
+          "text": "**Primary** = agriculture/mining · **Secondary** = manufacturing/construction · **Tertiary** = services (banking, education, IT). **GDP** measures final goods and services produced inside domestic territory in a year. **HDI (UNDP)** combines life expectancy, education, and GNI per capita."
+        },
+        {
+          "type": "h2",
+          "text": "2. Banking, RBI, Inflation & Public Finance"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Term / Institution",
+            "Key Definition / Date",
+            "Exam Point"
+          ],
+          "rows": [
+            [
+              "**RBI**",
+              "Est. **1 April 1935** (Hilton Young Commission)",
+              "Issues currency (except **₹1 note**, signed by Finance Secretary)"
+            ],
+            [
+              "**Repo Rate**",
+              "Rate at which RBI lends short-term to banks",
+              "Higher repo cools inflation"
+            ],
+            [
+              "**CRR**",
+              "Mandatory cash share kept by banks with RBI",
+              "Earns no interest; controls liquidity"
+            ],
+            [
+              "**Inflation Target**",
+              "CPI-Combined: **4% ± 2%** (2–6%)",
+              "Set by Monetary Policy Committee (MPC)"
+            ],
+            [
+              "**GST**",
+              "Effective **1 July 2017** (101st Amendment)",
+              "Unified indirect tax; Income Tax is **direct**"
+            ],
+            [
+              "**Fiscal Deficit**",
+              "Total Expenditure − Receipts (excl. borrowings)",
+              "Shows total govt. borrowing need; Budget = **Art. 112**"
+            ],
+            [
+              "**NITI Aayog / NABARD**",
+              "NITI: **1 Jan 2015** · NABARD: **1982**",
+              "NABARD = apex agri/rural refinance body"
+            ],
+            [
+              "**MGNREGA (2005)**",
+              "**100 days** guaranteed rural wage work/yr",
+              "Disguised unemployment = zero marginal product"
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "**सरल सारांश:** अर्थव्यवस्था में **GDP की परिभाषा, RBI (1935), रेपो रेट/CRR, GST (1 जुलाई 2017), प्रत्यक्ष बनाम अप्रत्यक्ष कर, राजकोषीय घाटा, छिपी बेरोजगारी, हरित क्रांति (एम.एस. स्वामीनाथन) और मनरेगा (100 दिन)** बार-बार पूछे जाते हैं।"
+        }
+      ]
+    },
+    {
+      "id": "gs-env-static-gk",
+      "title": "Environment, Ecology & Static GK — High-Yield Revision",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 9,
+      "lastVerified": "2026-12-30",
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Environment and Ecology"
+      },
+      "externalReferences": [
+        {
+          "title": "MoEFCC — Environment Portal",
+          "url": "https://moef.gov.in/",
+          "status": "Verified",
+          "type": "Official"
+        },
+        {
+          "title": "UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/",
+          "status": "Verified",
+          "type": "Official"
+        }
+      ],
+      "sourceUrls": [
+        "https://moef.gov.in/",
+        "https://whc.unesco.org/"
+      ],
+      "sourceRefs": [
+        "NCERT Class 10 Science Ch. 13",
+        "MoEFCC & UNESCO Official Portals"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Environment & Ecology Essentials"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Concept / Law / Site",
+            "Key Fact",
+            "Year / Location"
+          ],
+          "rows": [
+            [
+              "**10% Energy Law**",
+              "Only ~10% energy transfers up each trophic level",
+              "Raymond Lindeman"
+            ],
+            [
+              "**Biomagnification**",
+              "Non-biodegradable toxins (DDT) build up in top predators",
+              "Compare: **Eutrophication** = excess nutrients/algal bloom"
+            ],
+            [
+              "**Montreal Protocol**",
+              "Phased out ozone-depleting **CFCs**",
+              "1987 (Paris Climate COP-21: **2015**, <2°C/1.5°C)"
+            ],
+            [
+              "**Core Indian Acts**",
+              "Wildlife (1972) · Air (1981) · **EPA (1986)** · Biodiversity (2002)",
+              "All key dates frequently paired"
+            ],
+            [
+              "**Conservation**",
+              "In-situ = parks/sanctuaries · Ex-situ = zoos/seed banks",
+              "**Project Tiger: 1973** · Nilgiri Biosphere: **1986**"
+            ],
+            [
+              "**Key Wetlands / Reserves**",
+              "Ramsar Convention (**1971**) · **Kabar Tal** (Bihar)",
+              "Gangetic Dolphin = National Aquatic Animal (2009)"
+            ],
+            [
+              "**Chipko Movement**",
+              "Tree-hugging forest protest",
+              "Chamoli, Uttarakhand (Gaura Devi, Sunderlal Bahuguna)"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Static GK — Organizations, Awards, Books & Days"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Category",
+            "High-Yield Facts"
+          ],
+          "rows": [
+            [
+              "**HQ Cities**",
+              "UNESCO: **Paris** · ICJ: **The Hague** · WHO/ILO/WTO: **Geneva** · ISRO: **Bengaluru**"
+            ],
+            [
+              "**Awards**",
+              "Highest civilian: **Bharat Ratna (1954)** · Literature: **Jnanpith** · First Indian Nobel: **Tagore (1913)**"
+            ],
+            [
+              "**Classic Books**",
+              "*Arthashastra*: Kautilya · *Godaan*: Premchand · *Maila Anchal*: **Phanishwar Nath Renu**"
+            ],
+            [
+              "**Important Days**",
+              "2 Feb Wetlands · 28 Feb Science (Raman Effect) · 22 Apr Earth · **5 Jun Environment** · 21 Jun Yoga · 29 Aug Sports (Dhyan Chand) · 5 Sep Teachers' · 16 Sep Ozone · 10 Dec Human Rights"
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "**सरल सारांश:** पर्यावरण में **10% नियम, जैव-आवर्धन, यूट्रोफिकेशन, CFC/मॉन्ट्रियल प्रोटोकॉल (1987), पर्यावरण संरक्षण अधिनियम (1986), प्रोजेक्ट टाइगर (1973) और काबर ताल (रामसर)** तथा Static GK में **मुख्यालय, प्रमुख पुस्तकें (मैला आंचल) और महत्वपूर्ण दिवस** त्वरित अंक दिलाते हैं।"
+        }
+      ]
     }
   ]
 }

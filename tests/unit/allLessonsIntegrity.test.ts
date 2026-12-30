@@ -71,7 +71,7 @@ describe('All 106 Lessons Crash-Safety & Callout Integrity', () => {
       }
     }
 
-    expect(totalLessons).toBe(260);
+    expect(totalLessons).toBe(266);
     expect(issues).toEqual([]);
   });
 });

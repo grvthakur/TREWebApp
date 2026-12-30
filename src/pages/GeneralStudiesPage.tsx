@@ -12,14 +12,14 @@ const GS_SUBJECT_META: Array<{
   accent: string;
   studyRoute: string;
 }> = [
-  { topic: 'History/INM', label: 'History & INM', desc: 'IVC, Vedic, Buddhism/Jainism, Maurya, Gupta, Medieval, 1857, Gandhian Era & Bihar freedom struggle', icon: Landmark, accent: 'text-amber-600', studyRoute: '/study/general-studies/general-studies-01' },
-  { topic: 'General Science', label: 'General Science', desc: 'NCERT Classes 6–10 Physics, Chemistry & Biology core concepts and everyday applications', icon: FlaskConical, accent: 'text-emerald-600', studyRoute: '/study/general-studies/general-studies-03' },
-  { topic: 'Geography', label: 'Geography', desc: 'Physical, Indian, World & Bihar Geography — rivers, soils, climate, resources & map basics', icon: Globe2, accent: 'text-sky-600', studyRoute: '/study/general-studies/general-studies-04' },
-  { topic: 'Polity', label: 'Indian Polity', desc: 'Preamble, FR/FD/DPSP, Parliament, Judiciary, Constitutional Bodies, PRIs & Amendments', icon: Scale, accent: 'text-indigo-600', studyRoute: '/study/general-studies/general-studies-04' },
+  { topic: 'History/INM', label: 'History & INM', desc: 'IVC, Vedic, Buddhism/Jainism, Maurya, Gupta, Medieval, 1857, Gandhian Era & Bihar freedom struggle', icon: Landmark, accent: 'text-amber-600', studyRoute: '/study/general-studies/gs-history-inm' },
+  { topic: 'General Science', label: 'General Science', desc: 'NCERT Classes 6–10 Physics, Chemistry & Biology core concepts and everyday applications', icon: FlaskConical, accent: 'text-emerald-600', studyRoute: '/study/general-studies/gs-science-phy-chem' },
+  { topic: 'Geography', label: 'Geography', desc: 'Physical, Indian, World & Bihar Geography — rivers, soils, climate, resources & map basics', icon: Globe2, accent: 'text-sky-600', studyRoute: '/study/general-studies/gs-geography-polity' },
+  { topic: 'Polity', label: 'Indian Polity', desc: 'Preamble, FR/FD/DPSP, Parliament, Judiciary, Constitutional Bodies, PRIs & Amendments', icon: Scale, accent: 'text-indigo-600', studyRoute: '/study/general-studies/gs-geography-polity' },
   { topic: 'Bihar Special', label: 'Bihar Special', desc: 'Divisions, rivers, GI tags, UNESCO sites, culture, Census 2011 & flagship state schemes', icon: Compass, accent: 'text-orange-600', studyRoute: '/study/bihar-ca/bihar-ca-01' },
-  { topic: 'Indian Economy', label: 'Indian Economy', desc: 'GDP, RBI, Monetary/Fiscal policy, GST, Budget, inflation, poverty & welfare schemes', icon: IndianRupee, accent: 'text-teal-600', studyRoute: '/study/general-studies/general-studies-04' },
-  { topic: 'Environment and Ecology', label: 'Environment & Ecology', desc: 'Ecosystems, biodiversity, pollution, climate treaties, protected areas & conservation laws', icon: Leaf, accent: 'text-green-600', studyRoute: '/study/general-studies/general-studies-03' },
-  { topic: 'Static GK', label: 'Static GK', desc: 'Organizations, awards, classic books, national symbols, important days & Indian firsts', icon: Sparkles, accent: 'text-violet-600', studyRoute: '/study/general-studies/general-studies-01' },
+  { topic: 'Indian Economy', label: 'Indian Economy', desc: 'GDP, RBI, Monetary/Fiscal policy, GST, Budget, inflation, poverty & welfare schemes', icon: IndianRupee, accent: 'text-teal-600', studyRoute: '/study/general-studies/gs-economy' },
+  { topic: 'Environment and Ecology', label: 'Environment & Ecology', desc: 'Ecosystems, biodiversity, pollution, climate treaties, protected areas & conservation laws', icon: Leaf, accent: 'text-green-600', studyRoute: '/study/general-studies/gs-env-static-gk' },
+  { topic: 'Static GK', label: 'Static GK', desc: 'Organizations, awards, classic books, national symbols, important days & Indian firsts', icon: Sparkles, accent: 'text-violet-600', studyRoute: '/study/general-studies/gs-env-static-gk' },
   { topic: 'Current Affairs 2026', label: 'Current Affairs', desc: 'National, Bihar & international developments verified from primary government sources', icon: ClipboardList, accent: 'text-rose-600', studyRoute: '/current-affairs' },
 ];
 
