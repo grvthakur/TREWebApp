@@ -255,7 +255,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Official Textbooks Portal"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "History/INM"
+      }
     },
     {
       "id": "general-studies-02",
@@ -463,7 +467,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Official Textbooks Portal"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Number Series"
+      }
     },
     {
       "id": "general-studies-03",
@@ -646,7 +654,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Official Textbooks Portal"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "General Science"
+      }
     },
     {
       "id": "general-studies-04",
@@ -728,7 +740,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Official Textbooks Portal"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Polity"
+      }
     }
   ]
 }

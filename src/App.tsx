@@ -32,6 +32,7 @@ import { FocusTimerPage } from './pages/FocusTimerPage';
 import { ReferencesPage } from './pages/ReferencesPage';
 import { PYQTrendsPage } from './pages/PYQTrendsPage';
 import { MathematicsPage } from './pages/MathematicsPage';
+import { GeneralStudiesPage } from './pages/GeneralStudiesPage';
 import { TextbookLibraryPage } from './pages/TextbookLibraryPage';
 import { TutorialPage } from './pages/TutorialPage';
 
@@ -204,6 +205,7 @@ export const App: React.FC = () => {
           <Route path="/pyq" element={<PYQExplorerPage />} />
           <Route path="/pyq-trends" element={<PYQTrendsPage />} />
           <Route path="/mathematics" element={<MathematicsPage />} />
+          <Route path="/general-studies" element={<GeneralStudiesPage />} />
           <Route path="/textbooks" element={<TextbookLibraryPage />} />
           <Route path="/tutorial" element={<TutorialPage />} />
           <Route path="/mocks" element={<MockTestsPage />} />

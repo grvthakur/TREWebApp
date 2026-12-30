@@ -30,7 +30,7 @@ const NAV_GROUPS = [
       { to: '/study/terms', label: 'Literary Terms', icon: Layers },
       { to: '/study/linguistics', label: 'Criticism & Linguistics', icon: Compass },
       { to: '/textbooks', label: 'Textbook Library', icon: Library },
-      { to: '/study/general-studies', label: 'General Studies', icon: ClipboardList },
+      { to: '/general-studies', label: 'General Studies', icon: ClipboardList },
       { to: '/mathematics', label: 'Mathematics & Quant', icon: CheckSquare },
       { to: '/study/bihar-ca', label: 'Bihar Special', icon: Info },
       { to: '/study/qualifying-language', label: 'Qualifying Language', icon: FileText },
