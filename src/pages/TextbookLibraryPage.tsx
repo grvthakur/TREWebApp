@@ -35,41 +35,9 @@ interface MatrixPayload {
 
 const CLASS_ORDER = ['Class 6', 'Class 7', 'Class 8', 'Classes 6–8', 'Class 9', 'Class 10', 'Class 11', 'Class 12', 'Classes 11–12'];
 
-const STANDALONE_CHAPTER_ROUTES: Record<string, string> = {
-  'bihar-scert-class-12-rainbow-ii-indian-civilization-culture': '/study/ncert-scert/rainbow2-prose-01',
+// Only genuine legacy slug alias differing from canonical lesson practiceFilter.chapterId
+const LEGACY_CHAPTER_ALIASES: Record<string, string> = {
   'bihar-scert-class-12-rainbow-ii-indian-civilization-and-culture': '/study/ncert-scert/rainbow2-prose-01',
-  'bihar-scert-class-12-rainbow-ii-bharat-is-my-home': '/study/ncert-scert/rainbow2-prose-02',
-  'bihar-scert-class-12-rainbow-ii-a-pinch-of-snuff': '/study/ncert-scert/rainbow2-prose-03',
-  'bihar-scert-class-12-rainbow-ii-i-have-a-dream': '/study/ncert-scert/rainbow2-prose-04',
-  'bihar-scert-class-12-rainbow-ii-ideas-that-have-helped-mankind': '/study/ncert-scert/rainbow2-prose-05',
-  'bihar-scert-class-12-rainbow-ii-the-artist': '/study/ncert-scert/rainbow2-prose-06',
-  'bihar-scert-class-12-rainbow-ii-a-child-is-born': '/study/ncert-scert/rainbow2-prose-07',
-  'bihar-scert-class-12-rainbow-ii-how-free-is-the-press': '/study/ncert-scert/rainbow2-prose-08',
-  'bihar-scert-class-12-rainbow-ii-the-earth': '/study/ncert-scert/rainbow2-prose-09',
-  'bihar-scert-class-12-rainbow-ii-india-through-a-traveller': '/study/ncert-scert/rainbow2-prose-10',
-  'bihar-scert-class-12-rainbow-ii-a-marriage-proposal-scert': '/study/ncert-scert/rainbow2-prose-11',
-  'bihar-scert-class-12-rainbow-ii-sweetest-love-i-do-not-goe': '/study/ncert-scert/rainbow2-poetry-01',
-  'bihar-scert-class-12-rainbow-ii-song-of-myself': '/study/ncert-scert/rainbow2-poetry-02',
-  'bihar-scert-class-12-rainbow-ii-now-the-leaves-are-falling-fast': '/study/ncert-scert/rainbow2-poetry-03',
-  'bihar-scert-class-12-rainbow-ii-ode-to-autumn': '/study/ncert-scert/rainbow2-poetry-04',
-  'bihar-scert-class-12-rainbow-ii-an-epitaph': '/study/ncert-scert/rainbow2-poetry-05',
-  'bihar-scert-class-12-rainbow-ii-the-soldier': '/study/ncert-scert/rainbow2-poetry-06',
-  'bihar-scert-class-12-rainbow-ii-macavity-the-mystery-cat': '/study/ncert-scert/rainbow2-poetry-07',
-  'bihar-scert-class-12-rainbow-ii-fire-hymn': '/study/ncert-scert/rainbow2-poetry-08',
-  'bihar-scert-class-12-rainbow-ii-snake': '/study/ncert-scert/rainbow2-poetry-09',
-  'bihar-scert-class-12-rainbow-ii-my-grandmother': '/study/ncert-scert/rainbow2-poetry-10',
-  'bihar-scert-class-10-panorama-ii-the-pace-for-living': '/study/ncert-scert/panorama2-prose-01',
-  'bihar-scert-class-10-panorama-ii-me-and-the-ecology-bit': '/study/ncert-scert/panorama2-prose-02',
-  'bihar-scert-class-10-panorama-ii-gillu': '/study/ncert-scert/panorama2-prose-03',
-  'bihar-scert-class-10-panorama-ii-what-is-wrong-with-indian-films': '/study/ncert-scert/panorama2-prose-04',
-  'bihar-scert-class-10-panorama-ii-acceptance-speech': '/study/ncert-scert/panorama2-prose-05',
-  'bihar-scert-class-10-panorama-ii-god-made-the-country': '/study/ncert-scert/panorama2-poetry-01',
-  'bihar-scert-class-10-panorama-ii-ode-on-solitude': '/study/ncert-scert/panorama2-poetry-02',
-  'bihar-scert-class-10-panorama-ii-polythene-bag': '/study/ncert-scert/panorama2-poetry-03',
-  'bihar-scert-class-10-panorama-ii-the-empty-heart': '/study/ncert-scert/panorama2-poetry-04',
-  'bihar-scert-class-10-panorama-ii-koel': '/study/ncert-scert/panorama2-poetry-05',
-  'bihar-scert-class-10-panorama-ii-the-sleeping-porter': '/study/ncert-scert/panorama2-poetry-06',
-  'bihar-scert-class-10-panorama-ii-martha': '/study/ncert-scert/panorama2-poetry-07',
 };
 
 function sectionFromSourceFiles(sf: Record<string, number>): string {
@@ -184,6 +152,12 @@ export const TextbookLibraryPage: React.FC = () => {
     });
   }, [chapters]);
 
+  const totalBooks = useMemo(() => {
+    if (!data) return 0;
+    const real = data.chapters.filter((c) => !c.isSeriesOverview);
+    return new Set(real.map((c) => `${c.board}||${c.schoolClass}||${c.textbook}`)).size;
+  }, [data]);
+
   const totalQs = chapters.reduce((s, c) => s + c.existingMcqCount, 0);
 
   return (
@@ -227,7 +201,7 @@ export const TextbookLibraryPage: React.FC = () => {
             onClick={() => { switchTab('library'); setBoard('ALL'); setSchoolClass('ALL'); }}
             className={activeTab === 'library' && board === 'ALL' ? 'btn-primary py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}
           >
-            All Textbooks ({data?.realChapterCount ?? 0})
+            All Chapters ({data?.realChapterCount ?? 0} &middot; {totalBooks} Books)
           </button>
         </div>
         <button
@@ -370,7 +344,7 @@ export const TextbookLibraryPage: React.FC = () => {
             <div className="divide-y" style={{ borderColor: 'var(--border-subtle)' }}>
               {book.chapters.map((ch) => {
                 const sec = sectionFromSourceFiles(ch.sourceFiles);
-                const noteRoute = dynamicRoutes[ch.chapterId] || STANDALONE_CHAPTER_ROUTES[ch.chapterId];
+                const noteRoute = dynamicRoutes[ch.chapterId] || LEGACY_CHAPTER_ALIASES[ch.chapterId];
                 const lessonId = noteRoute ? noteRoute.split('/').pop() || '' : '';
                 const isRead = Boolean(lessonId && completedLessons.has(lessonId));
                 const origUrl = ch.officialPortalUrl || book.portalUrl || (ch.board === 'NCERT' ? 'https://ncert.nic.in/textbook.php' : 'https://scert.bihar.gov.in/');

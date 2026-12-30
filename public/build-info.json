@@ -1,0 +1,30 @@
+{
+  "appVersion": "1.0.0",
+  "environment": "Local Development",
+  "branch": "main",
+  "fullSha": "2ee41915fd8de426b2404496db438bfce766565c",
+  "shortSha": "2ee4191",
+  "commitMessage": "feat(gs-phase2): 6 dedicated GS study lessons, 114 distinct MCQs (39 Math word problems), GS Hub links & 7,501 total MCQs",
+  "commitDate": "2026-12-30T22:23:01+05:30",
+  "builtAt": "2026-12-30T17:04:04.271Z",
+  "deployedAt": null,
+  "deploymentStatus": "Local Build",
+  "workflowRunNumber": null,
+  "workflowUrl": "https://github.com/grvthakur/TREWebApp/actions",
+  "repositoryUrl": "https://github.com/grvthakur/TREWebApp",
+  "commitUrl": "https://github.com/grvthakur/TREWebApp/commit/2ee41915fd8de426b2404496db438bfce766565c",
+  "latestChangesUrl": "https://github.com/grvthakur/TREWebApp/commits/main",
+  "stats": {
+    "totalUniqueMcqs": 7501,
+    "officialPyqs": 520,
+    "studyLessons": 266,
+    "textbooks": 18,
+    "textbookChapters": 188,
+    "mockTests": 30,
+    "dailyQuizzes": 90,
+    "weeklyTests": 12,
+    "generalStudiesQuestions": 1247,
+    "mathAndReasoningQuestions": 658,
+    "englishSubjectQuestions": 5594
+  }
+}

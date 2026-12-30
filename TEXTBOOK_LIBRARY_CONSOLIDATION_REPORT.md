@@ -16,6 +16,12 @@
 - **Additional References Preserved:** Reuses `ACADEMIC_REFERENCES` + `TextbookReferenceCard` inside `/textbooks?tab=references` with source-type filter (`Official BPSC`, `Public-Domain Lit`, `NCERT Guides`, `Bihar SCERT Guides`) and search.
 - **Zero Data Loss:** All existing lesson IDs, question IDs, bookmarks, notes, attempts, Supabase sync, and PDF downloads remain 100% untouched.
 
-## 3. Remaining Academic Limitations (Outside Navigation Scope)
+## 3. Final Technical Verification Results
+- **Single Sidebar Entry Confirmed:** Exactly 1 student-facing textbook entry (`Textbook Library` → `/textbooks`) in both desktop & mobile navigation (`AppLayout.tsx`).
+- **Accurate Book vs. Chapter Labels:** Replaced misleading `All Textbooks (188)` with **`All Chapters (188 · 18 Books)`** computed dynamically (`4` Bihar SCERT + `14` NCERT = `18` unique textbooks).
+- **Hardcoded Routes Eliminated:** Audited all `34` entries in `STANDALONE_CHAPTER_ROUTES`: `33` were 100% redundant with canonical `dynamicRoutes` from `contentService.getLessonModule('ncert-scert')` and were removed. Only `1` genuine legacy alias (`bihar-scert-class-12-rainbow-ii-indian-civilization-and-culture` → `/study/ncert-scert/rainbow2-prose-01`) remains in `LEGACY_CHAPTER_ALIASES`.
+- **Admin-Only Build Info (ⓘ):** Added automated `scripts/generate_build_info.mjs` (`prebuild` + GitHub Actions), generating `public/build-info.json` with live Git/CI metadata & canonical counts (zero double-counting, zero secrets, `deployedAt: null` → displays `"Unavailable"` instead of faking build time).
+
+## 4. Remaining Academic Limitations (Outside Navigation Scope)
 - `167` of `188` real textbook chapters still hold `1–9` MCQs each (target `50`); *Rainbow Part II* is complete (`21/21` × `50`).
 - Official chapter-level PDF mirrors are intentionally excluded for copyright compliance; portal links guide students directly to NCERT/Bihar SCERT.

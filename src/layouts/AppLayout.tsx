@@ -8,6 +8,7 @@ import {
 import type { SearchEntry, ThemeMode } from '../types';
 import { contentService } from '../services/contentService';
 import { AccountDropdown } from '../components/AccountDropdown';
+import { AdminBuildInfoButton } from '../components/AdminBuildInfoButton';
 import { LiveClock } from '../components/LiveClock';
 
 const NAV_GROUPS = [
@@ -299,6 +300,7 @@ export const AppLayout: React.FC<Props> = ({
           </div>
           <div className="flex items-center gap-2">
             <LiveClock compact />
+            <AdminBuildInfoButton isAdminVerified={isAdminVerified} />
             <button
               onClick={cycleTheme}
               title={`Theme: ${theme} (click to switch Light / Dark / Sepia / System)`}
