@@ -1,0 +1,201 @@
+{
+  "module": "comprehension",
+  "title": "Reading Comprehension Practice",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "comprehension-01",
+      "title": "Chapter 1: Reading Strategy & Prose Passages (All Levels)",
+      "module": "comprehension",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Five-Step Reading Comprehension Strategy (Under −1/3 Negative Marking)"
+        },
+        {
+          "type": "rule",
+          "id": "rc-step-01",
+          "number": "01",
+          "title": "Read Question Stems First (~30 seconds)",
+          "coreRule": "Scan every question stem **before** reading the passage to spot target keywords (*author's tone*, *NOT mentioned*, *synonym*, *metaphor*, *main idea*).",
+          "why": "Active hunting saves time and focuses your attention on the exact lines that matter."
+        },
+        {
+          "type": "rule",
+          "id": "rc-step-02",
+          "number": "02",
+          "title": "Skim for Paragraph Structure (~90 seconds)",
+          "coreRule": "Read for **purpose and flow**, not memorization. Map each paragraph mentally: *Background → Contrast → Evidence → Conclusion*.",
+          "why": "You can always return to a paragraph for a detail; understanding the global argument unlocks inference and title questions."
+        },
+        {
+          "type": "rule",
+          "id": "rc-step-03",
+          "number": "03",
+          "title": "Spot Extreme-Word Traps",
+          "coreRule": "Be cautious with options using absolutes like *always, never, only, completely, solely, all*. Balanced wording (*suggests, tends to, primarily*) is far more often correct.",
+          "why": "Academic passages rarely make sweeping absolute claims unless explicitly stated."
+        },
+        {
+          "type": "rule",
+          "id": "rc-step-04",
+          "number": "04",
+          "title": "Separate Passage Truth from Outside Knowledge",
+          "coreRule": "Choose strictly what the **text supports**. Reject true-sounding outside facts that the passage never states or contradicts.",
+          "why": "Reading comprehension tests fidelity to the author's words, not general knowledge."
+        },
+        {
+          "type": "rule",
+          "id": "rc-step-05",
+          "number": "05",
+          "title": "Apply the Option-E Restraint Rule (Avoid Blind Guessing)",
+          "coreRule": "If two options feel genuinely indistinguishable after 60 seconds, protect your score by **not guessing blindly**—evaluate carefully whether the expected gain outweighs **−1/3 negative marking**, and bubble **Option E** rather than leaving any OMR row blank.",
+          "exception": "Verify the final marking scheme on your official exam booklet before the test begins.",
+          "hindi": "यदि दो विकल्पों में से सही उत्तर स्पष्ट न हो, तो तुक्का लगाकर −1/3 अंक न गँवाएँ। BPSC के नियम के अनुसार कोई गोला खाली न छोड़ें; उत्तर न देने की स्थिति में Option E चुनें।"
+        },
+        {
+          "type": "h2",
+          "text": "Passage 1: Nalanda: Ancient Seat of Global Learning"
+        },
+        {
+          "type": "p",
+          "text": "Passage 1 (Factual Prose | Classes 6–8)"
+        },
+        {
+          "type": "p",
+          "text": "Flourishing between the fifth and twelfth centuries CE in present-day Bihar, Nalanda Mahavihara stood as one of the world's earliest residential universities. Scholars travelled from China, Korea, Tibet, Japan, and Central Asia to study grammar, logic, medicine, astronomy, and Buddhist philosophy alongside Indian teachers. Unlike modern open-admission institutions, Nalanda maintained a rigorous entrance test conducted by learned gatekeepers, admitting only a small fraction of applicants. Its vast library complex, famously known as Dharmaganja, comprised three towering buildings— Ratnasagara, Ratnodadhi, and Ratnaranjaka—housing hundreds of thousands of palm-leaf manuscripts."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 2: The Old Banyan Tree"
+        },
+        {
+          "type": "p",
+          "text": "Passage 2 (Literary Prose | Classes 6–8)"
+        },
+        {
+          "type": "p",
+          "text": "For eighty summers, the banyan tree at the edge of the village lane had held court over children, tired farmers, and wandering minstrels. Its aerial roots hung like solemn curtains, anchoring the giant firmly against the fierce July storms of the Gangetic plain. When rumors arrived that the lane might be widened with concrete, the village elders gathered beneath its dappled shade without uttering a single loud word. The quietness of that evening carried heavier weight than any fiery speech: everyone knew that cutting the tree meant severing the village's living memory."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 3: The Paradox of Digital Reading"
+        },
+        {
+          "type": "p",
+          "text": "Passage 3 (Analytical Prose | Classes 9–10)"
+        },
+        {
+          "type": "p",
+          "text": "Digital screens have democratized access to texts across the globe; yet cognitive researchers note a subtle trade-off. When reading on backlit devices filled with hyperlinks and notifications, readers instinctively shift toward 'skimming'—scanning horizontally for keywords rather than immersing themselves in linear, reflective"
+        },
+        {
+          "type": "p",
+          "text": "deep reading. While skimming accelerates factual lookup, it weakens inferential comprehension, empathy, and long-term memory consolidation. Consequently, educators increasingly recommend pairing digital discovery with uninterrupted print or offline reading for complex literary and analytical works."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 4: The Craft of Translation"
+        },
+        {
+          "type": "p",
+          "text": "Passage 4 (Inferential Prose | Classes 9–10)"
+        },
+        {
+          "type": "p",
+          "text": "Every literary translator walks a tightrope between fidelity and grace. A strictly literal translation may preserve dictionary equivalents while murdering rhythm, irony, and cultural resonance. Conversely, an overly free adaptation risks silencing the original author's distinct voice in favor of the translator's own idiom. The finest"
+        },
+        {
+          "type": "p",
+          "text": "translations therefore recreate not merely the lexical surface of a sentence, but the emotional temperature and cadence that made the original endure across generations."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 5: Negative Marking and Strategic Restraint"
+        },
+        {
+          "type": "p",
+          "text": "Passage 5 (Analytical / Exam Context | Classes 9–12)"
+        },
+        {
+          "type": "p",
+          "text": "Examinations that penalize erroneous responses test not only domain knowledge but also epistemic humility— the discipline of knowing what one does not know. In penalty-free tests, rational candidates attempt every item, masking uncertainty behind statistical luck. Under a one-third negative-marking regime, however, reckless guessing erodes hard- earned marks from genuine mastery. The strongest performers therefore operate like disciplined investors: pressing advantages where partial elimination raises expected return, and calmly declining pure unknowns."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 6: The Lantern at the Crossroads"
+        },
+        {
+          "type": "p",
+          "text": "Passage 6 (Unseen Poetry | Classes 6–10)"
+        },
+        {
+          "type": "p",
+          "text": "Four roads diverge beneath the moonless sky, Where weary travellers pause and wonder why One modest lantern burns with steady grace, Unmoved by gusts that sweep the empty place. It boasts no palace gold nor thunder's might, Yet turns a doubtful step to certain light."
+        },
+        {
+          "type": "p",
+          "text": "ID Question & Options"
+        },
+        {
+          "type": "h2",
+          "text": "Passage 7: The Living Past of Literature"
+        },
+        {
+          "type": "p",
+          "text": "Passage 7 (Literary Criticism Prose | Classes 11–12)"
+        },
+        {
+          "type": "p",
+          "text": "No major literary work emerges from a vacuum; each poem or novel enters a long conversation with predecessors who shaped its language, genres, and tensions. When readers mistakenly treat a classic solely as a museum artifact sealed inside its century, they miss its capacity to challenge contemporary assumptions."
+        },
+        {
+          "type": "p",
+          "text": "Equally, stripping away all historical context invites misreading. Sound criticism therefore practices a dual vision: anchoring a text firmly inside its socio-historical moment while listening for the echoes it still sends into the present."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 8: To the Unfinished Page"
+        },
+        {
+          "type": "p",
+          "text": "Passage 8 (Unseen Poetry | Classes 11–12)"
+        },
+        {
+          "type": "p",
+          "text": "Between the thought that flashes swift and bright And inked confession waiting on the page, There lies a silence neither day nor night, A fragile truce where doubt and daring wage. Yet blotted drafts outlive the spotless stone— For art breathes warmest where the hand has grown."
+        }
+      ],
+      "readingMinutes": 16,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Reading Comprehension Strategies",
+          "publisher": "Purdue Online Writing Lab (OWL)",
+          "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/index.html",
+          "resourceType": "University Writing & Reading Guide",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Strategies for identifying main ideas, tone, and supporting evidence."
+        }
+      ],
+      "sourceUrls": [
+        "https://owl.purdue.edu/owl/general_writing/academic_writing/index.html"
+      ],
+      "sourceRefs": [
+        "Purdue Online Writing Lab (OWL) — Reading Comprehension Strategies"
+      ]
+    }
+  ]
+}

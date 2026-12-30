@@ -1,0 +1,534 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================================
+ * TRE ENGLISH ACADEMY — PREMIUM GLOBAL SEMANTIC DESIGN SYSTEM
+ * Controlled multi-color academic palette with Light / Dark / Sepia modes
+ * Indigo (Primary) | Blue (Definitions) | Violet (Rules) | Emerald (Correct)
+ * Amber (Exceptions/Traps) | Rose (Errors) | Cyan (Hindi) | Teal (Revision)
+ * Orange (High-priority Practice)
+ * ===================================================================== */
+:root,
+html.light {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --elevated: #f1f5f9;
+  --sidebar-bg: #ffffff;
+  --sidebar-text: #0f172a;
+  --sidebar-muted: #64748b;
+  --header-bg: rgba(255, 255, 255, 0.88);
+  --text: #0f172a;
+  --text-secondary: #334155;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --border-subtle: #e2e8f0;
+  --gold: #9a7429;
+  --gold-soft: rgba(154, 116, 41, 0.08);
+  --accent: #4f46e5;
+  --accent-soft: rgba(79, 70, 229, 0.10);
+  --quote-bg: linear-gradient(120deg, #fffdf7 0%, #ffffff 55%, #f5f6ff 100%);
+  --hero-bg: linear-gradient(135deg, #3730a3 0%, #4f46e5 56%, #312e81 100%);
+  --img-hero-filter: invert(1) sepia(0.45) saturate(1.7) hue-rotate(195deg) brightness(0.92);
+  --img-logo-filter: hue-rotate(205deg) saturate(1.35) brightness(0.86);
+  --input-bg: #ffffff;
+  --input-text: #0f172a;
+  --input-border: #cbd5e1;
+  --hover-bg: #f1f5f9;
+  --table-head-bg: #1e293b;
+  --table-head-text: #ffffff;
+  --table-row-alt: #f8fafc;
+  --selected-bg: #eef2ff;
+  --selected-border: #4f46e5;
+  --selected-text: #1e1b4b;
+  --correct-bg: #ecfdf5;
+  --correct-border: #059669;
+  --correct-text: #065f46;
+  --wrong-bg: #fef2f2;
+  --wrong-border: #dc2626;
+  --wrong-text: #991b1b;
+  --warn-bg: #fffbeb;
+  --warn-border: #d97706;
+  --warn-text: #92400e;
+  --hindi-bg: #ecfeff;
+  --hindi-border: #0891b2;
+  --hindi-text: #155e75;
+  --def-bg: #eff6ff;
+  --def-border: #2563eb;
+  --def-text: #1e40af;
+  --rule-bg: #f5f3ff;
+  --rule-border: #7c3aed;
+  --rule-text: #5b21b6;
+  --rev-bg: #f0fdfa;
+  --rev-border: #0d9488;
+  --rev-text: #115e59;
+  --trap-bg: #fff7ed;
+  --trap-border: #ea580c;
+  --trap-text: #9a3412;
+  --badge-bg: #e0e7ff;
+  --badge-text: #3730a3;
+  --glow-primary: rgba(79, 70, 229, 0.22);
+  --glow-teal: rgba(13, 148, 136, 0.22);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03);
+  --shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.09);
+}
+
+html.dark {
+  color-scheme: dark;
+  --bg: #090e1a;
+  --surface: #111827;
+  --elevated: #182235;
+  --sidebar-bg: #0d1320;
+  --sidebar-text: #f1f5f9;
+  --sidebar-muted: #94a3b8;
+  --header-bg: rgba(13, 19, 32, 0.86);
+  --text: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --muted: #94a3b8;
+  --border: #263044;
+  --border-subtle: #1e293b;
+  --gold: #d4af6a;
+  --gold-soft: rgba(212, 175, 106, 0.14);
+  --accent: #6366f1;
+  --accent-soft: rgba(99, 102, 241, 0.15);
+  --quote-bg: radial-gradient(circle at 10% 50%, rgba(212, 175, 106, 0.11), transparent 46%), #111827;
+  --hero-bg: linear-gradient(135deg, #161e3a 0%, #1e2750 52%, #111827 100%);
+  --img-hero-filter: none;
+  --img-logo-filter: invert(1) sepia(0.45) saturate(2.5) hue-rotate(5deg) brightness(0.95);
+  --input-bg: #0f192c;
+  --input-text: #f1f5f9;
+  --input-border: #334a70;
+  --hover-bg: #1c2e4a;
+  --table-head-bg: #1e2f52;
+  --table-head-text: #f8fafc;
+  --table-row-alt: #15233a;
+  --selected-bg: #1e1b4b;
+  --selected-border: #818cf8;
+  --selected-text: #e0e7ff;
+  --correct-bg: #063527;
+  --correct-border: #34d399;
+  --correct-text: #d1fae5;
+  --wrong-bg: #451212;
+  --wrong-border: #f87171;
+  --wrong-text: #fee2e2;
+  --warn-bg: #3b2806;
+  --warn-border: #fbbf24;
+  --warn-text: #fef3c7;
+  --hindi-bg: #083344;
+  --hindi-border: #22d3ee;
+  --hindi-text: #cffafe;
+  --def-bg: #172554;
+  --def-border: #60a5fa;
+  --def-text: #dbeafe;
+  --rule-bg: #2e1065;
+  --rule-border: #a78bfa;
+  --rule-text: #ede9fe;
+  --rev-bg: #042f2e;
+  --rev-border: #2dd4bf;
+  --rev-text: #ccfbf1;
+  --trap-bg: #431407;
+  --trap-border: #fb923c;
+  --trap-text: #ffedd5;
+  --badge-bg: #252b54;
+  --badge-text: #c7d2fe;
+  --glow-primary: rgba(129, 140, 248, 0.25);
+  --glow-teal: rgba(45, 212, 191, 0.24);
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.25);
+  --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+}
+
+html.sepia {
+  color-scheme: light;
+  --bg: #f4ecd8;
+  --surface: #fbf6ea;
+  --elevated: #efe5ce;
+  --sidebar-bg: #efe4c8;
+  --sidebar-text: #2c2418;
+  --sidebar-muted: #6b5b42;
+  --header-bg: rgba(244, 236, 216, 0.92);
+  --text: #2c2418;
+  --text-secondary: #4a3a2f;
+  --muted: #6b5b42;
+  --border: #decfa9;
+  --border-subtle: #e5d8b8;
+  --gold: #8a6522;
+  --gold-soft: rgba(138, 101, 34, 0.12);
+  --accent: #6a4e23;
+  --accent-soft: rgba(106, 78, 35, 0.12);
+  --quote-bg: linear-gradient(120deg, #fbf4df 0%, #fbf6ea 60%, #f2e7c9 100%);
+  --hero-bg: linear-gradient(135deg, #4b381b 0%, #6a4e23 58%, #3a2a12 100%);
+  --img-hero-filter: invert(1) sepia(0.8) saturate(1.4) hue-rotate(5deg) brightness(0.75);
+  --img-logo-filter: sepia(0.65) saturate(1.1) brightness(0.68);
+  --input-bg: #fffdf8;
+  --input-text: #2e231c;
+  --input-border: #cbb99e;
+  --hover-bg: #e8decb;
+  --table-head-bg: #3e3127;
+  --table-head-text: #fbf6ec;
+  --table-row-alt: #f3ecde;
+  --selected-bg: #e8e6f3;
+  --selected-border: #4f46e5;
+  --selected-text: #231f42;
+  --correct-bg: #e7f4ec;
+  --correct-border: #0f766e;
+  --correct-text: #0b4c3a;
+  --wrong-bg: #f9e6e4;
+  --wrong-border: #b91c1c;
+  --wrong-text: #7f1d1d;
+  --warn-bg: #f8eed3;
+  --warn-border: #b45309;
+  --warn-text: #78350f;
+  --hindi-bg: #e3f0f2;
+  --hindi-border: #0e7490;
+  --hindi-text: #164e63;
+  --def-bg: #e5ecf7;
+  --def-border: #1d4ed8;
+  --def-text: #1e3a8a;
+  --rule-bg: #ece7f5;
+  --rule-border: #6d28d9;
+  --rule-text: #4c1d95;
+  --rev-bg: #e5f0ec;
+  --rev-border: #0f766e;
+  --rev-text: #115e59;
+  --trap-bg: #f7eadc;
+  --trap-border: #c2410c;
+  --trap-text: #7c2d12;
+  --badge-bg: #e5dcc9;
+  --badge-text: #3b2d22;
+  --glow-primary: rgba(79, 70, 229, 0.16);
+  --glow-teal: rgba(15, 118, 110, 0.16);
+  --shadow-card: 0 1px 4px rgba(46, 35, 28, 0.08);
+  --shadow-hover: 0 8px 22px rgba(46, 35, 28, 0.14);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  input,
+  select,
+  textarea {
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    border-color: var(--input-border);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  input:focus,
+  select:focus,
+  textarea:focus {
+    box-shadow: 0 0 0 3px var(--glow-teal);
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--muted);
+  }
+}
+
+.hindi {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif;
+  line-height: 1.65;
+}
+
+.card {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  @apply rounded-xl;
+}
+
+.card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover), 0 0 0 1px var(--glow-primary);
+  border-color: var(--border);
+}
+
+.card-elevated {
+  background-color: var(--elevated);
+  color: var(--text);
+  border: 1px solid var(--border);
+  @apply rounded-lg;
+}
+
+.app-header {
+  background-color: var(--header-bg);
+  color: var(--text);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.app-sidebar {
+  background-color: var(--sidebar-bg);
+  color: var(--sidebar-text);
+}
+
+.text-muted { color: var(--muted); }
+.text-secondary { color: var(--text-secondary); }
+
+.badge-theme {
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+}
+
+/* Semantic Digital Textbook Callout Cards */
+.acad-box {
+  border-width: 1px;
+  border-left-width: 4px;
+  @apply rounded-lg px-4 py-3 my-3 text-sm transition-shadow;
+}
+.acad-def { background: var(--def-bg); border-color: var(--def-border); color: var(--def-text); }
+.acad-rule { background: var(--rule-bg); border-color: var(--rule-border); color: var(--rule-text); }
+.acad-ok { background: var(--correct-bg); border-color: var(--correct-border); color: var(--correct-text); }
+.acad-err { background: var(--wrong-bg); border-color: var(--wrong-border); color: var(--wrong-text); }
+.acad-trap { background: var(--trap-bg); border-color: var(--trap-border); color: var(--trap-text); }
+.acad-warn { background: var(--warn-bg); border-color: var(--warn-border); color: var(--warn-text); }
+.acad-rev { background: var(--rev-bg); border-color: var(--rev-border); color: var(--rev-text); }
+
+.hindi-box {
+  background-color: var(--hindi-bg);
+  color: var(--hindi-text);
+  border: 1px solid var(--hindi-border);
+  border-left-width: 4px;
+  @apply rounded-lg px-4 py-3 my-3 text-sm hindi;
+}
+
+.opt-btn {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  @apply w-full text-left rounded-lg px-4 py-2.5 text-sm flex items-center justify-between gap-2 transition;
+}
+.opt-btn:hover:not(:disabled) {
+  background-color: var(--hover-bg);
+  border-color: var(--selected-border);
+}
+.opt-btn-selected {
+  background-color: var(--selected-bg) !important;
+  border-color: var(--selected-border) !important;
+  color: var(--selected-text) !important;
+  @apply font-semibold;
+}
+.opt-btn-correct {
+  background-color: var(--correct-bg) !important;
+  border-color: var(--correct-border) !important;
+  color: var(--correct-text) !important;
+  @apply font-semibold;
+}
+.opt-btn-wrong {
+  background-color: var(--wrong-bg) !important;
+  border-color: var(--wrong-border) !important;
+  color: var(--wrong-text) !important;
+  @apply font-semibold;
+}
+
+.callout-warn-theme {
+  background-color: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-text);
+  @apply rounded-lg p-3.5 text-xs;
+}
+
+.callout-ok-theme {
+  background-color: var(--correct-bg);
+  border: 1px solid var(--correct-border);
+  color: var(--correct-text);
+  @apply rounded-lg p-3.5 text-sm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white transition active:scale-[0.98] hover:bg-indigo-600 disabled:opacity-50;
+}
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 0 4px 14px var(--glow-primary);
+}
+
+.btn-teal {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-teal-700 px-4 py-2 text-sm font-semibold text-white transition active:scale-[0.98] hover:bg-teal-600 disabled:opacity-50;
+}
+.btn-teal:hover:not(:disabled) {
+  box-shadow: 0 4px 14px var(--glow-teal);
+}
+
+.btn-ghost {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition active:scale-[0.98];
+}
+.btn-ghost:hover:not(:disabled) { background-color: var(--hover-bg); }
+.btn-ghost:disabled { opacity: 0.5; }
+
+/* Tasteful motion (disabled when reduced-motion preferred) */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-enter {
+  animation: fadeSlideUp 0.24s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================================================
+ * 3D MAA SARASWATI EMBLEM & LAYOUT B DAILY INSPIRATION SECTION
+ * Original gold, ivory & royal indigo colors preserved (ZERO filters!)
+ * ===================================================================== */
+.saraswati-logo {
+  background: transparent;
+  object-fit: contain;
+}
+.hero-indigo {
+  background: var(--hero-bg);
+  box-shadow: var(--shadow-card);
+}
+.inspiration-card {
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--gold) 32%, var(--border));
+  background: var(--quote-bg);
+  box-shadow: var(--shadow-card);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.inspiration-art {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+html.dark .inspiration-art img {
+  filter: drop-shadow(0 0 18px rgba(212, 175, 106, 0.28));
+}
+.inspiration-art img {
+  object-fit: contain;
+  background: transparent;
+}
+.quote-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================================================
+ * CALM DIGITAL TEXTBOOK READER & STRUCTURED RULE CARDS
+ * Neutral canvas, restrained indigo hierarchy, pale teal Hindi helper,
+ * green/red reserved strictly for labeled Correct / Incorrect examples.
+ * ===================================================================== */
+.textbook-prose {
+  max-width: 74ch;
+  line-height: 1.72;
+}
+.rule-block {
+  border-top: 1px solid var(--border-subtle);
+  padding: 1.25rem 0;
+}
+.rule-block:first-child {
+  border-top: none;
+  padding-top: 0.5rem;
+}
+.rule-num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 1.75rem;
+  padding: 0 0.5rem;
+  border-radius: 0.5rem;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+}
+.rule-example-ok {
+  border-left: 3px solid var(--correct-border);
+  background-color: var(--correct-bg);
+  color: var(--correct-text);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.5rem 0.85rem;
+}
+.rule-example-err {
+  border-left: 3px solid var(--wrong-border);
+  background-color: var(--wrong-bg);
+  color: var(--wrong-text);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.5rem 0.85rem;
+}
+.rule-example-neutral {
+  border-left: 3px solid var(--accent);
+  background-color: var(--elevated);
+  color: var(--text);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.5rem 0.85rem;
+}
+.hindi-helper {
+  border-left: 3px solid var(--hindi-border);
+  background-color: var(--hindi-bg);
+  color: var(--hindi-text);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.65rem 0.9rem;
+  font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif;
+  line-height: 1.7;
+}
+.rule-caution {
+  border-left: 3px solid var(--warn-border);
+  background-color: var(--warn-bg);
+  color: var(--warn-text);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.55rem 0.9rem;
+}
+
+/* =====================================================================
+ * GLOBAL SUBTLE HOVER POLISH (Light / Dark / Sepia aware)
+ * ===================================================================== */
+.btn-ghost:hover:not(:disabled) {
+  background-color: var(--hover-bg);
+  border-color: var(--accent);
+  color: var(--text);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+.btn-primary:hover:not(:disabled),
+.btn-teal:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+tbody tr {
+  transition: background-color 0.14s ease;
+}
+tbody tr:hover {
+  background-color: var(--hover-bg) !important;
+}
+aside nav a,
+aside nav button {
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+aside nav a:hover,
+aside nav button:hover {
+  background-color: var(--hover-bg);
+  transform: translateX(2px);
+}
+.rule-block {
+  transition: background-color 0.15s ease;
+  border-radius: 0.5rem;
+}
+.rule-block:hover {
+  background-color: color-mix(in srgb, var(--accent-soft) 35%, transparent);
+}

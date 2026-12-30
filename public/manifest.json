@@ -1,0 +1,24 @@
+{
+  "name": "TRE English Academy — BPSC TRE 4.0 Portal",
+  "short_name": "TRE Academy",
+  "description": "Complete offline-ready BPSC TRE 4.0 English preparation platform for Classes 6–8, 9–10, and 11–12.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090e1a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./branding/saraswati-emblem.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

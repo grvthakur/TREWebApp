@@ -1,0 +1,4449 @@
+{
+  "generatedAt": "2026-12-30",
+  "totalQuestionsMapped": 896,
+  "questionsWithSpecificChapterTitle": 895,
+  "uniqueChapters": 302,
+  "chaptersAtTarget50Plus": 0,
+  "chapters": [
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-acceptance-speech",
+      "chapterTitle": "Acceptance Speech",
+      "existingMcqCount": 2,
+      "targetMcqCount": 50,
+      "deficit": 48,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-gillu",
+      "chapterTitle": "Gillu",
+      "existingMcqCount": 8,
+      "targetMcqCount": 50,
+      "deficit": 42,
+      "sourceFiles": {
+        "textbooks-910.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-god-made-the-country",
+      "chapterTitle": "God Made the Country",
+      "existingMcqCount": 8,
+      "targetMcqCount": 50,
+      "deficit": 42,
+      "sourceFiles": {
+        "textbooks-910.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-koel",
+      "chapterTitle": "Koel",
+      "existingMcqCount": 8,
+      "targetMcqCount": 50,
+      "deficit": 42,
+      "sourceFiles": {
+        "textbooks-910.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-martha",
+      "chapterTitle": "Martha",
+      "existingMcqCount": 8,
+      "targetMcqCount": 50,
+      "deficit": 42,
+      "sourceFiles": {
+        "textbooks-910.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-me-and-the-ecology-bit",
+      "chapterTitle": "Me and the Ecology Bit",
+      "existingMcqCount": 2,
+      "targetMcqCount": 50,
+      "deficit": 48,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-ode-on-solitude",
+      "chapterTitle": "Ode on Solitude",
+      "existingMcqCount": 8,
+      "targetMcqCount": 50,
+      "deficit": 42,
+      "sourceFiles": {
+        "textbooks-910.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-polythene-bag",
+      "chapterTitle": "Polythene Bag",
+      "existingMcqCount": 2,
+      "targetMcqCount": 50,
+      "deficit": 48,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-the-empty-heart",
+      "chapterTitle": "The Empty Heart",
+      "existingMcqCount": 2,
+      "targetMcqCount": 50,
+      "deficit": 48,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-the-pace-for-living",
+      "chapterTitle": "The Pace for Living",
+      "existingMcqCount": 8,
+      "targetMcqCount": 50,
+      "deficit": 42,
+      "sourceFiles": {
+        "textbooks-910.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-the-sleeping-porter",
+      "chapterTitle": "The Sleeping Porter",
+      "existingMcqCount": 2,
+      "targetMcqCount": 50,
+      "deficit": 48,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Panorama II",
+      "chapterId": "bihar-scert-class-10-panorama-ii-what-is-wrong-with-indian-films",
+      "chapterTitle": "What Is Wrong with Indian Films",
+      "existingMcqCount": 8,
+      "targetMcqCount": 50,
+      "deficit": 42,
+      "sourceFiles": {
+        "textbooks-910.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Classes 11–12",
+      "textbook": "Story of English",
+      "chapterId": "bihar-scert-class-11-12-story-of-english-british-vs-american-spelling",
+      "chapterTitle": "British vs American Spelling",
+      "existingMcqCount": 6,
+      "targetMcqCount": 50,
+      "deficit": 44,
+      "sourceFiles": {
+        "textbooks-1112.json": 6
+      },
+      "bookType": "History of English Supplement",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Classes 11–12",
+      "textbook": "Story of English",
+      "chapterId": "bihar-scert-class-11-12-story-of-english-indian-english-drama-novel",
+      "chapterTitle": "Indian English Drama/Novel",
+      "existingMcqCount": 6,
+      "targetMcqCount": 50,
+      "deficit": 44,
+      "sourceFiles": {
+        "textbooks-1112.json": 6
+      },
+      "bookType": "History of English Supplement",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Classes 11–12",
+      "textbook": "Story of English",
+      "chapterId": "bihar-scert-class-11-12-story-of-english-old-middle-modern-english",
+      "chapterTitle": "Old, Middle & Modern English",
+      "existingMcqCount": 6,
+      "targetMcqCount": 50,
+      "deficit": 44,
+      "sourceFiles": {
+        "textbooks-1112.json": 6
+      },
+      "bookType": "History of English Supplement",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-a-child-is-born",
+      "chapterTitle": "A Child Is Born",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-shared.json": 1,
+        "textbooks-1112.json": 50
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-a-marriage-proposal-scert",
+      "chapterTitle": "A Marriage Proposal (SCERT)",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-shared.json": 1,
+        "textbooks-1112.json": 50
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-a-pinch-of-snuff",
+      "chapterTitle": "A Pinch of Snuff",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-an-epitaph",
+      "chapterTitle": "An Epitaph",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-bharat-is-my-home",
+      "chapterTitle": "Bharat Is My Home",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 6,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-fire-hymn",
+      "chapterTitle": "Fire-Hymn",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-how-free-is-the-press",
+      "chapterTitle": "How Free Is the Press",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-i-have-a-dream",
+      "chapterTitle": "I Have a Dream",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-ideas-that-have-helped-mankind",
+      "chapterTitle": "Ideas That Have Helped Mankind",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-india-through-a-traveller",
+      "chapterTitle": "India Through a Traveller",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-shared.json": 1,
+        "textbooks-1112.json": 50
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-indian-civilization-culture",
+      "chapterTitle": "Indian Civilization & Culture",
+      "existingMcqCount": 51,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 6
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-my-grandmother",
+      "chapterTitle": "My Grandmother",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-now-the-leaves-are-falling-fast",
+      "chapterTitle": "Now the Leaves Are Falling Fast",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-snake",
+      "chapterTitle": "Snake",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-song-of-myself",
+      "chapterTitle": "Song of Myself",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-sweetest-love-i-do-not-goe",
+      "chapterTitle": "Sweetest Love I Do Not Goe",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-the-artist",
+      "chapterTitle": "The Artist",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-shared.json": 1,
+        "textbooks-1112.json": 50
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-the-earth",
+      "chapterTitle": "The Earth",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-the-soldier",
+      "chapterTitle": "The Soldier",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Classes 6–8",
+      "textbook": "Radiance",
+      "chapterId": "bihar-scert-class-6-8-radiance-environment-trees",
+      "chapterTitle": "Environment & Trees",
+      "existingMcqCount": 5,
+      "targetMcqCount": 50,
+      "deficit": 45,
+      "sourceFiles": {
+        "textbooks-68.json": 5
+      },
+      "bookType": "Main Reader Series",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Classes 6–8",
+      "textbook": "Radiance",
+      "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+      "chapterTitle": "Harvesting Rain",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-68.json": 1
+      },
+      "bookType": "Main Reader Series",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Classes 6–8",
+      "textbook": "Radiance",
+      "chapterId": "bihar-scert-class-6-8-radiance-nalanda-bihar-heritage",
+      "chapterTitle": "Nalanda & Bihar Heritage",
+      "existingMcqCount": 5,
+      "targetMcqCount": 50,
+      "deficit": 45,
+      "sourceFiles": {
+        "textbooks-68.json": 5
+      },
+      "bookType": "Main Reader Series",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Classes 6–8",
+      "textbook": "Radiance",
+      "chapterId": "bihar-scert-class-6-8-radiance-radiance-overview",
+      "chapterTitle": "Radiance Overview",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-68.json": 1
+      },
+      "bookType": "Main Reader Series",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-a-game-of-chance",
+      "chapterTitle": "A Game of Chance",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-a-house-a-home",
+      "chapterTitle": "A House, A Home",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-a-tale-of-two-birds",
+      "chapterTitle": "A Tale of Two Birds",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-an-indian-american-woman-in-space-kalpana-chawla",
+      "chapterTitle": "An Indian-American Woman in Space: Kalpana Chawla",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-beauty",
+      "chapterTitle": "Beauty",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-fair-play",
+      "chapterTitle": "Fair Play",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-how-the-dog-found-himself-a-new-master",
+      "chapterTitle": "How the Dog Found Himself a New Master!",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-tansen",
+      "chapterTitle": "Tansen",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-taro",
+      "chapterTitle": "Taro",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-the-banyan-tree",
+      "chapterTitle": "The Banyan Tree",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-the-friendly-mongoose",
+      "chapterTitle": "The Friendly Mongoose",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-the-kite",
+      "chapterTitle": "The Kite",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-the-monkey-and-the-crocodile",
+      "chapterTitle": "The Monkey and the Crocodile",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-the-quarrel",
+      "chapterTitle": "The Quarrel",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-the-shepherd",
+      "chapterTitle": "The Shepherd",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-vocation",
+      "chapterTitle": "Vocation",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-whatif",
+      "chapterTitle": "Whatif",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-where-do-all-the-teachers-go",
+      "chapterTitle": "Where Do All the Teachers Go?",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-who-did-patrick",
+      "chapterTitle": "Who Did Patrick",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Cross-Class Mapping",
+      "textbook": "Textbook Mapping",
+      "chapterId": "bihar-scert-cross-class-mapping-textbook-mapping-who-i-am",
+      "chapterTitle": "Who I Am",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-a-baker-from-goa",
+      "chapterTitle": "A Baker from Goa",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-a-letter-to-god",
+      "chapterTitle": "A Letter to God",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-a-tiger-in-the-zoo",
+      "chapterTitle": "A Tiger in the Zoo",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-amanda",
+      "chapterTitle": "Amanda!",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-black-aeroplane",
+      "chapterTitle": "Black Aeroplane",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-coorg",
+      "chapterTitle": "Coorg",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-dust-of-snow",
+      "chapterTitle": "Dust of Snow",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-fire-and-ice",
+      "chapterTitle": "Fire and Ice",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-fog",
+      "chapterTitle": "Fog",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-for-anne-gregory",
+      "chapterTitle": "For Anne Gregory",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-from-the-diary-of-anne-frank",
+      "chapterTitle": "From the Diary of Anne Frank",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-his-first-flight",
+      "chapterTitle": "His First Flight",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-how-to-tell-wild-animals",
+      "chapterTitle": "How to Tell Wild Animals",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-madam-rides-the-bus",
+      "chapterTitle": "Madam Rides the Bus",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-mijbil-the-otter",
+      "chapterTitle": "Mijbil the Otter",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-nelson-mandela-long-walk-to-freedom",
+      "chapterTitle": "Nelson Mandela: Long Walk to Freedom",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-tea-from-assam",
+      "chapterTitle": "Tea from Assam",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-the-ball-poem",
+      "chapterTitle": "The Ball Poem",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-the-proposal",
+      "chapterTitle": "The Proposal",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-the-sermon-at-benares",
+      "chapterTitle": "The Sermon at Benares",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-the-tale-of-custard-the-dragon",
+      "chapterTitle": "The Tale of Custard the Dragon",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "First Flight",
+      "chapterId": "ncert-class-10-first-flight-the-trees",
+      "chapterTitle": "The Trees",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-a-question-of-trust",
+      "chapterTitle": "A Question of Trust",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-a-triumph-of-surgery",
+      "chapterTitle": "A Triumph of Surgery",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-bholi",
+      "chapterTitle": "Bholi",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-footprints-without-feet",
+      "chapterTitle": "Footprints without Feet",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-the-book-that-saved-the-earth",
+      "chapterTitle": "The Book That Saved the Earth",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-the-making-of-a-scientist",
+      "chapterTitle": "The Making of a Scientist",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-the-midnight-visitor",
+      "chapterTitle": "The Midnight Visitor",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-the-necklace",
+      "chapterTitle": "The Necklace",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 10",
+      "textbook": "Footprints without Feet",
+      "chapterId": "ncert-class-10-footprints-without-feet-the-thief",
+      "chapterTitle": "The Thief",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-a-photograph",
+      "chapterTitle": "A Photograph",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-childhood",
+      "chapterTitle": "Childhood",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-discovering-tut",
+      "chapterTitle": "Discovering Tut",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-father-to-son",
+      "chapterTitle": "Father to Son",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-silk-road",
+      "chapterTitle": "Silk Road",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-the-adventure",
+      "chapterTitle": "The Adventure",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-the-laburnum-top",
+      "chapterTitle": "The Laburnum Top",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-the-portrait-of-a-lady",
+      "chapterTitle": "The Portrait of a Lady",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-the-voice-of-the-rain",
+      "chapterTitle": "The Voice of the Rain",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Hornbill",
+      "chapterId": "ncert-class-11-hornbill-re-not-afraid-to-die",
+      "chapterTitle": "re Not Afraid to Die",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Snapshots",
+      "chapterId": "ncert-class-11-snapshots-birth",
+      "chapterTitle": "Birth",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Snapshots",
+      "chapterId": "ncert-class-11-snapshots-mother",
+      "chapterTitle": "Mother",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Snapshots",
+      "chapterId": "ncert-class-11-snapshots-the-address",
+      "chapterTitle": "The Address",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Snapshots",
+      "chapterId": "ncert-class-11-snapshots-the-summer-of-the-beautiful-white-horse",
+      "chapterTitle": "The Summer of the Beautiful White Horse",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 11",
+      "textbook": "Snapshots",
+      "chapterId": "ncert-class-11-snapshots-the-tale-of-melon-city",
+      "chapterTitle": "The Tale of Melon City",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-a-roadside-stand",
+      "chapterTitle": "A Roadside Stand",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-a-thing-of-beauty",
+      "chapterTitle": "A Thing of Beauty",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-aunt-jennifer",
+      "chapterTitle": "Aunt Jennifer",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-deep-water",
+      "chapterTitle": "Deep Water",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-going-places",
+      "chapterTitle": "Going Places",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-indigo",
+      "chapterTitle": "Indigo",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-keeping-quiet",
+      "chapterTitle": "Keeping Quiet",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-lost-spring",
+      "chapterTitle": "Lost Spring",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-my-mother-at-sixty-six",
+      "chapterTitle": "My Mother at Sixty-Six",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-poets-and-pancakes",
+      "chapterTitle": "Poets and Pancakes",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-the-last-lesson",
+      "chapterTitle": "The Last Lesson",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Flamingo",
+      "chapterId": "ncert-class-12-flamingo-the-rattrap",
+      "chapterTitle": "The Rattrap",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Vistas",
+      "chapterId": "ncert-class-12-vistas-journey-to-the-end-of-the-earth",
+      "chapterTitle": "Journey to the End of the Earth",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Vistas",
+      "chapterId": "ncert-class-12-vistas-memories-of-childhood",
+      "chapterTitle": "Memories of Childhood",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Vistas",
+      "chapterId": "ncert-class-12-vistas-on-the-face-of-it",
+      "chapterTitle": "On the Face of It",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Vistas",
+      "chapterId": "ncert-class-12-vistas-the-enemy",
+      "chapterTitle": "The Enemy",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Vistas",
+      "chapterId": "ncert-class-12-vistas-the-third-level",
+      "chapterTitle": "The Third Level",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Vistas",
+      "chapterId": "ncert-class-12-vistas-the-tiger-king",
+      "chapterTitle": "The Tiger King",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-1112.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "A Pact with the Sun",
+      "chapterId": "ncert-class-6-a-pact-with-the-sun-tansen",
+      "chapterTitle": "Tansen",
+      "existingMcqCount": 6,
+      "targetMcqCount": 50,
+      "deficit": 44,
+      "sourceFiles": {
+        "textbooks-68.json": 5
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "A Pact with the Sun",
+      "chapterId": "ncert-class-6-a-pact-with-the-sun-the-friendly-mongoose",
+      "chapterTitle": "The Friendly Mongoose",
+      "existingMcqCount": 6,
+      "targetMcqCount": 50,
+      "deficit": 44,
+      "sourceFiles": {
+        "textbooks-68.json": 5
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "A Pact with the Sun",
+      "chapterId": "ncert-class-6-a-pact-with-the-sun-the-shepherd",
+      "chapterTitle": "The Shepherd",
+      "existingMcqCount": 6,
+      "targetMcqCount": 50,
+      "deficit": 44,
+      "sourceFiles": {
+        "textbooks-68.json": 5
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-a-game-of-chance",
+      "chapterTitle": "A Game of Chance",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-a-house-a-home",
+      "chapterTitle": "A House, A Home",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-an-indian-american-woman-in-space-kalpana-chawla",
+      "chapterTitle": "An Indian-American Woman in Space: Kalpana Chawla",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-beauty",
+      "chapterTitle": "Beauty",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-fair-play",
+      "chapterTitle": "Fair Play",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-how-the-dog-found-himself-a-new-master",
+      "chapterTitle": "How the Dog Found Himself a New Master!",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-taro",
+      "chapterTitle": "Taro",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-the-banyan-tree",
+      "chapterTitle": "The Banyan Tree",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-the-kite",
+      "chapterTitle": "The Kite",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-the-quarrel",
+      "chapterTitle": "The Quarrel",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-vocation",
+      "chapterTitle": "Vocation",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-whatif",
+      "chapterTitle": "Whatif",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-where-do-all-the-teachers-go",
+      "chapterTitle": "Where Do All the Teachers Go?",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-who-did-patrick",
+      "chapterTitle": "Who Did Patrick",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "Honeysuckle",
+      "chapterId": "ncert-class-6-honeysuckle-who-i-am",
+      "chapterTitle": "Who I Am",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "NCERT Class 6",
+      "chapterId": "ncert-class-6-ncert-class-6-a-tale-of-two-birds",
+      "chapterTitle": "A Tale of Two Birds",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "NCERT Class 6",
+      "chapterId": "ncert-class-6-ncert-class-6-tansen",
+      "chapterTitle": "Tansen",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "NCERT Class 6",
+      "chapterId": "ncert-class-6-ncert-class-6-the-friendly-mongoose",
+      "chapterTitle": "The Friendly Mongoose",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "NCERT Class 6",
+      "chapterId": "ncert-class-6-ncert-class-6-the-monkey-and-the-crocodile",
+      "chapterTitle": "The Monkey and the Crocodile",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 6",
+      "textbook": "NCERT Class 6",
+      "chapterId": "ncert-class-6-ncert-class-6-the-shepherd",
+      "chapterTitle": "The Shepherd",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Series / Unmapped",
+      "validationStatus": "Series Overview — Not Individual Chapter",
+      "isSeriesOverview": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "An Alien Hand",
+      "chapterId": "ncert-class-7-an-alien-hand-bringing-up-kari",
+      "chapterTitle": "Bringing Up Kari",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "An Alien Hand",
+      "chapterId": "ncert-class-7-an-alien-hand-chandni",
+      "chapterTitle": "Chandni",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "An Alien Hand",
+      "chapterId": "ncert-class-7-an-alien-hand-golu-grows-a-nose",
+      "chapterTitle": "Golu Grows a Nose",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "An Alien Hand",
+      "chapterId": "ncert-class-7-an-alien-hand-i-want-something-in-a-cage",
+      "chapterTitle": "I Want Something in a Cage",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "An Alien Hand",
+      "chapterId": "ncert-class-7-an-alien-hand-the-tiny-teacher",
+      "chapterTitle": "The Tiny Teacher",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-a-gift-of-chappals",
+      "chapterTitle": "A Gift of Chappals",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-chivvy",
+      "chapterTitle": "Chivvy",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-dad-and-the-cat-and-the-tree",
+      "chapterTitle": "Dad and the Cat and the Tree",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-expert-detectives",
+      "chapterTitle": "Expert Detectives",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-garden-snake",
+      "chapterTitle": "Garden Snake",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-gopal-and-the-hilsa-fish",
+      "chapterTitle": "Gopal and the Hilsa-Fish",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-meadow-surprises",
+      "chapterTitle": "Meadow Surprises",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-mystery-of-the-talking-fan",
+      "chapterTitle": "Mystery of the Talking Fan",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-quality",
+      "chapterTitle": "Quality",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-the-ashes-that-made-trees-bloom",
+      "chapterTitle": "The Ashes That Made Trees Bloom",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-the-rebel",
+      "chapterTitle": "The Rebel",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-the-shed",
+      "chapterTitle": "The Shed",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-the-squirrel",
+      "chapterTitle": "The Squirrel",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-three-questions",
+      "chapterTitle": "Three Questions",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 7",
+      "textbook": "Honeycomb",
+      "chapterId": "ncert-class-7-honeycomb-trees-shirley-bauer",
+      "chapterTitle": "Trees (Shirley Bauer)",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-a-short-monsoon-diary",
+      "chapterTitle": "A Short Monsoon Diary",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-a-visit-to-cambridge",
+      "chapterTitle": "A Visit to Cambridge",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-geography-lesson",
+      "chapterTitle": "Geography Lesson",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-macavity-the-mystery-cat",
+      "chapterTitle": "Macavity: The Mystery Cat",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-on-the-grasshopper-and-cricket",
+      "chapterTitle": "On the Grasshopper and Cricket",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-the-ant-and-the-cricket",
+      "chapterTitle": "The Ant and the Cricket",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-the-best-christmas-present-in-the-world",
+      "chapterTitle": "The Best Christmas Present in the World",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-the-duck-and-the-kangaroo",
+      "chapterTitle": "The Duck and the Kangaroo",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-the-last-bargain",
+      "chapterTitle": "The Last Bargain",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-the-school-boy",
+      "chapterTitle": "The School Boy",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-this-is-jody",
+      "chapterTitle": "This is Jody",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "Honeydew",
+      "chapterId": "ncert-class-8-honeydew-when-i-set-out-for-lyonnesse",
+      "chapterTitle": "When I set out for Lyonnesse",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-children-at-work",
+      "chapterTitle": "Children at Work",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+      "chapterTitle": "How the Camel Got His Hump",
+      "existingMcqCount": 6,
+      "targetMcqCount": 50,
+      "deficit": 44,
+      "sourceFiles": {
+        "textbooks-68.json": 5
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+      "chapterTitle": "How the Camel got his Hump",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-jalebis",
+      "chapterTitle": "Jalebis",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-princess-september",
+      "chapterTitle": "Princess September",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-the-fight",
+      "chapterTitle": "The Fight",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-the-open-window",
+      "chapterTitle": "The Open Window",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-the-selfish-giant",
+      "chapterTitle": "The Selfish Giant",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-68.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 8",
+      "textbook": "It So Happened",
+      "chapterId": "ncert-class-8-it-so-happened-the-treasure-within",
+      "chapterTitle": "The Treasure Within",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "6-8"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-a-legend-of-the-northland",
+      "chapterTitle": "A Legend of the Northland",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-a-slumber-did-my-spirit-seal",
+      "chapterTitle": "A Slumber Did My Spirit Seal",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-a-truly-beautiful-mind",
+      "chapterTitle": "A Truly Beautiful Mind",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-if-i-were-you",
+      "chapterTitle": "If I Were You",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-my-childhood",
+      "chapterTitle": "My Childhood",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-no-men-are-foreign",
+      "chapterTitle": "No Men Are Foreign",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-on-killing-a-tree",
+      "chapterTitle": "On Killing a Tree",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-rain-on-the-roof",
+      "chapterTitle": "Rain on the Roof",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-duck-and-the-kangaroo-beehive",
+      "chapterTitle": "The Duck and the Kangaroo (Beehive)",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-fun-they-had",
+      "chapterTitle": "The Fun They Had",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-lake-isle-of-innisfree",
+      "chapterTitle": "The Lake Isle of Innisfree",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-little-girl",
+      "chapterTitle": "The Little Girl",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-road-not-taken",
+      "chapterTitle": "The Road Not Taken",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-snake-trying",
+      "chapterTitle": "The Snake Trying",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-snake-and-the-mirror",
+      "chapterTitle": "The Snake and the Mirror",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-the-sound-of-music-evelyn-glennie",
+      "chapterTitle": "The Sound of Music (Evelyn Glennie)",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Beehive",
+      "chapterId": "ncert-class-9-beehive-wind",
+      "chapterTitle": "Wind",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Main Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-a-house-is-not-a-home",
+      "chapterTitle": "A House Is Not a Home",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-in-the-kingdom-of-fools",
+      "chapterTitle": "In the Kingdom of Fools",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-iswaran-the-storyteller",
+      "chapterTitle": "Iswaran the Storyteller",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-the-adventures-of-toto",
+      "chapterTitle": "The Adventures of Toto",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-the-beggar",
+      "chapterTitle": "The Beggar",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-the-happy-prince",
+      "chapterTitle": "The Happy Prince",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-the-last-leaf",
+      "chapterTitle": "The Last Leaf",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-the-lost-child",
+      "chapterTitle": "The Lost Child",
+      "existingMcqCount": 7,
+      "targetMcqCount": 50,
+      "deficit": 43,
+      "sourceFiles": {
+        "textbooks-910.json": 5,
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "NCERT",
+      "schoolClass": "Class 9",
+      "textbook": "Moments",
+      "chapterId": "ncert-class-9-moments-weathering-the-storm-in-ersama",
+      "chapterTitle": "Weathering the Storm in Ersama",
+      "existingMcqCount": 1,
+      "targetMcqCount": 50,
+      "deficit": 49,
+      "sourceFiles": {
+        "textbooks-shared.json": 1
+      },
+      "bookType": "Supplementary Reader",
+      "teachingLevels": [
+        "9-10"
+      ],
+      "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+      "validationStatus": "Validated (Board/Class Verified)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    }
+  ],
+  "validatedAt": "2026-12-30",
+  "fixedBoardAssignments": 89,
+  "fixedClassAssignments": 7,
+  "realChapterCount": 186,
+  "seriesOverviewCount": 26
+}

@@ -1,0 +1,537 @@
+{
+  "module": "linguistics",
+  "title": "Criticism, Theory & Linguistics",
+  "levels": [
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "linguistics-01",
+      "title": "Chapter 1: Literary Criticism & Modern Theory (Classical to Postcolonial)",
+      "module": "linguistics",
+      "levels": [
+        "11-12"
+      ],
+      "readingMinutes": 20,
+      "learnMasterRevise": true,
+      "sourceRefs": [
+        "Purdue Online Writing Lab (OWL) — Literary Theory and Schools of Criticism"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Learn — Classical, Neoclassical & Romantic Criticism"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Critic & Work",
+            "Core Concept / Exam Keyword"
+          ],
+          "rows": [
+            [
+              "Plato (The Republic)",
+              "Attacked poetry as 'twice removed from reality' (copy of a copy); banished poets from ideal state."
+            ],
+            [
+              "Aristotle (Poetics)",
+              "Defended poetry via Mimesis (creative imitation), Catharsis (pity & fear), Hamartia, and 6 elements of tragedy (Plot = soul)."
+            ],
+            [
+              "Longinus (On the Sublime)",
+              "5 sources of sublimity (great thoughts, vehement passion, figures, noble diction, dignified composition)."
+            ],
+            [
+              "Horace (Ars Poetica)",
+              "Poetry must both teach and delight ('dulce et utile' — instruct and please)."
+            ],
+            [
+              "Sir Philip Sidney (An Apology for Poetry, 1595)",
+              "First major English defence of poetry; poet creates a 'golden world' superior to history and philosophy."
+            ],
+            [
+              "John Dryden (An Essay of Dramatic Poesy, 1668)",
+              "'Father of English Criticism'; dialogue comparing Ancients, Moderns, French, and English drama (Neander defends Shakespeare)."
+            ],
+            [
+              "Wordsworth (Preface to Lyrical Ballads, 1800)",
+              "'Spontaneous overflow of powerful feelings'; 'emotion recollected in tranquillity'; real language of men."
+            ],
+            [
+              "S. T. Coleridge (Biographia Literaria, 1817)",
+              "Primary vs Secondary Imagination vs Fancy; 'willing suspension of disbelief'."
+            ],
+            [
+              "Matthew Arnold (Essays in Criticism, 1865)",
+              "Touchstone Method; poetry as 'criticism of life'; 'high seriousness' & 'disinterestedness'."
+            ],
+            [
+              "T. S. Eliot (Tradition & Individual Talent, 1919)",
+              "Impersonal Theory of Poetry; Objective Correlative; Dissociation of Sensibility."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Master — 20th-Century Literary Theories"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "School / Theory",
+            "Key Thinkers & Texts",
+            "Core Idea"
+          ],
+          "rows": [
+            [
+              "Russian Formalism",
+              "Viktor Shklovsky, Roman Jakobson",
+              "Defamiliarization ('ostranenie'); 'literariness' over author biography."
+            ],
+            [
+              "New Criticism",
+              "I. A. Richards, Cleanth Brooks, Wimsatt & Beardsley",
+              "Close reading of the text itself; Intentional Fallacy & Affective Fallacy; Heresy of Paraphrase."
+            ],
+            [
+              "Structuralism",
+              "Ferdinand de Saussure, Claude Lévi-Strauss",
+              "Langue vs Parole; Signifier & Signified (arbitrary sign); binary oppositions."
+            ],
+            [
+              "Poststructuralism & Deconstruction",
+              "Jacques Derrida, Roland Barthes",
+              "Différance, logocentrism, 'Il n'y a pas de hors-texte'; Barthes: 'The Death of the Author' (1967)."
+            ],
+            [
+              "Psychoanalytic Criticism",
+              "Sigmund Freud, Jacques Lacan",
+              "Id/Ego/Superego, Oedipus complex, Uncanny; Lacan's Imaginary, Symbolic & Real."
+            ],
+            [
+              "Marxist Criticism",
+              "Karl Marx, Terry Eagleton, Raymond Williams",
+              "Base vs Superstructure; ideology, class struggle, hegemony (Antonio Gramsci)."
+            ],
+            [
+              "Feminist Criticism",
+              "Virginia Woolf, Simone de Beauvoir, Elaine Showalter",
+              "Gynocriticism (Showalter); A Room of One's Own (1929); 'One is not born, but rather becomes, a woman' (1949)."
+            ],
+            [
+              "Postcolonial Theory",
+              "Edward Said, Gayatri Spivak, Homi Bhabha",
+              "Orientalism (1978, Said); Subaltern ('Can the Subaltern Speak?', Spivak); Hybridity & Mimicry (Bhabha)."
+            ],
+            [
+              "Reader-Response Theory",
+              "Wolfgang Iser, Stanley Fish",
+              "Meaning is co-created by the reader; 'interpretive communities' (Fish)."
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "Classes 11–12 PGT में New Criticism (Intentional/Affective Fallacy — Wimsatt & Beardsley), Structuralism (Saussure: Langue/Parole), Deconstruction (Derrida), Death of the Author (Roland Barthes 1967) और Postcolonialism (Said, Spivak, Bhabha) सर्वाधिक पूछे जाने वाले सिद्धांत हैं।"
+        },
+        {
+          "type": "h2",
+          "text": "3. Revise — Quick Capsule"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Thinker / Critic",
+            "Important Concept",
+            "Simple Explanation"
+          ],
+          "rows": [
+            [
+              "**Plato** (*The Republic*)",
+              "Theory of Imitation (*Mimesis*)",
+              "Views poetry as *twice removed from ideal truth* (a copy of a copy)."
+            ],
+            [
+              "**Aristotle** (*Poetics*)",
+              "*Catharsis*, *Hamartia*, Plot = Soul",
+              "Emotional purgation of pity & fear; tragic error; Plot is the most important element."
+            ],
+            [
+              "**Philip Sidney** (*1595*)",
+              "*An Apology for Poetry*",
+              "Defends poets as *makers* combining philosophy and history to teach and delight."
+            ],
+            [
+              "**John Dryden** (*1668*)",
+              "*Essay of Dramatic Poesy*",
+              "Father of English criticism; compares Ancient, French, and English drama."
+            ],
+            [
+              "**S. T. Coleridge** (*1817*)",
+              "Primary vs. Secondary Imagination vs. Fancy",
+              "Primary = perception; Secondary = creative reshaping; Fancy = mechanical memory."
+            ],
+            [
+              "**Matthew Arnold** (*1880*)",
+              "Touchstone Method",
+              "Judges new verse by comparing it against short classic master-lines."
+            ],
+            [
+              "**T. S. Eliot** (*1919*)",
+              "Objective Correlative",
+              "External objects/events evoking a precise emotion (also *Dissociation of Sensibility*)."
+            ],
+            [
+              "**Wimsatt & Beardsley**",
+              "Intentional & Affective Fallacies",
+              "Do not judge a poem by author intent or reader emotion alone (New Criticism)."
+            ],
+            [
+              "**Ferdinand de Saussure**",
+              "*Langue* vs. *Parole*",
+              "*Langue* = shared language system; *Parole* = individual spoken utterance."
+            ],
+            [
+              "**Jacques Derrida**",
+              "Deconstruction & *Différance*",
+              "Exposes unstable binary oppositions and endlessly deferred meaning."
+            ],
+            [
+              "**Roland Barthes** (*1967*)",
+              "*The Death of the Author*",
+              "Meaning arises in reading and textuality, not solely author biography."
+            ],
+            [
+              "**Edward Said** (*1978*)",
+              "*Orientalism*",
+              "Analyses how Western discourse stereotyped and dominated the 'Orient'."
+            ]
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Literary Theory and Schools of Criticism",
+          "publisher": "Purdue Online Writing Lab (OWL)",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_theory_and_schools_of_criticism/index.html",
+          "resourceType": "University Theory Guide",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Foundational literary criticism and critical theory guide."
+        }
+      ],
+      "sourceUrls": [
+        "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_theory_and_schools_of_criticism/index.html"
+      ]
+    },
+    {
+      "id": "linguistics-02",
+      "title": "Chapter 2: Phonetics, 44 English Speech Sounds (IPA) & Word Stress",
+      "module": "linguistics",
+      "levels": [
+        "11-12"
+      ],
+      "readingMinutes": 18,
+      "learnMasterRevise": true,
+      "sourceRefs": [
+        "International Phonetic Association — International Phonetic Association (IPA) Chart"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Learn — The 44 Phonemes of British RP English"
+        },
+        {
+          "type": "p",
+          "text": "**Core Concept:** English has 26 alphabet letters but 44 distinct speech sounds (phonemes) in British Received Pronunciation (RP): 20 Vowel sounds (12 Monophthongs / Pure Vowels + 8 Diphthongs / Glides) and 24 Consonant sounds."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Category",
+            "Count",
+            "Key Examples with IPA"
+          ],
+          "rows": [
+            [
+              "Pure Vowels (Monophthongs)",
+              "12 (5 long + 7 short)",
+              "/iː/ sheep, /ɪ/ ship, /ʊ/ book, /uː/ boot, /e/ bed, /ə/ about (schwa), /ɜː/ bird, /ɔː/ door, /æ/ cat, /ʌ/ cup, /ɑː/ car, /ɒ/ hot"
+            ],
+            [
+              "Diphthongs (Gliding Vowels)",
+              "8",
+              "/eɪ/ day, /aɪ/ my, /ɔɪ/ boy, /əʊ/ go, /aʊ/ now, /ɪə/ near, /eə/ hair, /ʊə/ tour"
+            ],
+            [
+              "Plosives (Stops)",
+              "6",
+              "/p, b/ bilabial; /t, d/ alveolar; /k, g/ velar"
+            ],
+            [
+              "Fricatives",
+              "9",
+              "/f, v/ labio-dental; /θ, ð/ dental; /s, z/ alveolar; /ʃ, ʒ/ palato-alveolar; /h/ glottal"
+            ],
+            [
+              "Affricates",
+              "2",
+              "/tʃ/ church (voiceless), /dʒ/ judge (voiced)"
+            ],
+            [
+              "Nasals",
+              "3",
+              "/m/ bilabial, /n/ alveolar, /ŋ/ velar (sing)"
+            ],
+            [
+              "Lateral & Approximants",
+              "4",
+              "/l/ lateral, /r/ post-alveolar, /j/ palatal (yes), /w/ labio-velar (wet)"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Master — Place, Manner, Voicing & Word Stress"
+        },
+        {
+          "type": "p",
+          "text": "**Rule:** Voiceless consonants do NOT vibrate vocal folds (/p, t, k, f, θ, s, ʃ, tʃ, h/ — 9 total). Voiced consonants vibrate vocal folds (remaining 15 consonants + ALL 20 vowels!)."
+        },
+        {
+          "type": "p",
+          "text": "**Rule:** Noun–Verb Stress Shift! Two-syllable words often shift primary stress (ˈ) from FIRST syllable (Noun/Adj) to SECOND syllable (Verb): ˈrecord (N) vs reˈcord (V), ˈpresent (N) vs preˈsent (V), ˈconduct (N) vs conˈduct (V), ˈobject (N) vs obˈject (V)."
+        },
+        {
+          "type": "p",
+          "text": "**Exam Trap:** The schwa /ə/ is the MOST frequent vowel sound in English and occurs ONLY in unstressed syllables (e.g., /əˈbʌv/, /ˈtiːtʃə/)."
+        },
+        {
+          "type": "h2",
+          "text": "3. Revise — Quick Capsule"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Phonetic Category",
+            "Count / Symbol",
+            "Key Example & Exam Note"
+          ],
+          "rows": [
+            [
+              "**Total British RP Sounds**",
+              "**44 phonemes**",
+              "20 Vowels (12 pure monophthongs + 8 diphthongs) + 24 Consonants"
+            ],
+            [
+              "**Voiceless Consonants**",
+              "**9 sounds**",
+              "/p, t, k, f, θ, s, ʃ, tʃ, h/ — vocal folds do NOT vibrate"
+            ],
+            [
+              "**Voiced Consonants**",
+              "**15 sounds**",
+              "Remaining 15 consonants + **ALL 20 vowels** vibrate vocal folds"
+            ],
+            [
+              "**Dental Fricatives**",
+              "**/θ/** vs. **/ð/**",
+              "*/θ/* as in *thin* (voiceless) vs. */ð/* as in *then* (voiced)"
+            ],
+            [
+              "**Velar Nasal**",
+              "**/ŋ/**",
+              "Final sound in *sing* /sɪŋ/ and *king* /kɪŋ/"
+            ],
+            [
+              "**Schwa (Most Frequent)**",
+              "**/ə/**",
+              "Unstressed neutral vowel only: *about* /əˈbaʊt/, *teacher* /ˈtiːtʃə/"
+            ]
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "International Phonetic Association (IPA) Chart",
+          "publisher": "International Phonetic Association",
+          "url": "https://www.internationalphoneticassociation.org/content/ipa-chart",
+          "resourceType": "Official Phonetics Standard",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Unverified",
+          "note": "Authoritative reference chart for English vowels, diphthongs, and consonants. Open in browser to confirm live access."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.internationalphoneticassociation.org/content/ipa-chart"
+      ]
+    },
+    {
+      "id": "linguistics-03",
+      "title": "Chapter 3: Prosody, Meter, Scansion & Linguistics Essentials",
+      "module": "linguistics",
+      "levels": [
+        "11-12"
+      ],
+      "readingMinutes": 16,
+      "learnMasterRevise": true,
+      "sourceRefs": [
+        "Poetry Foundation — Poetry Foundation — Glossary of Poetic Terms"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Learn — Four Core Metrical Feet & Line Lengths"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Metrical Foot",
+            "Stress Pattern (u = unstressed, / = stressed)",
+            "Example Word",
+            "Common Line Use"
+          ],
+          "rows": [
+            [
+              "Iamb (Iambic)",
+              "u / (da-DUM)",
+              "a-BOVE, de-LIGHT",
+              "Most common English meter; Shakespeare & Milton"
+            ],
+            [
+              "Trochee (Trochaic)",
+              "/ u (DUM-da)",
+              "GA-rden, TI-ger",
+              "Blake's The Tyger; Longfellow"
+            ],
+            [
+              "Anapest (Anapestic)",
+              "u u / (da-da-DUM)",
+              "un-der-STAND",
+              "Byron's Destruction of Sennacherib"
+            ],
+            [
+              "Dactyl (Dactylic)",
+              "/ u u (DUM-da-da)",
+              "MER-ri-ly, YES-ter-day",
+              "Tennyson's Charge of the Light Brigade"
+            ],
+            [
+              "Spondee (Spondaic)",
+              "/ / (DUM-DUM)",
+              "HEART-BREAK",
+              "Used for rhythmic emphasis"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Rule:** Line Length by number of feet: Monometer (1), Dimeter (2), Trimeter (3), Tetrameter (4), Pentameter (5 = 10 syllables in iambic pentameter), Hexameter / Alexandrine (6 = 12 syllables), Heptameter (7), Octameter (8)."
+        },
+        {
+          "type": "h2",
+          "text": "2. Master — Key Linguistics Terms (Morphology, Syntax & Sociolinguistics)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Definition & Example"
+          ],
+          "rows": [
+            [
+              "Morpheme",
+              "Smallest meaningful unit of language. Free morpheme (book) vs Bound morpheme (-s, un-, -ness)."
+            ],
+            [
+              "Allomorph",
+              "Phonetic variants of one morpheme: plural /-s/ (cats), /-z/ (dogs), /-ɪz/ (boxes)."
+            ],
+            [
+              "Minimal Pair",
+              "Two words differing by ONE single sound in the same position changing meaning (pin/bin, ship/sheep)."
+            ],
+            [
+              "Code-Switching vs Code-Mixing",
+              "Switching languages across clauses/sentences vs mixing words inside one sentence."
+            ],
+            [
+              "Pidgin vs Creole",
+              "Pidgin = simplified contact language (no native speakers). Creole = nativized pidgin with native speakers."
+            ],
+            [
+              "Idiolect vs Sociolect",
+              "Idiolect = individual's unique speech pattern; Sociolect = dialect of a social class/group."
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "Blank Verse का अर्थ है बिना तुकबंदी (unrhymed) वाली Iambic Pentameter पंक्तियाँ (Shakespeare के नाटक और Milton का Paradise Lost)। जबकि Free Verse में न तो निश्चित meter होता है और न ही rhyme (Walt Whitman, T. S. Eliot)।"
+        },
+        {
+          "type": "h2",
+          "text": "3. Revise — Quick Capsule"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Prosody / Term",
+            "Pattern / Count",
+            "Quick Recall Example"
+          ],
+          "rows": [
+            [
+              "**Iamb**",
+              "u / (unstressed–stressed)",
+              "a-**BOVE**, de-**LIGHT** (Shakespeare's blank verse = iambic pentameter)"
+            ],
+            [
+              "**Trochee**",
+              "/ u (stressed–unstressed)",
+              "**TA**-ble, **TY**-ger"
+            ],
+            [
+              "**Anapaest**",
+              "u u /",
+              "in-ter-**VENE**, un-der-**STAND**"
+            ],
+            [
+              "**Dactyl**",
+              "/ u u",
+              "**BEAU**-ti-ful, **EL**-e-phant"
+            ],
+            [
+              "**Spondee**",
+              "/ /",
+              "**HEART-BREAK**, **DEAD STOP**"
+            ]
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Poetry Foundation — Glossary of Poetic Terms",
+          "publisher": "Poetry Foundation",
+          "url": "https://www.poetryfoundation.org/learn/glossary-terms",
+          "resourceType": "Poetic Prosody Reference",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Unverified",
+          "note": "Authoritative definitions of meter, foot, scansion, and stanza forms. Open in browser to confirm live access."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.poetryfoundation.org/learn/glossary-terms"
+      ]
+    }
+  ]
+}

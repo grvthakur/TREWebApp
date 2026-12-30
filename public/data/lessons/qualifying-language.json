@@ -1,0 +1,204 @@
+{
+  "module": "qualifying-language",
+  "title": "Qualifying Language Notes",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "qualifying-language-01",
+      "title": "Chapter 1: Qualifying Hindi & English Grammar (Part-I)",
+      "module": "qualifying-language",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Chapter 1: Qualifying Hindi & English Grammar (Part-I)"
+        },
+        {
+          "type": "p",
+          "text": "QUALIFYING LANGUAGE | PART-I (MIN 9/30 TO PASS)"
+        },
+        {
+          "type": "h2",
+          "text": "Qualifying Language Notes"
+        },
+        {
+          "type": "p",
+          "text": "Concise Hindi grammar and basic English language rules to clear Part-I comfortably."
+        },
+        {
+          "type": "p",
+          "text": "**Levels:** Common for All Three Levels"
+        },
+        {
+          "type": "p",
+          "text": "**How to Use:** Read twice weekly and practise the 200 Qualifying questions in Folder 04."
+        },
+        {
+          "type": "h2",
+          "text": "1. Hindi Core Rules Sheet (Qualifying Part-I)"
+        },
+        {
+          "type": "p",
+          "text": "Time Budget Rule"
+        },
+        {
+          "type": "p",
+          "text": "Spend no more than 24 hours total (20–30 min/day during Days 1–48) on Qualifying Language. Since your English is already strong, clearing 9/30 requires just basic Hindi grammar revision plus careful Option-E restraint."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hindi Topic",
+            "Key Rules & Examples"
+          ],
+          "rows": [
+            [
+              "वर्णमाला (Phonology)",
+              "स्वर (11) व व्यंजन (33); अल्पप्राण (1,3,5) बनाम महाप्राण (2,4); अघोष (1,2) बनाम सघोष (3,4,5)।"
+            ],
+            [
+              "संधि (Sandhi)",
+              "स्वर संधि (दीर्घ, गुण, वृद्धि, यण, अयादि), व्यंजन संधि, विसर्ग संधि। उदाहरण: विद्या+आलय=विद्यालय; सु+आगत=स्वागत।"
+            ],
+            [
+              "समास (Samas)",
+              "अव्ययीभाव (यथाशक्ति), तत्पुरुष (राजपुत्र), कर्मधारय (नीलकमल), द्विगु (चौराहा), द्वंद्व (माता-पिता), बहुव्रीहि (दशानन)।"
+            ],
+            [
+              "उपसर्ग व प्रत्यय",
+              "शब्द के आरंभ में उपसर्ग (अति, प्र, सु, अप) तथा अंत में प्रत्यय (-आहट, -ता, -इक)।"
+            ],
+            [
+              "तत्सम–तद्भव",
+              "तत्सम (संस्कृत से सीधे: अग्नि, दुग्ध, सूर्य) | तद्भव (बदले रूप: आग, दूध, सूरज)।"
+            ],
+            [
+              "मुहावरे एवं लोकोक्तियाँ",
+              "नौ दो ग्यारह होना (भाग जाना), आग बबूला होना (अत्यंत क्रोधित), ईद का चाँद होना (बहुत कम दिखना), अधजल गगरी छलकत जाए।"
+            ],
+            [
+              "शुद्ध वर्तनी व विलोम",
+              "कवयित्री (शुद्ध), उज्ज्वल, आशीर्वाद, संन्यासी। विलोम: आस्तिक/नास्तिक, अनुकूल/प्रतिकूल, स्थावर/जंगम।"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. English Qualifying Quick Check (Part-I)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "English Area",
+            "Quick Reference"
+          ],
+          "rows": [
+            [
+              "Basic Articles & Prepositions",
+              "an hour, a university, in the morning, on Monday, at 5 pm, fond of, good at."
+            ],
+            [
+              "Subject-Verb & Tense Quick",
+              "One of the boys is..., Neither Ram nor his friends are..., He went yesterday."
+            ],
+            [
+              "Basic Antonyms/Synonyms",
+              "Ancient/Modern, Brave/Timid, Abundant/Scarce, Honest/Deceitful."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Master: Complete Qualifying Hindi Grammar Reference (22 Marks)"
+        },
+        {
+          "type": "p",
+          "text": "BPSC TRE Part-I Qualifying Language has 30 questions (English: 8 Qs + Hindi/Urdu/Bengali: 22 Qs). Candidates must score at least 9/30 (30%) with ZERO negative marking to qualify for Part-II & Part-III merit evaluation."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "हिंदी व्याकरण खंड",
+            "प्रमुख नियम / पहचान",
+            "महत्वपूर्ण उदाहरण"
+          ],
+          "rows": [
+            [
+              "संधि (Sandhi)",
+              "स्वर संधि (दीर्घ, गुण, वृद्धि, यण, अयादि), व्यंजन संधि, विसर्ग संधि।",
+              "विद्यालय = विद्या+आलय (दीर्घ); सूर्योदय = सूर्य+उदय (गुण); सदैव = सदा+एव (वृद्धि); अत्याचार = अति+आचार (यण); नयन = ने+अन (अयादि)।"
+            ],
+            [
+              "समास (Samas)",
+              "अव्ययीभाव (पहला पद प्रधान), तत्पुरुष (दूसरा पद, कारक चिह्न लोप), कर्मधारय (विशेषण-विशेष्य), द्विगु (संख्यावाचक), द्वंद्व (और/या), बहुव्रीहि (अन्य अर्थ)।",
+              "यथाशक्ति (अव्ययीभाव); राजपुत्र (तत्पुरुष); नीलकमल (कर्मधारय); त्रिनेत्र/चौराहा (द्विगु/बहुव्रीहि); माता-पिता (द्वंद्व); पीतांबर (बहुव्रीहि)।"
+            ],
+            [
+              "उपसर्ग एवं प्रत्यय",
+              "उपसर्ग शब्द के आरंभ में और प्रत्यय शब्द के अंत में जुड़ते हैं।",
+              "प्र + हार = प्रहार; सु + पथ = सुपथ; लिख + आवट = लिखावट; दया + लु = दयालु।"
+            ],
+            [
+              "तत्सम एवं तद्भव",
+              "संस्कृत के मूल शब्द = तत्सम; हिंदी में परिवर्तित रूप = तद्भव।",
+              "अग्नि → आग; दुग्ध → दूध; क्षेत्र → खेत; रात्रि → रात; हस्त → हाथ; सर्प → साँप।"
+            ],
+            [
+              "कारक (8 भेद)",
+              "कर्ता (ने), कर्म (को), करण (से/द्वारा), संप्रदान (को/के लिए), अपादान (से - अलग होने में), संबंध (का/के/की), अधिकरण (में/पर), संबोधन (हे/अरे)।",
+              "'पेड़ से पत्ता गिरा' = अपादान कारक; 'राम ने रावण को बाण से मारा' = करण कारक।"
+            ],
+            [
+              "रस एवं प्रमुख अलंकार",
+              "9 प्रमुख रस (स्थायी भाव); अनुप्रास, यमक, श्लेष, उपमा, रूपक, उत्प्रेक्षा, अतिशयोक्ति।",
+              "कनक-कनक ते सौ गुनी = यमक; पीपर पात सरिस मन डोला = उपमा; चारु चंद्र की चंचल किरणें = अनुप्रास।"
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Qualifying English Quick Scoring Tips (8 Marks)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Articles (a/an/the):** Choose strictly by sound (a university, an hour, an M.A., an honest man).",
+            "**Basic Tenses & Subject–Verb Agreement:** Watch singular/plural subjects with 'each', 'every', 'neither...nor', 'along with'.",
+            "**Prepositions & Common Vocabulary:** High-frequency time/place prepositions (at/on/in/since/for), basic synonyms, antonyms, and correctly spelled words.",
+            "Attempt all 30 Part-I questions — there is ZERO negative marking in Qualifying Language!"
+          ]
+        }
+      ],
+      "readingMinutes": 22,
+      "learnMasterRevise": true,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "BPSC Official Recruitment Portal",
+          "publisher": "BPSC",
+          "url": "https://bpsc.bihar.gov.in/",
+          "resourceType": "Official Exam Authority",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Official notifications confirming Part-I qualifying language criteria."
+        }
+      ],
+      "sourceUrls": [
+        "https://bpsc.bihar.gov.in/"
+      ],
+      "sourceRefs": [
+        "BPSC — BPSC Official Recruitment Portal"
+      ]
+    }
+  ]
+}

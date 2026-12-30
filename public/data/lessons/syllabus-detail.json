@@ -1,0 +1,1530 @@
+{
+  "module": "syllabus-detail",
+  "title": "Three-Level Official Syllabus",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "syllabus-detail-01",
+      "title": "Chapter 1: Official Level-Wise Syllabus (Advt. 15/2026)",
+      "module": "syllabus-detail",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Official Level-Wise Syllabus Prescriptions (Advt. No. 15/2026)"
+        },
+        {
+          "type": "p",
+          "text": "Mandatory Syllabus Fidelity Disclosure"
+        },
+        {
+          "type": "p",
+          "text": "In Advertisement No. 15/2026 (Pages 13-14) and on the official BPSC Syllabus portal (https://bpsc.bihar.gov.in/syllabus/), BPSC has NOT published a separate, granular chapter-by-chapter list for TRE-4 English."
+        },
+        {
+          "type": "p",
+          "text": "Instead, BPSC prescribes a curriculum-referenced framework tying content to Bihar SCERT / NCERT school curricula while elevating question difficulty to the candidate's minimum academic qualification (Graduation for 6-8 & 9-10; Post- Graduation for 11-12)."
+        },
+        {
+          "type": "p",
+          "text": "Every detailed subtopic in this package is transparently tagged as Official Direct, Curriculum-Derived (SCERT/NCERT), or Supplementary / Pending PYQ Audit."
+        },
+        {
+          "type": "p",
+          "text": "1.1 Verbatim Official Wording — Level 1: Middle School (Classes 6-8)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Exact Hindi Text (Advt. 15/2026, Page 13, Item 2)",
+            "Accurate English Translation",
+            "Academic Standard"
+          ],
+          "rows": [
+            [
+              "Part-I (30 Q)",
+              "अंग्रेज़ी एवं हिन्दी/उर्दू/बंग्ला भाषा का व्यावहारिक ज्ञान। इस भाग में अर्हतांक कम से कम 30 प्रतिशत अनिवार्य होगा।",
+              "Practical knowledge of English and Hindi/Urdu/Bangla language. Min 30% qualifying marks mandatory.",
+              "Practical Proficiency (Qualifying)"
+            ],
+            [
+              "Part-II (40 Q)",
+              "प्राथमिक गणित, सामान्य जागरूकता, सामान्य विज्ञान, भारतीय राष्ट्रीय आंदोलन एवं भूगोल शामिल हैं। सामान्य अध्ययन पत्र के पाठ्यक्रम SCERT से संबंधित होंगे, लेकिन इसका स्तर उम्मीदवार हेतु निर्धारित न्यूनतम अर्हता के आलोक में होगा।",
+              "Includes Elementary Math, General Awareness, General Science, Indian National Movement & Geography. SCERT-linked syllabus; standard aligned to min. qualification.",
+              "Middle SCERT topics at Graduate level"
+            ],
+            [
+              "Part-III (80 Q)",
+              "विषय पत्र (अंग्रेज़ी): उपरोक्त सभी विषय पत्रों के पाठ्यक्रम SCERT/NCERT से सम्बन्धित होंगे, लेकिन इसका स्तर उम्मीदवार हेतु निर्धारित न्यूनतम अर्हता के आलोक में होगा।",
+              "Concerned Subject (English): Syllabus related to SCERT/NCERT; difficulty aligned to candidate's minimum qualification (Graduation).",
+              "Classes 6-8 SCERT/NCERT at Graduate level"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "1.2 Verbatim Official Wording — Level 2: Secondary School (Classes 9-10)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Exact Hindi Text (Advt. 15/2026, Pages 13-14, Item 3)",
+            "Accurate English Translation",
+            "Academic Standard"
+          ],
+          "rows": [
+            [
+              "Part-I (30 Q)",
+              "अंग्रेज़ी एवं हिन्दी/उर्दू/बंग्ला भाषा का व्यावहारिक ज्ञान। कम से कम 30 प्रतिशत अनिवार्य।",
+              "Practical knowledge of English and Hindi/Urdu/Bangla; min 30% qualifying.",
+              "Practical Proficiency"
+            ],
+            [
+              "Part-II (40 Q)",
+              "एक सामान्य अध्ययन पत्र है, जिसके प्रश्न माध्यमिक विद्यालय के पाठ्यक्रम से संबंधित होंगे... प्राथमिक गणित, सामान्य जागरूकता, सामान्य विज्ञान, भारतीय राष्ट्रीय आंदोलन एवं भूगोल शामिल हैं।",
+              "GS paper whose questions relate to Secondary School curriculum (SCERT), at minimum qualification (Graduation) standard.",
+              "Secondary SCERT at Graduate level"
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 2,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "BPSC Official Syllabus Portal",
+          "publisher": "BPSC",
+          "url": "https://bpsc.bihar.gov.in/",
+          "resourceType": "Official Exam Authority",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Authoritative recruitment notifications and syllabus documents."
+        }
+      ],
+      "sourceUrls": [
+        "https://bpsc.bihar.gov.in/"
+      ],
+      "sourceRefs": [
+        "BPSC — BPSC Official Syllabus Portal"
+      ]
+    },
+    {
+      "id": "syllabus-detail-02",
+      "title": "2. Master Syllabus Traceability Matrix (52 Official & Derived Topics)",
+      "module": "syllabus-detail",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "2. Master Syllabus Traceability Matrix (52 Official & Derived Topics)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Exact Hindi Text (Advt. 15/2026, Pages 13-14, Item 3)",
+            "Accurate English Translation",
+            "Academic Standard"
+          ],
+          "rows": [
+            [
+              "Part-III (80 Q)",
+              "माध्यमिक विद्यालय (वर्ग 9-10) अंग्रेज़ी: उपरोक्त विषय पत्रों के पाठ्यक्रम SCERT/NCERT से सम्बन्धित होंगे, लेकिन इसका स्तर उम्मीदवार हेतु निर्धारित न्यूनतम अर्हता के आलोक में होगा।",
+              "Secondary (9-10) English: Related to SCERT/NCERT curriculum; standard aligned to minimum qualification (Graduation).",
+              "Classes 9-10 SCERT/NCERT at Graduate level"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "1.3 Verbatim Official Wording — Level 3: Higher Secondary (Classes 11-12)"
+        },
+        {
+          "type": "p",
+          "text": "Part Exact Hindi Text (Advt. 15/2026, Page 14, Item 4) Accurate English Translation Academic Standard"
+        },
+        {
+          "type": "p",
+          "text": "Part-I (30 Q)"
+        },
+        {
+          "type": "p",
+          "text": "Practical knowledge of English and Hindi/Urdu/Bangla; min 30% qualifying."
+        },
+        {
+          "type": "p",
+          "text": "Practical Proficiency"
+        },
+        {
+          "type": "hindi",
+          "text": "अंग्रेज़ी एवं हिन्दी/उर्दू/बंग्ला भाषा का"
+        },
+        {
+          "type": "hindi",
+          "text": "व्यावहारिक ज्ञान। कम से कम 30 प्रतिशत"
+        },
+        {
+          "type": "p",
+          "text": "अनिवार्य।"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Exact Hindi Text (Advt. 15/2026, Page 14, Item 4)",
+            "Accurate English Translation",
+            "Academic Standard"
+          ],
+          "rows": [
+            [
+              "Part-II (40 Q)",
+              "उच्च माध्यमिक विद्यालय के पाठ्यक्रम से संबंधित होंगे... प्राथमिक गणित, सामान्य जागरूकता, सामान्य विज्ञान, भारतीय राष्ट्रीय आंदोलन एवं भूगोल शामिल हैं।",
+              "GS paper related to Higher Secondary School curriculum (SCERT), at minimum qualification (Post- Graduation) standard.",
+              "Higher Sec. SCERT at PG level"
+            ],
+            [
+              "Part-III (80 Q)",
+              "उच्च माध्यमिक विद्यालय (वर्ग 11-12) अंग्रेज़ी: उपरोक्त विषय पत्रों के पाठ्यक्रम SCERT/NCERT से सम्बन्धित होंगे, लेकिन इसका स्तर उम्मीदवार हेतु निर्धारित न्यूनतम अर्हता के आलोक में होगा।",
+              "Higher Secondary (11-12) English: Related to SCERT/NCERT curriculum; standard aligned to minimum qualification (Post-Graduation).",
+              "Classes 11-12 SCERT/NCERT at PG level"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topic ID",
+            "Topic Name",
+            "Subtopics",
+            "Levels",
+            "Official Ref.",
+            "Page",
+            "Textbooks / Books",
+            "Chapter",
+            "sDepth",
+            "PYQ Evidence",
+            "Priori",
+            "tyClass."
+          ],
+          "rows": [
+            [
+              "ENG - G01",
+              "Parts of Speech & Nouns",
+              "Noun types, Number, Gender, Case, Determiners",
+              "6-8, 9- 10, 11- 12",
+              "SCERT/NCERT Practical Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; SCERT Radiance",
+              "Ch.1-8 / Basic",
+              "Grad uate- PG",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official Derived"
+            ],
+            [
+              "ENG - G02",
+              "Pronouns & Agreement",
+              "Personal, Relative, Reflexive, Indefinite, Antecedent",
+              "6-8, 9- 10, 11- 12",
+              "SCERT/NCERT Practical Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Bakshi",
+              "Prono uns Ch.",
+              "Grad uate",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official Derived"
+            ],
+            [
+              "ENG - G03",
+              "Adjectives & Comparison",
+              "Kinds, Order, Positive/Comparative/Superlati ve",
+              "6-8, 9- 10, 11- 12",
+              "SCERT/NCERT Practical Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Panorama",
+              "Adjecti ves Ch.",
+              "Grad uate",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official Derived"
+            ],
+            [
+              "ENG - G04",
+              "Adverbs & Inversion",
+              "Manner, Frequency, Degree, Inversion rules",
+              "6-8, 9- 10, 11- 12",
+              "SCERT/NCERT Practical Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Bakshi",
+              "Adver bs Ch.",
+              "Grad uate- PG",
+              "Pending PYQ Audit",
+              "Prior ity B",
+              "Official Derived"
+            ],
+            [
+              "ENG - G05",
+              "Verbs & Modals",
+              "Transitive/Intransitive, Auxiliaries, Modal nuances",
+              "6-8, 9- 10, 11- 12",
+              "SCERT/NCERT Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Radiance 1-3",
+              "Verbs/ Modal s",
+              "Grad uate",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official Derived"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Topic ID"
+        },
+        {
+          "type": "p",
+          "text": "Topic Name Subtopics Levels Official Ref. Page Textbooks / Books"
+        },
+        {
+          "type": "p",
+          "text": "ChaptersDepth PYQ"
+        },
+        {
+          "type": "p",
+          "text": "PriorityClass."
+        },
+        {
+          "type": "p",
+          "text": "Evidence"
+        },
+        {
+          "type": "p",
+          "text": "ENG - G06"
+        },
+        {
+          "type": "p",
+          "text": "Tenses & Aspects"
+        },
+        {
+          "type": "p",
+          "text": "12 Tenses, Sequence of Tenses, Time clauses"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9- 10, 11- 12"
+        },
+        {
+          "type": "p",
+          "text": "SCERT/NCERT Grammar"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Wren & Martin; Bakshi"
+        },
+        {
+          "type": "p",
+          "text": "Tenses Ch."
+        },
+        {
+          "type": "p",
+          "text": "Grad uate- PG"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "ENG - G07"
+        },
+        {
+          "type": "p",
+          "text": "Subject-Verb Agreement"
+        },
+        {
+          "type": "p",
+          "text": "Syntax rules, Collective, Either/Neither, Proximity"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9- 10, 11- 12"
+        },
+        {
+          "type": "p",
+          "text": "SCERT/NCERT Grammar"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Wren & Martin; Bakshi"
+        },
+        {
+          "type": "p",
+          "text": "Conco rd Ch."
+        },
+        {
+          "type": "p",
+          "text": "Grad uate- PG"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "ENG - G08"
+        },
+        {
+          "type": "p",
+          "text": "Articles & Determiners"
+        },
+        {
+          "type": "p",
+          "text": "Definite, Indefinite, Zero Article, Quantifiers"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9- 10, 11- 12"
+        },
+        {
+          "type": "p",
+          "text": "SCERT/NCERT Grammar"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Wren & Martin; NCERT 6-10"
+        },
+        {
+          "type": "p",
+          "text": "Article s Ch."
+        },
+        {
+          "type": "p",
+          "text": "Grad uate"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "ENG - G09"
+        },
+        {
+          "type": "p",
+          "text": "Prepositions & Fixed Usage"
+        },
+        {
+          "type": "p",
+          "text": "Time, Place, Movement, Fixed Prepositional Phrases"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9- 10, 11- 12"
+        },
+        {
+          "type": "p",
+          "text": "SCERT/NCERT Grammar"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Wren & Martin; Bakshi"
+        },
+        {
+          "type": "p",
+          "text": "Prepos itions"
+        },
+        {
+          "type": "p",
+          "text": "Grad uate- PG"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topic ID",
+            "Topic Name",
+            "Subtopics",
+            "Levels",
+            "Official Ref.",
+            "Page",
+            "Textbooks / Books",
+            "Chapte",
+            "rsDept",
+            "hPYQ Evidence",
+            "Prior",
+            "itCylass."
+          ],
+          "rows": [
+            [
+              "EN G- G10",
+              "Conjunctions & Connectors",
+              "Coordinating, Subordinating, Correlative",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Panorama",
+              "Conju nction s",
+              "Gra dua te",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- G11",
+              "Active & Passive Voice",
+              "Tense conversions, Imperatives, Modals, Interrogatives",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Bakshi",
+              "Voice Ch.",
+              "Gra dua te",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- G12",
+              "Direct & Indirect Speech",
+              "Reporting statements, questions, commands, exclamations",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Bakshi",
+              "Narrati on Ch.",
+              "Gra dua te",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- G13",
+              "Clauses & Phrases",
+              "Noun, Adjective/Relative, Adverb Clauses, Phrase types",
+              "6-8, 9-10, 11-12",
+              "Secondary/HS SCERT Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Beehive/First Flight",
+              "Clause s Ch.",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- G14",
+              "Non-Finite Verbs",
+              "Gerunds, Infinitives, Participles (Dangling/Split)",
+              "9-10, 11- 12 (6-8 basic)",
+              "Secondary/HS Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Panorama 1- 2",
+              "Non- Finites",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- G15",
+              "Sentence Transformatio n",
+              "Simple/Compound/Complex, Affirmative/Negative, Degree",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Rainbow 1-2",
+              "Synthe sis/Tra ns.",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- G16",
+              "Conditionals & Question Tags",
+              "Zero, 1st, 2nd, 3rd, Mixed Conditionals; Tag rules",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Grammar",
+              "Advt p.13- 14",
+              "Wren & Martin; Bakshi",
+              "Condit ionals",
+              "Gra dua te",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- G17",
+              "Punctuation & Mechanics",
+              "Comma, Semicolon, Colon, Apostrophe, Hyphen, Capitalization",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Writing Mechanics",
+              "Advt p.13- 14",
+              "Wren & Martin; NCERT",
+              "Punctu ation",
+              "Gra dua te",
+              "Pending PYQ Audit",
+              "Prio rity B",
+              "Official Derived"
+            ],
+            [
+              "EN G- G18",
+              "Error Detection & Parajumbles",
+              "Spotting Errors, Sentence Improvement, Rearrangement",
+              "6-8, 9-10, 11-12",
+              "Exam Application of Grammar",
+              "Advt p.13- 14",
+              "S.P. Bakshi; PYQs",
+              "Practic e Sets",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- V01",
+              "Synonyms & Antonyms",
+              "High-frequency academic & textbook vocabulary",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Lexis & Grad standard",
+              "Advt p.13- 14",
+              "S.P. Bakshi; SCERT Glossaries",
+              "Vocab Units",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Official Derived"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topic ID",
+            "Topic Name",
+            "Subtopics",
+            "Levels",
+            "Official Ref.",
+            "Page",
+            "Textbooks / Books",
+            "Chapte",
+            "rDsept",
+            "hPYQ Evidence",
+            "Prior",
+            "itCylass."
+          ],
+          "rows": [
+            [
+              "EN G- V02",
+              "One-Word Substitutions",
+              "Concise lexical equivalents",
+              "6-8, 9-10, 11-12",
+              "Exam Vocabulary",
+              "Advt p.13- 14",
+              "S.P. Bakshi",
+              "OWS Ch.",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- V03",
+              "Idioms & Phrases",
+              "Figurative idioms in prose & exams",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT & Exam Lexis",
+              "Advt p.13- 14",
+              "S.P. Bakshi; NCERT/SCERT",
+              "Idiom s Ch.",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- V04",
+              "Phrasal Verbs & Collocations",
+              "Verb + particle meanings & contextual usage",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT Lexis",
+              "Advt p.13- 14",
+              "Wren & Martin; Bakshi",
+              "Phras al Verbs",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official Derived"
+            ],
+            [
+              "EN G- V05",
+              "Word Formation, Roots & Affixes",
+              "Prefixes, Suffixes, Latin/Greek roots, Derivatives",
+              "6-8, 9-10, 11-12",
+              "SCERT Word Study",
+              "Advt p.13- 14",
+              "SCERT Radiance/Panor ama; Bakshi",
+              "Word Forma tion",
+              "Gra duat e",
+              "Pending PYQ Audit",
+              "Prior ity B",
+              "Official Derived"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Topic ID"
+        },
+        {
+          "type": "p",
+          "text": "Topic Name Subtopics Levels Official Ref. Page Textbooks / Books"
+        },
+        {
+          "type": "p",
+          "text": "ChaptersDepthPYQ"
+        },
+        {
+          "type": "p",
+          "text": "PriorityClass."
+        },
+        {
+          "type": "p",
+          "text": "Evidence"
+        },
+        {
+          "type": "p",
+          "text": "EN G- V06"
+        },
+        {
+          "type": "p",
+          "text": "Homonyms, Homophones, Confusables"
+        },
+        {
+          "type": "p",
+          "text": "Pairs of confusing words (affect/effect, etc.)"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9-10, 11-12 SCERT/NCERT Exercises"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Wren & Martin; Bakshi"
+        },
+        {
+          "type": "p",
+          "text": "Confu sed Words"
+        },
+        {
+          "type": "p",
+          "text": "Gra duat e"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity B"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "EN G- V07"
+        },
+        {
+          "type": "p",
+          "text": "Spelling & Contextual Cloze"
+        },
+        {
+          "type": "p",
+          "text": "Correct spelling rules & Cloze passage fill-ins"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9-10, 11-12 Practical English Proficiency"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "S.P. Bakshi; Practice"
+        },
+        {
+          "type": "p",
+          "text": "Spelli ng/Cl oze"
+        },
+        {
+          "type": "p",
+          "text": "Gra d- PG"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity B"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "EN G- R01"
+        },
+        {
+          "type": "p",
+          "text": "Unseen Prose Comprehension (Factual)"
+        },
+        {
+          "type": "p",
+          "text": "Main idea, factual retrieval, vocabulary in context"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9-10, 11-12 SCERT/NCERT Reading Skills"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "SCERT/NCERT Passages; Practice"
+        },
+        {
+          "type": "p",
+          "text": "Unsee n Prose"
+        },
+        {
+          "type": "p",
+          "text": "Gra d- PG"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "EN G- R02"
+        },
+        {
+          "type": "p",
+          "text": "Analytical & Inferential RC"
+        },
+        {
+          "type": "p",
+          "text": "Inference, author's tone, purpose, argument structure"
+        },
+        {
+          "type": "p",
+          "text": "9-10, 11- 12 (6-8 mod.)"
+        },
+        {
+          "type": "p",
+          "text": "Secondary/HS Reading Skills"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Class 9-12 NCERT/SCERT; Practice"
+        },
+        {
+          "type": "p",
+          "text": "Analyt ical RC"
+        },
+        {
+          "type": "p",
+          "text": "Gra d- PG"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "EN G- R03"
+        },
+        {
+          "type": "p",
+          "text": "Unseen Poetry Comprehension"
+        },
+        {
+          "type": "p",
+          "text": "Theme, tone, imagery, poetic stanza inference"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9-10, 11-12 SCERT/NCERT Poetry Sections"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Radiance/Panor ama/Rainbow Poems"
+        },
+        {
+          "type": "p",
+          "text": "Poetry RC"
+        },
+        {
+          "type": "p",
+          "text": "Gra d- PG"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Derived"
+        },
+        {
+          "type": "p",
+          "text": "EN G- T01"
+        },
+        {
+          "type": "p",
+          "text": "Bihar SCERT Radiance (Classes 6-8)"
+        },
+        {
+          "type": "p",
+          "text": "All chapters of Radiance Parts 1, 2, 3 (prose/poetry)"
+        },
+        {
+          "type": "p",
+          "text": "6-8 (Core), 9-10/11- 12 (Ref)"
+        },
+        {
+          "type": "p",
+          "text": "SCERT Curriculum (Advt p.13)"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13"
+        },
+        {
+          "type": "p",
+          "text": "SCERT Radiance 1, 2, 3 All Chapt ers"
+        },
+        {
+          "type": "p",
+          "text": "Mid dle + Gra d"
+        },
+        {
+          "type": "p",
+          "text": "Pending PYQ Audit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Core"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topi ID",
+            "cTopic Name",
+            "Subtopics",
+            "Levels",
+            "Official Ref.",
+            "Page",
+            "Textbooks / Books",
+            "Chap",
+            "tDeresp",
+            "thPYQ Evidence",
+            "Prior",
+            "itCylass."
+          ],
+          "rows": [
+            [
+              "EN G- T02",
+              "Bihar SCERT Panorama (Classes 9-10)",
+              "All chapters of Panorama Parts 1 & 2 (prose/poetry)",
+              "9-10 (Core), 11- 12 (Ref)",
+              "SCERT Curriculum (Advt p.13-14)",
+              "Advt p.13- 14",
+              "SCERT Panorama 1 & 2",
+              "All Cha pter s",
+              "Sec . + Gra d",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al Core"
+            ],
+            [
+              "EN G- T03",
+              "Bihar SCERT Rainbow & Story of English",
+              "Rainbow 1 & 2 + The Story of English (Cl. 11-12)",
+              "11-12 (Core), 9- 10 (Ref)",
+              "SCERT Curriculum (Advt p.14)",
+              "Advt p.14",
+              "SCERT Rainbow 1-2; Story of Eng.",
+              "All Cha pter s",
+              "HS + PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al Core"
+            ],
+            [
+              "EN G- T04",
+              "NCERT English Textbooks (Classes 6-12)",
+              "Poorvi/Honeysuckle, Honeycomb, Honeydew, Beehive, First Flight, Hornbill, Flamingo",
+              "6-8, 9-10, 11-12",
+              "NCERT Curriculum (Advt p.13-14)",
+              "Advt p.13- 14",
+              "NCERT Class 6- 12 Texts",
+              "All Cha pter s",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al Core"
+            ],
+            [
+              "EN G- L01",
+              "Old & Middle English Periods",
+              "Beowulf, Chaucer, Langland, Malory; Story of Eng.",
+              "11-12 (Core), 9- 10 (Intro)",
+              "Story of English + PG standard",
+              "Advt p.14",
+              "Edward Albert; Story of English",
+              "Ch. 1-3",
+              "PG / Gra d",
+              "Pending PYQ Audit",
+              "Prio rity B",
+              "Offici al/PG"
+            ],
+            [
+              "EN G- L02",
+              "Renaissance & Elizabethan Age",
+              "Shakespeare, Marlowe, Spenser, Sidney, Bacon",
+              "9-10 (Mod), 11- 12 (Deep)",
+              "SCERT texts + PG/Grad standard",
+              "Advt p.13- 14",
+              "Edward Albert; Panorama/Rain bow",
+              "Ch. 4-5",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al/PG"
+            ],
+            [
+              "EN G- L03",
+              "Jacobean, Caroline & Puritan Ages",
+              "Donne, Metaphysicals, Milton, Webster, Jonson",
+              "11-12 (Core), 9- 10 (Sel.)",
+              "Rainbow Poems (Donne/Milton) + PG",
+              "Advt p.14",
+              "Edward Albert; Panorama/Rain bow",
+              "Ch. 5-6",
+              "PG / Gra d",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al/PG"
+            ],
+            [
+              "EN G- L04",
+              "Restoration, Augustan & Sensibility",
+              "Dryden, Pope, Swift, Addison, Steele, Johnson, Gray",
+              "9-10 (Sel.), 11-12 (Deep)",
+              "Panorama (Pope/Cowper) + PG",
+              "Advt p.13- 14",
+              "Edward Albert; Panorama 2",
+              "Ch. 7-9",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al/PG"
+            ],
+            [
+              "EN G- L05",
+              "Romantic Age (1798-1832)",
+              "Wordsworth, Coleridge, Blake, Byron, Shelley, Keats, Austen",
+              "6-8 (Poems), 9-10, 11- 12",
+              "Rainbow/NCERT Poems + Grad/PG",
+              "Advt p.13- 14",
+              "Edward Albert; Rainbow/NCER T",
+              "Ch. 10",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al/PG"
+            ],
+            [
+              "EN G- L06",
+              "Victorian Age (1832-1901)",
+              "Tennyson, Browning, Arnold, Dickens, Eliot, Hardy, Brontes",
+              "9-10, 11- 12",
+              "NCERT/SCERT + Grad/PG standard",
+              "Advt p.13- 14",
+              "Edward Albert; Rainbow",
+              "Ch. 11",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al/PG"
+            ],
+            [
+              "EN G- L07",
+              "Modern & Postmodern British Lit.",
+              "Yeats, Eliot, Auden, Brooke, Lawrence, Woolf, Orwell, Beckett",
+              "9-10, 11- 12",
+              "Rainbow (Auden, Eliot, Brooke, Lawr.)",
+              "Advt p.14",
+              "Edward Albert; Rainbow 1-2",
+              "Ch. 12- 13",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prio rity A",
+              "Offici al/PG"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topi ID",
+            "cTopic Name",
+            "Subtopics",
+            "Levels",
+            "Official Ref.",
+            "Page",
+            "Textbooks / Books",
+            "Chapte",
+            "rDsep",
+            "thPYQ Evidence",
+            "Priori",
+            "tyClass."
+          ],
+          "rows": [
+            [
+              "EN G- L08",
+              "American Literature",
+              "Whitman, Frost, Dickinson, Twain, Hemingway, Miller, King Jr.",
+              "6-8 (Intro), 9-10, 11- 12",
+              "SCERT/NCERT (Frost, Whitman, MLK)",
+              "Advt p.13- 14",
+              "Rainbow/Beehi ve/Flamingo",
+              "Sel. Autho rs",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official /PG"
+            ],
+            [
+              "EN G- L09",
+              "Indian English Literature",
+              "Tagore, Naidu, Narayan, Anand, Rao, Ezekiel, Kamala Das, Daruwalla",
+              "6-8, 9-10, 11-12",
+              "SCERT/NCERT (Naidu, Narayan, Das)",
+              "Advt p.13- 14",
+              "Radiance/Panor ama/Rainbow",
+              "Core Indian",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official /PG"
+            ],
+            [
+              "EN G- L10",
+              "Literary Forms, Devices & Figures",
+              "Sonnet, Elegy, Ode, Ballad, Drama, Novel, Metaphor, Irony, Meter",
+              "6-8 (Basic), 9-10, 11- 12",
+              "SCERT/NCERT Literary Analysis",
+              "Advt p.13- 14",
+              "M.H. Abrams; Story of English",
+              "Key Terms",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prior ity A",
+              "Official /PG"
+            ],
+            [
+              "EN G- L11",
+              "Literary Criticism & Theory",
+              "Aristotle, Dryden, Wordsworth, Coleridge, Arnold, Eliot, Intro Theory",
+              "11-12 (Core), 9- 10 (Basic)",
+              "PG standard (Advt p.14)",
+              "Advt p.14",
+              "B. Prasad / Abrams",
+              "Select ed Critics",
+              "PG (Sel .)",
+              "Pending PYQ Audit",
+              "Prior ity B",
+              "PG Standa rd"
+            ],
+            [
+              "EN G- X0 1",
+              "Phonetics, Speech Sounds & Stress",
+              "IPA Vowels/Consonants, Syllable, Word Stress, Intonation",
+              "6-8, 9-10, 11-12",
+              "SCERT Phonetics / Linguistics",
+              "Advt p.13- 14",
+              "Balasubramania n / NCERT",
+              "Core Phon etics",
+              "Gra d- PG",
+              "Pending PYQ Audit",
+              "Prior ity C",
+              "Supple mentar y"
+            ],
+            [
+              "EN G- X0 2",
+              "Morphology, Syntax & Semantics",
+              "Morphemes, Word structure, Phrase structure, Meaning relations",
+              "11-12 (PG), 9-10 (Basic)",
+              "PG Language Studies",
+              "Advt p.14",
+              "Intro Linguistics Notes",
+              "Core Units",
+              "PG",
+              "Pending PYQ Audit",
+              "Prior ity C",
+              "Supple mentar y"
+            ],
+            [
+              "EN G- X0 3",
+              "English Pedagogy & ELT (Audit)",
+              "Teaching methods, LSRW, Evaluation (ONLY if PYQ- supported)",
+              "Provisional / Audit",
+              "NOT explicitly listed in Advt 15/2026",
+              "Advt p.13- 14",
+              "Internal Notes (Do NOT import CTET)",
+              "Select ive",
+              "N/ A",
+              "Pending PYQ Audit",
+              "Supp leme ntary",
+              "Supple mentar y"
+            ],
+            [
+              "GS- 01",
+              "Elementary Mathematics",
+              "Number system, %, Profit/Loss, Ratio, Average, Time/Work, Mensuration",
+              "6-8, 9-10, 11-12",
+              "Advt. 15/2026 Part-II explicit",
+              "Advt p.13- 14",
+              "SCERT Class 6- 10 Math",
+              "Core Arith.",
+              "Gra d- PG",
+              "Official Explicit",
+              "Prior ity A",
+              "Official Explicit"
+            ],
+            [
+              "GS- 02",
+              "General Awareness & Current Affairs",
+              "National/Intl events, Bihar GK, Polity basics, Economy, Books/Awards",
+              "6-8, 9-10, 11-12",
+              "Advt. 15/2026 Part-II explicit",
+              "Advt p.13- 14",
+              "PIB / Bihar Govt / NCERT",
+              "12- mo Wind ow",
+              "Gra d- PG",
+              "Official Explicit",
+              "Prior ity A",
+              "Official Explicit"
+            ],
+            [
+              "GS- 03",
+              "General Science",
+              "Physics, Chemistry, Biology (SCERT 6-10 applied concepts)",
+              "6-8, 9-10, 11-12",
+              "Advt. 15/2026 Part-II explicit",
+              "Advt p.13- 14",
+              "SCERT/NCERT Sci 6-10",
+              "Core Sci.",
+              "Gra d- PG",
+              "Official Explicit",
+              "Prior ity A",
+              "Official Explicit"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Topic ID"
+        },
+        {
+          "type": "p",
+          "text": "Topic Name Subtopics Levels Official Ref. Page Textbooks / Books"
+        },
+        {
+          "type": "p",
+          "text": "ChaptersDepthPYQ"
+        },
+        {
+          "type": "p",
+          "text": "PriorityClass."
+        },
+        {
+          "type": "p",
+          "text": "Evidence"
+        },
+        {
+          "type": "p",
+          "text": "GS- 04 Indian National Movement"
+        },
+        {
+          "type": "p",
+          "text": "1857-1947 Freedom Struggle, Gandhi, Bihar's role (Champaran, 1942)"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9- 10, 11- 12"
+        },
+        {
+          "type": "p",
+          "text": "Advt. 15/2026 Part-II explicit"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "SCERT/NCERT History 8-12"
+        },
+        {
+          "type": "p",
+          "text": "Mode rn India"
+        },
+        {
+          "type": "p",
+          "text": "Gra d- PG"
+        },
+        {
+          "type": "p",
+          "text": "Official Explicit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Explicit"
+        },
+        {
+          "type": "p",
+          "text": "GS- 05 Geography (India & Bihar)"
+        },
+        {
+          "type": "p",
+          "text": "Physiography, Rivers, Monsoon, Agriculture, Minerals, Bihar Geography"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9- 10, 11- 12"
+        },
+        {
+          "type": "p",
+          "text": "Advt. 15/2026 Part-II explicit"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "SCERT/NCERT Geog 6-12"
+        },
+        {
+          "type": "p",
+          "text": "India & Bihar"
+        },
+        {
+          "type": "p",
+          "text": "Gra d- PG"
+        },
+        {
+          "type": "p",
+          "text": "Official Explicit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Explicit"
+        },
+        {
+          "type": "p",
+          "text": "LAN G- 01"
+        },
+        {
+          "type": "p",
+          "text": "Qualifying Language (Part-I)"
+        },
+        {
+          "type": "p",
+          "text": "Practical English + Hindi/Urdu/Bangla (min 30% = 9/30)"
+        },
+        {
+          "type": "p",
+          "text": "6-8, 9- 10, 11- 12"
+        },
+        {
+          "type": "p",
+          "text": "Advt. 15/2026 Part-I explicit"
+        },
+        {
+          "type": "p",
+          "text": "Advt p.13- 14"
+        },
+        {
+          "type": "p",
+          "text": "Basic Hindi & English Grammar"
+        },
+        {
+          "type": "p",
+          "text": "Qualif ying"
+        },
+        {
+          "type": "p",
+          "text": "Prac tical"
+        },
+        {
+          "type": "p",
+          "text": "Official Explicit"
+        },
+        {
+          "type": "p",
+          "text": "Prior ity A"
+        },
+        {
+          "type": "p",
+          "text": "Official Explicit"
+        }
+      ],
+      "readingMinutes": 17,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "NCERT Official Textbooks Portal",
+          "publisher": "NCERT",
+          "url": "https://ncert.nic.in/textbook.php",
+          "resourceType": "Official Textbook Portal",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Official school textbook syllabi referenced in BPSC TRE notifications."
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php"
+      ],
+      "sourceRefs": [
+        "NCERT — NCERT Official Textbooks Portal"
+      ]
+    }
+  ]
+}

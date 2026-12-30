@@ -1,0 +1,188 @@
+{
+  "sourceProject": "D:\\Learnings\\BPSC_TRE4_English_Complete_Preparation\\BPSC_TRE4_STUDENT_EDITION_FORMATTED",
+  "mcqsMigrated": 4794,
+  "mcqSections": {
+    "grammar": 680,
+    "vocabulary": 600,
+    "literature": 750,
+    "literary-terms": 200,
+    "textbooks-shared": 200,
+    "comprehension": 100,
+    "general-studies": 850,
+    "qualifying": 200,
+    "textbooks-68": 240,
+    "textbooks-910": 222,
+    "textbooks-1112": 234,
+    "pg-advanced": 518
+  },
+  "pyqsMigrated": 354,
+  "mockTestsBuilt": 30,
+  "dailyQuizzesBuilt": 90,
+  "weeklyTestsBuilt": 12,
+  "vocabularyMigrated": 955,
+  "lessonModules": [
+    {
+      "slug": "grammar",
+      "title": "English Grammar",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 18,
+      "sizeKB": 107.2
+    },
+    {
+      "slug": "literature",
+      "title": "English Literature",
+      "levels": [
+        "9-10",
+        "11-12"
+      ],
+      "count": 13,
+      "sizeKB": 77.4
+    },
+    {
+      "slug": "timeline",
+      "title": "Author & Work Timeline",
+      "levels": [
+        "9-10",
+        "11-12"
+      ],
+      "count": 2,
+      "sizeKB": 7.6
+    },
+    {
+      "slug": "terms",
+      "title": "Literary Terms & Devices",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 2,
+      "sizeKB": 8.1
+    },
+    {
+      "slug": "linguistics",
+      "title": "Criticism, Theory & Linguistics",
+      "levels": [
+        "11-12"
+      ],
+      "count": 3,
+      "sizeKB": 13.5
+    },
+    {
+      "slug": "pedagogy",
+      "title": "English Pedagogy (Reference)",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 1,
+      "sizeKB": 2.1
+    },
+    {
+      "slug": "comprehension",
+      "title": "Reading Comprehension Practice",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 1,
+      "sizeKB": 19.3
+    },
+    {
+      "slug": "comprehension-adv",
+      "title": "Advanced Reading Comprehension",
+      "levels": [
+        "9-10",
+        "11-12"
+      ],
+      "count": 1,
+      "sizeKB": 12.8
+    },
+    {
+      "slug": "revision",
+      "title": "Last-Minute Revision Sheets",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 3,
+      "sizeKB": 6.9
+    },
+    {
+      "slug": "ncert-scert",
+      "title": "NCERT & Bihar SCERT Revision",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 4,
+      "sizeKB": 20.3
+    },
+    {
+      "slug": "general-studies",
+      "title": "General Studies & Worked Maths",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 4,
+      "sizeKB": 21.5
+    },
+    {
+      "slug": "bihar-ca",
+      "title": "Bihar Special & Current Affairs",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 2,
+      "sizeKB": 8.0
+    },
+    {
+      "slug": "qualifying-language",
+      "title": "Qualifying Language Notes",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 1,
+      "sizeKB": 3.5
+    },
+    {
+      "slug": "exam-info",
+      "title": "Official Notification & Pattern",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 1,
+      "sizeKB": 19.6
+    },
+    {
+      "slug": "syllabus-detail",
+      "title": "Three-Level Official Syllabus",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "count": 2,
+      "sizeKB": 25.8
+    }
+  ],
+  "searchIndexEntries": 1367,
+  "studyPlanDays": 90,
+  "studyPlanHours": 720
+}

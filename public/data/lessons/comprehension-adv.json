@@ -1,0 +1,210 @@
+{
+  "module": "comprehension-adv",
+  "title": "Advanced Reading Comprehension",
+  "levels": [
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "comprehension-adv-01",
+      "title": "Chapter 1: Extended & Postgraduate Unseen Passages",
+      "module": "comprehension-adv",
+      "levels": [
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "0. Extended Reading Comprehension Pack (V3 — All 3 Levels)"
+        },
+        {
+          "type": "p",
+          "text": "COMMON + LEVEL-TAGGED — 6 NEW FULL PASSAGES"
+        },
+        {
+          "type": "p",
+          "text": "Adds True Multi-Paragraph & Hard PG Unseen Texts"
+        },
+        {
+          "type": "p",
+          "text": "Edition had 8 full passages; V3 adds 6 brand-new full-length unseen passages (2 Cl. 6–8, 2 Cl. 9–10, 2 Hard PG Cl. 11– 12) with 24 analytical A–E MCQs covering tone, inference, irony, critical fallacy, and poetic scansion/rhyme."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 1: The Silk Weavers of Bhagalpur"
+        },
+        {
+          "type": "p",
+          "text": "6–8 SPECIFIC | Factual Prose"
+        },
+        {
+          "type": "p",
+          "text": "The Silk Weavers of Bhagalpur"
+        },
+        {
+          "type": "p",
+          "text": "Along the southern banks of the Ganga in Bihar lies Bhagalpur, famously celebrated as the 'Silk City' of India. For generations, artisan families here have transformed cocoons of the wild tasar silkworm into luminous golden fabric known across continents as Tussah or Kosa silk. Unlike glossy mulberry silk, tasar carries a naturally matte sheen and textured grain that breathe effortlessly through humid summers. Although mechanized powerlooms have raised daily output, handloom weavers warn that speed alone cannot replicate the rhythmic tension and subtle irregular warmth of human craftsmanship. Today, Geographical Indication (GI) tagging protects Bhagalpuri silk from cheap synthetic imitations, helping young cooperatives sell directly to global buyers without middlemen."
+        },
+        {
+          "type": "p",
+          "text": "Answers & Explanations"
+        },
+        {
+          "type": "p",
+          "text": "1. RCV3-1.1 → (B): Sentences 1–2 identify Bhagalpur's multi-generational tasar silk craft. 2. RCV3-1.2 → (B): Explicitly contrasted in sentence 3. 3. RCV3-1.3 → (B): Final sentence clearly states both benefits. 4. RCV3-1.4 → (B): Replicate = copy or reproduce accurately."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 2: The Village Well at Dawn"
+        },
+        {
+          "type": "p",
+          "text": "6–8 SPECIFIC | Unseen Poem"
+        },
+        {
+          "type": "p",
+          "text": "The Village Well at Dawn"
+        },
+        {
+          "type": "p",
+          "text": "Before the sun climbs up the mango bough, The clay pots gather at the stone-rimmed well; A creaking rope begins its gentle vow, And silver buckets break the sleeping spell. No hurried clock commands this morning choir— Just sparrows, laughter, and the rising day."
+        },
+        {
+          "type": "p",
+          "text": "Answers & Explanations"
+        },
+        {
+          "type": "p",
+          "text": "1. RCV3-2.1 → (B): bough/vow (A), well/spell (B) → ABAB. 2. RCV3-2.2 → (B): The clock is given the human"
+        },
+        {
+          "type": "p",
+          "text": "action of 'commanding'. 3. RCV3-2.3 → (B): Gentle imagery of dawn, sparrows, and laughter. 4. RCV3-2.4 → (B): Water glistening at dawn breaks the silence."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 3: Slow Thinking in a Hurried Century"
+        },
+        {
+          "type": "p",
+          "text": "9–10 SPECIFIC | Analytical Prose"
+        },
+        {
+          "type": "p",
+          "text": "Slow Thinking in a Hurried Century"
+        },
+        {
+          "type": "p",
+          "text": "Modern digital culture equates speed with intelligence: instant replies, rapid scrolling, and breathless summaries are praised as signs of efficiency. Yet genuine comprehension—whether grasping a quadratic proof or savouring a Shakespearean soliloquy—demands unhurried friction. When students rush through passages hunting solely for matching keywords, they sacrifice inferential depth and walk straight into subtle distractor traps. Cognitive researchers observe that pausing to paraphrase a paragraph in one's own words consolidates memory far more durably than re-reading it three times quickly. In an examination enforcing one-third negative marking, calm deliberation ceases to be a luxury; it becomes the decisive competitive edge."
+        },
+        {
+          "type": "p",
+          "text": "Answers & Explanations"
+        },
+        {
+          "type": "p",
+          "text": "1. RCV3-3.1 → (B): Sentence 1 states this explicitly. 2. RCV3-3.2 → (B): Directly supported by sentence 3. 3. RCV3-3.3 → (B): Sentence 4 cites cognitive research on paraphrasing. 4. RCV3-3.4 → (B): Reasoned argument advocating deliberate study."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 4: The Library That Survived the Flood"
+        },
+        {
+          "type": "p",
+          "text": "9–10 SPECIFIC | Literary Prose"
+        },
+        {
+          "type": "p",
+          "text": "The Library That Survived the Flood"
+        },
+        {
+          "type": "p",
+          "text": "Every August, when the Kosi swelled past its mud embankments, the villagers moved grain sacks and brass vessels to the high veranda of the old school. Yet Master Raghu always carried up a third bundle first: oilcloth- wrapped notebooks and water-stained classics donated over forty years. Neighbours teased him gently, asking whether pages could feed a hungry belly. He smiled and replied that while rice sustains the body through a monsoon, books sustain the spirit across decades. Years later, when three of his former pupils returned from Patna as teachers themselves, they rebuilt the library in brick— higher than the floodline."
+        },
+        {
+          "type": "p",
+          "text": "Answers & Explanations"
+        },
+        {
+          "type": "p",
+          "text": "1. RCV3-4.1 → (C): Sentence 2 identifies the oilcloth-wrapped books. 2. RCV3-4.2 → (B): Direct paraphrase of his reply. 3. RCV3-4.3 → (B): Symbolic tribute by his former pupils. 4. RCV3-4.4 → (B): Sustains learning through repeated hardship."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 5: Against Biographism in Close Reading"
+        },
+        {
+          "type": "p",
+          "text": "11–12 SPECIFIC | Hard Literary Criticism"
+        },
+        {
+          "type": "p",
+          "text": "Against Biographism in Close Reading"
+        },
+        {
+          "type": "p",
+          "text": "When a twentieth-century critic dismisses a lyric poem solely because its author held regrettable political views, or conversely certifies a mediocre verse as genius simply because its composer suffered tragic poverty, literature collapses into mere gossip. Formalist and New Critical thinkers rightly cautioned that biographical"
+        },
+        {
+          "type": "p",
+          "text": "sympathy often masquerades as aesthetic judgment. Yet an opposite dogmatism proves equally barren: pretending a Victorian factory novel floats in an ahistorical vacuum strips away the very social friction that charged its metaphors. The disciplined reader neither surrenders the text to the author's diary nor erases history from the margin; rather, context illuminates the canvas without replacing the painting."
+        },
+        {
+          "type": "p",
+          "text": "Answers & Explanations"
+        },
+        {
+          "type": "p",
+          "text": "1. RCV3-5.1 → (B): Targets crude biographism ignoring textual quality. 2. RCV3-5.2 → (B): Contrasts extreme ahistorical formalism with biographism. 3. RCV3-5.3 → (B): Balanced synthesis between text and context. 4. RCV3-5.4 → (B): Conflating author's life/suffering directly with textual value."
+        },
+        {
+          "type": "h2",
+          "text": "Passage 6: The Broken Compass"
+        },
+        {
+          "type": "p",
+          "text": "11–12 SPECIFIC | Hard Unseen Modernist Poem"
+        },
+        {
+          "type": "p",
+          "text": "The Broken Compass"
+        },
+        {
+          "type": "p",
+          "text": "We mapped the ocean with a borrowed star, And swore the needle pointed straight to truth; Yet rust crept quiet through the iron bar, And silver fog unmade the vows of youth. Not every harbour keeps the name it bore, Nor every silence hides a waiting shore."
+        },
+        {
+          "type": "p",
+          "text": "Answers & Explanations"
+        },
+        {
+          "type": "p",
+          "text": "1. RCV3-6.1 → (B): Parallels 'silver fog unmade the vows of youth'. 2. RCV3-6.2 → (B): Questioning inherited truths ('borrowed star', 'no waiting shore'). 3. RCV3-6.3 → (A): star/bar (A), truth/youth (B), bore/shore (C) → ABABCC. 4. RCV3-6.4 → (A): Fog acts as an agent unmaking abstract 'vows'."
+        }
+      ],
+      "readingMinutes": 11,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Literary Analysis & Close Reading",
+          "publisher": "Purdue Online Writing Lab (OWL)",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/index.html",
+          "resourceType": "University Literary Analysis Guide",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Analytical frameworks for unseen literary prose and poetry passages."
+        }
+      ],
+      "sourceUrls": [
+        "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/index.html"
+      ],
+      "sourceRefs": [
+        "Purdue Online Writing Lab (OWL) — Literary Analysis & Close Reading"
+      ]
+    }
+  ]
+}

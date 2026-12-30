@@ -1,0 +1,416 @@
+{
+  "module": "revision",
+  "title": "Last-Minute Revision Sheets",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "revision-01",
+      "title": "Chapter 1: Grammar & Vocabulary Rapid Revision Sheet",
+      "module": "revision",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Chapter 1: Grammar & Vocabulary Rapid Revision Sheet"
+        },
+        {
+          "type": "p",
+          "text": "FINAL REVISION | HIGH-YIELD TABLES & FACTS"
+        },
+        {
+          "type": "h2",
+          "text": "Last-Minute Revision Sheets"
+        },
+        {
+          "type": "p",
+          "text": "Rapid-fire revision sheets covering grammar traps, literary ages, authors, poetic terms, Maths formulas, Bihar facts, and exam-day tips."
+        },
+        {
+          "type": "p",
+          "text": "**Levels:** All Three Teaching Levels How to Use: Revise repeatedly during the final 10 days before the examination."
+        },
+        {
+          "type": "h2",
+          "text": "1. TRE-4 Exam Rules & High-Yield Strategy Cheat Sheet"
+        },
+        {
+          "type": "p",
+          "text": "NON-NEGOTIABLE EXAM-DAY RULE — OPTION 'E'"
+        },
+        {
+          "type": "p",
+          "text": "BPSC TRE-4 (Advt. 15/2026, p.15 & Option 'E' Notice 11.05.2026): −1/3 negative marking applies to EVERY"
+        },
+        {
+          "type": "hindi",
+          "text": "wrong answer AND every blank question left without bubbling Option 'E' (Not Attempted / प्रयास नहीं किया गया)."
+        },
+        {
+          "type": "p",
+          "text": "Never leave a bubble blank! If unsure after eliminating 2 options, evaluate risk; if guessing blindly, bubble E."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parameter",
+            "Classes 6–8",
+            "Classes 9–10",
+            "Classes 11–12"
+          ],
+          "rows": [
+            [
+              "English Vacancies",
+              "1,929",
+              "696",
+              "1,321"
+            ],
+            [
+              "Pattern (Qs / Marks / Time)",
+              "150 / 150 / 2h30m",
+              "150 / 150 / 2h30m",
+              "150 / 150 / 2h30m"
+            ],
+            [
+              "Part-I (Qualifying, min 9/30)",
+              "30 Q (8E+22H prov.)",
+              "30 Q (8E+22H prov.)",
+              "30 Q (8E+22H prov.)"
+            ],
+            [
+              "Part-II GS (Merit)",
+              "40 Q",
+              "40 Q",
+              "40 Q"
+            ],
+            [
+              "Part-III English (Merit)",
+              "80 Q (Grad std)",
+              "80 Q (Grad std)",
+              "80 Q (PG std)"
+            ],
+            [
+              "Tie-Breaker Order",
+              "Total → P-III → P-I → Age → Name",
+              "Total → P-III → P-I → Age → Name",
+              "Total → P-III → P-I → Age → Name"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Grammar Golden Rules (Zero-Error Rapid Recall)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rule Area",
+            "Must-Remember Formula / Exception"
+          ],
+          "rows": [
+            [
+              "Articles (Sound Rule)",
+              "AN before vowel SOUND (an honest, an MLA, an hour); A before consonant SOUND (a university, a one-way, a European)."
+            ],
+            [
+              "Subject-Verb Agreement",
+              "Each/Every/Neither of/The number of + SINGULAR verb. A number of + PLURAL. Neither..nor/Either..or → NEARER subject. Along with/As well as → FIRST subject."
+            ],
+            [
+              "Tenses & Conditionals",
+              "Type 1: If+ → will+. Type 2: If+were/ → would+. Type 3: If+had+V3 → would have+V3. Earlier of 2 past actions → Past Perfect."
+            ],
+            [
+              "Correlatives",
+              "Hardly/Scarcely...WHEN | No sooner...THAN | Although/Though...YET (never BUT) | Both...AND | Lest...SHOULD."
+            ],
+            [
+              "Fixed Prepositions",
+              "Prefer/Senior/Junior/Superior/Married → TO | Fond/Accused/Beware/Consist/Devoid/Afraid → OF | Die OF disease, FROM overwork | Insist ON | Congratulate ON | Abstained/Prevented FROM."
+            ],
+            [
+              "No Preposition After",
+              "Discuss, Describe, Enter (place), Resemble, Order (transitive), Return (no 'back')."
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 2,
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "revision-02",
+      "title": "3. English Literature Rapid Timeline (Periods & Pillars)",
+      "module": "revision",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "3. English Literature Rapid Timeline (Periods & Pillars)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rule Area",
+            "Must-Remember Formula / Exception"
+          ],
+          "rows": [
+            [
+              "Uncountables (Singular)",
+              "Advice, Information, Luggage, Furniture, Scenery, News, Poetry, Machinery — never add -s!"
+            ],
+            [
+              "Voice Exceptions",
+              "Known TO | Surprised AT | Filled WITH | 'Who' → 'By whom' | 'Forbade' (no extra 'not')."
+            ],
+            [
+              "Question Tags",
+              "I am → aren't I? | Let us → shall we? | Nobody/Never → POSITIVE tag | Imperative → will you?"
+            ],
+            [
+              "Pronoun Order",
+              "Good deed: 2-3-1 (You, he, and I). Mistake/confession: 1-2-3 (I, you, and he)."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Period Approx. Dates Signature Authors & Landmark Works"
+        },
+        {
+          "type": "p",
+          "text": "Old English c. 450–1066 Beowulf (Anon.), Caedmon, Bede"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Period",
+            "Approx. Dates",
+            "Signature Authors & Landmark Works"
+          ],
+          "rows": [
+            [
+              "Middle English",
+              "1066–1500",
+              "Chaucer (Canterbury Tales), Langland (Piers Plowman), Malory (Le Morte d'Arthur, 1485)"
+            ],
+            [
+              "Renaissance / Eliz.",
+              "1500–1603",
+              "More (Utopia 1516), Spenser (Faerie Queene), Marlowe (Dr Faustus), Shakespeare (Hamlet 1601)"
+            ],
+            [
+              "Jacobean / Caroline",
+              "1603–1649",
+              "Shakespeare (Macbeth/Lear/Othello/Tempest), Jonson (Volpone), Webster, Donne, Herbert"
+            ],
+            [
+              "Puritan / Restoration",
+              "1649–1700",
+              "Milton (Paradise Lost 1667), Bunyan (Pilgrim's Progress 1678), Dryden, Congreve (1700)"
+            ],
+            [
+              "Augustan / Sensibility",
+              "1700–1798",
+              "Pope (Rape of the Lock), Swift (Gulliver 1726), Defoe, Richardson, Fielding, Johnson (Dict. 1755), Gray"
+            ],
+            [
+              "Romantic Age",
+              "1798–1837",
+              "Lyrical Ballads (1798), Wordsworth, Coleridge, Shelley, Keats, Byron, Austen, Lamb, Scott"
+            ],
+            [
+              "Victorian Age",
+              "1837–1901",
+              "Dickens, Brontës, George Eliot, Hardy, Tennyson (In Memoriam 1850), Browning, Arnold, Wilde"
+            ],
+            [
+              "Modern Age",
+              "1901–1945",
+              "T. S. Eliot (Waste Land 1922), Yeats, Joyce (Ulysses 1922), Woolf, Lawrence, Forster, Shaw, Orwell"
+            ],
+            [
+              "Postmodern / Contemp.",
+              "1945– Present",
+              "Beckett (Godot 1953/55), Osborne (1956), Golding, Pinter, Larkin, Ted Hughes"
+            ],
+            [
+              "American Pillars",
+              "1840–1960+",
+              "Emerson, Thoreau, Hawthorne, Melville, Whitman (1855), Twain, Frost, Hemingway, Miller, Morrison"
+            ],
+            [
+              "Indian English Pillars",
+              "1828– Present",
+              "Derozio, Toru Dutt, Tagore (Gitanjali 1912), Anand, Narayan, Raja Rao, Ezekiel, Kamala Das, Rushdie, Roy"
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 2,
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "revision-03",
+      "title": "Chapter 3: Literary Criticism, Linguistics, Bihar Special & Hindi Quick Revision",
+      "module": "revision",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Key Literary Critics & Concepts (Comparison Table)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Thinker",
+            "Important Concept",
+            "Simple Explanation & Context"
+          ],
+          "rows": [
+            [
+              "**Plato**",
+              "Theory of Imitation (*Mimesis*)",
+              "Views art as twice removed from ideal truth (*Republic*)."
+            ],
+            [
+              "**Aristotle**",
+              "*Catharsis*, *Hamartia*, *Peripeteia*, *Anagnorisis*",
+              "*Catharsis* = emotional purgation; *Hamartia* = tragic error/flaw; *Peripeteia* = reversal; *Anagnorisis* = recognition (*Poetics*)."
+            ],
+            [
+              "**Samuel T. Coleridge**",
+              "Willing Suspension of Disbelief",
+              "Readers temporarily set aside disbelief to enjoy supernatural fiction (*Biographia Literaria*, 1817)."
+            ],
+            [
+              "**John Keats**",
+              "Negative Capability",
+              "Capacity to live in uncertainties without irritably reaching after fact and reason (letter, Dec 1817)."
+            ],
+            [
+              "**John Ruskin**",
+              "Pathetic Fallacy",
+              "Attributing human emotions to inanimate nature (e.g., *'angry sea'*)."
+            ],
+            [
+              "**Matthew Arnold**",
+              "Touchstone Method",
+              "Measuring new poetry against short, classic master-lines (*The Study of Poetry*, 1880)."
+            ],
+            [
+              "**T. S. Eliot**",
+              "Objective Correlative & Dissociation of Sensibility",
+              "An external set of objects/events evoking a specific emotion (*Hamlet*, 1919); split between thought and feeling in 17th-c. verse."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Key Linguistics Theorists & Core Terms"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Thinker / Term",
+            "Concept",
+            "Clear Distinction"
+          ],
+          "rows": [
+            [
+              "**Ferdinand de Saussure**",
+              "*Langue* vs. *Parole*",
+              "*Langue* = abstract shared language system; *Parole* = individual spoken utterance."
+            ],
+            [
+              "**Ferdinand de Saussure**",
+              "*Signifier* vs. *Signified*",
+              "*Signifier* = sound/word pattern; *Signified* = mental concept."
+            ],
+            [
+              "**Noam Chomsky**",
+              "LAD, Universal Grammar, Competence vs. Performance",
+              "Innate human ability to acquire language; *Competence* = internalized rules vs. *Performance* = actual speech."
+            ],
+            [
+              "**Phoneme vs. Allophone**",
+              "Minimal distinctive sound vs. contextual variant",
+              "/p/ vs /b/ changes meaning (*pat/bat*); aspirated [pʰ] in *pin* vs unaspirated [p] in *spin*."
+            ],
+            [
+              "**Morpheme**",
+              "Smallest meaningful unit",
+              "*Unhappy* = *un-* (bound) + *happy* (free)."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "3. Bihar Special Rapid Facts"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Indicator",
+            "Verified Fact"
+          ],
+          "rows": [
+            [
+              "Separation from Bengal",
+              "**22 March 1912** (celebrated as *Bihar Diwas*)"
+            ],
+            [
+              "Jharkhand Split",
+              "**15 November 2000**"
+            ],
+            [
+              "Districts / Divisions",
+              "**38 districts** · 9 divisions"
+            ],
+            [
+              "Seats (LS / RS / VS / VP)",
+              "**40 / 16 / 243 / 75**"
+            ],
+            [
+              "First CM / Iconic 1857 Hero",
+              "**Dr. Shri Krishna Singh** / **Veer Kunwar Singh**"
+            ],
+            [
+              "National Park / Sorrow River",
+              "**Valmiki National Park** (West Champaran) / **Kosi River**"
+            ],
+            [
+              "Champaran Satyagraha",
+              "**1917** (Gandhiji invited by **Rajkumar Shukla**)"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "4. Qualifying Hindi Rapid Reference"
+        },
+        {
+          "type": "hindi",
+          "text": "**स्वर:** 11 | **कारक:** 8 (कर्ता–ने, कर्म–को, करण–से, संप्रदान–के लिए, अपादान–से अलग, संबंध–का/के/की, अधिकरण–में/पर, संबोधन–हे/अरे) | **संधि:** दीर्घ, गुण, वृद्धि, यण, अयादि | **समास:** अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि | **शुद्ध वर्तनी:** उज्ज्वल, कवयित्री, आशीर्वाद, संन्यासी।"
+        }
+      ],
+      "readingMinutes": 2,
+      "lastVerified": "2026-12-30"
+    }
+  ]
+}

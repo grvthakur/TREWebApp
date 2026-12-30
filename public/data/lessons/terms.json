@@ -1,0 +1,432 @@
+{
+  "module": "terms",
+  "title": "Literary Terms & Devices",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "terms-01",
+      "title": "Chapter 1: Figures of Speech, Sound Devices & Rhetoric",
+      "module": "terms",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 18,
+      "learnMasterRevise": true,
+      "sourceRefs": [
+        "Purdue Online Writing Lab (OWL) — Literary Terms & Writing About Literature"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Learn — Figures of Resemblance, Association & Contrast"
+        },
+        {
+          "type": "p",
+          "text": "**Definition:** A Figure of Speech (trope or scheme) departs from literal ordinary expression to achieve vivid imagery, emphasis, musicality, or rhetorical force. BPSC TRE consistently tests identification from unseen poem lines and Shakespearean/Romantic quotations."
+        },
+        {
+          "type": "hindi",
+          "text": "अलंकार (Figures of Speech) भाषा को प्रभावी, सुंदर और भावात्मक बनाते हैं। परीक्षा में Simile (उपमा: like/as का प्रयोग) और Metaphor (रूपक: सीधी तुलना बिना like/as के) के बीच का अंतर सबसे अधिक पूछा जाता है।"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Device",
+            "Precise Definition",
+            "Authentic Literary Example",
+            "Exam Trap"
+          ],
+          "rows": [
+            [
+              "Simile",
+              "Explicit comparison between two unlike things using 'like' or 'as'.",
+              "My love is like a red, red rose. (Robert Burns)",
+              "Same-kind comparison ('He runs like his brother') is NOT a simile."
+            ],
+            [
+              "Metaphor",
+              "Implied comparison identifying one thing directly as another (no 'like'/'as').",
+              "All the world's a stage. (Shakespeare)",
+              "Mixed metaphor combines incompatible images absurdly."
+            ],
+            [
+              "Personification",
+              "Giving human traits, feelings, or actions to inanimate objects or ideas.",
+              "Death lays his icy hand on kings. (Shirley)",
+              "Notice the human verb ('lays his hand') and capitalised abstraction."
+            ],
+            [
+              "Apostrophe",
+              "Direct address to an absent, dead person, or personified object/idea.",
+              "O Wild West Wind, thou breath of Autumn's being! (Shelley)",
+              "Often signalled by 'O' or exclamation mark; subtype of personification."
+            ],
+            [
+              "Metonymy",
+              "Substituting a thing with a closely ASSOCIATED attribute or object.",
+              "The pen is mightier than the sword. (Bulwer-Lytton)",
+              "NOT part-for-whole! 'Pen' is associated with writing, not a physical part of it."
+            ],
+            [
+              "Synecdoche",
+              "Using a physical PART to represent the WHOLE (or whole for part).",
+              "All hands on deck. ('hands' = sailors); Nice wheels (= car).",
+              "Part-whole relation distinguishes it sharply from metonymy."
+            ],
+            [
+              "Oxymoron",
+              "Placing two directly contradictory words side by side.",
+              "Parting is such sweet sorrow. (Shakespeare); Open secret.",
+              "Paradox is a full seemingly contradictory statement; oxymoron is a 2-word phrase."
+            ],
+            [
+              "Paradox",
+              "A seemingly self-contradictory statement revealing a deeper truth.",
+              "Child is the father of the man. (Wordsworth)",
+              "Test: read the whole clause — if it contains hidden wisdom, it is Paradox."
+            ],
+            [
+              "Antithesis",
+              "Placing contrasting ideas in parallel grammatical structures.",
+              "To err is human; to forgive, divine. (Pope)",
+              "Requires balanced syntax on both sides of the contrast."
+            ],
+            [
+              "Hyperbole",
+              "Deliberate, extreme exaggeration for emphasis or humour.",
+              "Ten thousand saw I at a glance. (Wordsworth)",
+              "Opposite of Understatement / Litotes."
+            ],
+            [
+              "Litotes",
+              "Affirmative idea expressed by negating its opposite.",
+              "He is not a bad poet (= he is quite good); No mean city.",
+              "Common in Old English poetry (Beowulf)."
+            ],
+            [
+              "Pun (Paronomasia)",
+              "Humorous play on words with identical sound or double meaning.",
+              "Ask for me tomorrow, and you shall find me a grave man. (Mercutio)",
+              "'Grave' = serious AND tomb."
+            ],
+            [
+              "Irony",
+              "Gap between appearance/words and actual reality or outcome.",
+              "Verbal (sarcasm), Dramatic (audience knows more), Situational (fire station burns).",
+              "Dramatic irony drives Sophocles' Oedipus Rex and Shakespeare's Othello."
+            ],
+            [
+              "Transferred Epithet",
+              "Adjective grammatically shifted from a person to a nearby noun.",
+              "The ploughman homeward plods his weary way. (Thomas Gray)",
+              "The ploughman is weary, NOT the road ('way')."
+            ],
+            [
+              "Euphemism",
+              "Mild, polite phrase replacing a harsh or unpleasant truth.",
+              "'Passed away' for died; 'Let go' for fired.",
+              "Frequent in Victorian prose and polite discourse."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Master — Sound Devices & Poetic Form Matrix"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sound / Structural Device",
+            "Definition",
+            "Example / Exam Note"
+          ],
+          "rows": [
+            [
+              "Alliteration",
+              "Repetition of initial consonant sounds in nearby stressed syllables.",
+              "Full fathom five thy father lies. (Shakespeare)"
+            ],
+            [
+              "Assonance",
+              "Repetition of identical vowel sounds inside nearby words.",
+              "The crumbling thunder of seas. (repeated 'uh' sound)"
+            ],
+            [
+              "Consonance",
+              "Repetition of internal/final consonant sounds with different vowels.",
+              "Pitter-patter; blank and think."
+            ],
+            [
+              "Onomatopoeia",
+              "Words imitating natural sounds they denote.",
+              "Buzz, hiss, murmur, cuckoo, bang."
+            ],
+            [
+              "Anaphora",
+              "Repetition of the same word/phrase at the START of successive clauses.",
+              "It was the best of times, it was the worst of times... (Dickens)"
+            ],
+            [
+              "Caesura",
+              "Natural rhythmic pause inside a line of verse (marked ||).",
+              "To err is human; || to forgive, divine."
+            ],
+            [
+              "Enjambment",
+              "Sentence runs smoothly over a line break with no punctuation pause.",
+              "A thing of beauty is a joy for ever: / Its loveliness increases... (Keats)"
+            ],
+            [
+              "Conceit",
+              "Ingenious, far-fetched intellectual metaphor comparing dissimilar things.",
+              "John Donne's compass legs in A Valediction: Forbidding Mourning."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Exam Trap:** Malapropism (humorous misuse of a similar-sounding word, e.g., 'pineapple of politeness' for 'pinnacle of politeness' — Mrs. Malaprop in Sheridan's The Rivals, 1775) was directly tested in BPSC TRE-3 Cl. 11–12!"
+        },
+        {
+          "type": "h2",
+          "text": "3. Revise — Quick Capsule & Self-Check"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Simile (like/as) vs Metaphor (direct)",
+            "Metonymy (association: crown = king) vs Synecdoche (part-whole: hands = sailors)",
+            "Oxymoron (2 opposing words) vs Paradox (contradictory truth sentence)",
+            "Transferred Epithet (weary way, sleepless night)",
+            "Litotes (not bad = good)."
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Literary Terms & Writing About Literature",
+          "publisher": "Purdue Online Writing Lab (OWL)",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_terms/index.html",
+          "resourceType": "University Literary Glossary",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Clear definitions of figures of speech, irony, symbolism, and narrative devices."
+        }
+      ],
+      "sourceUrls": [
+        "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_terms/index.html"
+      ]
+    },
+    {
+      "id": "terms-02",
+      "title": "Chapter 2: Poetic Forms, Dramatic Terms & Literary Criticism Basics",
+      "module": "terms",
+      "levels": [
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 16,
+      "learnMasterRevise": true,
+      "sourceRefs": [
+        "Purdue Online Writing Lab (OWL) — Literary Theory and Schools of Criticism"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Learn — Major Poetic Genres & Stanza Forms"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Poetic Form / Stanza",
+            "Structure & Key Feature",
+            "Landmark Examples"
+          ],
+          "rows": [
+            [
+              "Sonnet (Petrarchan / Italian)",
+              "14 lines: Octave (abba abba) + Sestet (cde cde / cdc dcd); Volta at line 9.",
+              "Milton's On His Blindness; Wordsworth's London, 1802"
+            ],
+            [
+              "Sonnet (Shakespearean / English)",
+              "14 lines: 3 Quatrains + Couplet (abab cdcd efef gg); turn often at line 13.",
+              "Shakespeare's 154 Sonnets"
+            ],
+            [
+              "Spenserian Sonnet",
+              "14 lines interlocked: abab bcbc cdcd ee.",
+              "Spenser's Amoretti"
+            ],
+            [
+              "Curtal Sonnet",
+              "10½ lines (11 lines total) coined by G. M. Hopkins (ratio 6 + 4½).",
+              "Pied Beauty (G. M. Hopkins) — tested in BPSC TRE!"
+            ],
+            [
+              "Ode",
+              "Elevated lyric poem addressing a person, event, or idea.",
+              "Keats's Ode on a Grecian Urn; Shelley's Ode to the West Wind"
+            ],
+            [
+              "Elegy",
+              "Lament for the dead (Pastoral elegy uses shepherd imagery).",
+              "Gray's Elegy Written in a Country Churchyard; Milton's Lycidas"
+            ],
+            [
+              "Dramatic Monologue",
+              "Single speaker addresses a silent listener revealing character inadvertently.",
+              "Browning's My Last Duchess; Tennyson's Ulysses"
+            ],
+            [
+              "Ballad",
+              "Narrative folk song in quatrains (abcb, alternating 4 & 3 stresses).",
+              "Coleridge's Rime of the Ancient Mariner"
+            ],
+            [
+              "Epic & Mock-Epic",
+              "Grand heroic narrative vs trivial subject treated in grand style.",
+              "Milton's Paradise Lost vs Pope's The Rape of the Lock"
+            ],
+            [
+              "Heroic Couplet",
+              "Two rhyming lines of iambic pentameter.",
+              "Dryden, Pope (Neoclassical masters)"
+            ],
+            [
+              "Rhyme Royal",
+              "7 lines of iambic pentameter rhyming ababbcc.",
+              "Chaucer's Troilus and Criseyde (tested in TRE-3!)"
+            ],
+            [
+              "Ottava Rima",
+              "8 lines of iambic pentameter rhyming abababcc.",
+              "Byron's Don Juan; Yeats's Sailing to Byzantium"
+            ],
+            [
+              "Spenserian Stanza",
+              "9 lines: 8 iambic pentameter + 1 alexandrine (ababbcbcc).",
+              "Spenser's The Faerie Queene; Keats's Eve of St. Agnes"
+            ],
+            [
+              "Terza Rima",
+              "Interlocking 3-line stanzas (aba bcb cdc).",
+              "Dante's Divine Comedy; Shelley's Ode to the West Wind"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Master — Dramatic Devices & Aristotelian Terms"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning",
+            "Example / Exam Context"
+          ],
+          "rows": [
+            [
+              "Catharsis",
+              "Purification/purgation of pity and fear in tragedy (Aristotle's Poetics).",
+              "Classic tragic emotional release."
+            ],
+            [
+              "Hamartia",
+              "Tragic error or flaw leading to the hero's downfall.",
+              "Macbeth's vaulting ambition; Othello's credulity."
+            ],
+            [
+              "Hubris",
+              "Excessive pride/arrogance defying gods or moral limits.",
+              "Dr. Faustus; Oedipus."
+            ],
+            [
+              "Peripeteia & Anagnorisis",
+              "Sudden reversal of fortune & moment of critical recognition.",
+              "Oedipus discovering his true parentage."
+            ],
+            [
+              "Soliloquy vs Aside",
+              "Soliloquy: long speech alone revealing inner thoughts. Aside: brief remark heard only by audience.",
+              "Hamlet's 'To be, or not to be' (soliloquy)."
+            ],
+            [
+              "Pathetic Fallacy",
+              "Nature reflecting human emotions (coined by John Ruskin, 1856).",
+              "Storm raging during King Lear's madness."
+            ],
+            [
+              "Objective Correlative",
+              "Set of objects/events evoking a specific emotion (T. S. Eliot, 1919).",
+              "Eliot's essay Hamlet and His Problems."
+            ],
+            [
+              "Negative Capability",
+              "Accepting uncertainty & mystery without irritable reaching after fact (Keats, 1817).",
+              "Keats praised Shakespeare for this quality."
+            ],
+            [
+              "Suspension of Disbelief",
+              "Setting aside skepticism to enjoy imaginative/supernatural fiction (Coleridge).",
+              "Biographia Literaria (1817)."
+            ],
+            [
+              "Dissociation of Sensibility",
+              "Split between thought and feeling after the Metaphysicals (T. S. Eliot).",
+              "Essay: The Metaphysical Poets (1921)."
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "परीक्षा में Aristotle के Poetics (Catharsis, Hamartia, Hubris, Peripeteia), Keats की Negative Capability, Coleridge की Willing Suspension of Disbelief और T. S. Eliot के Objective Correlative की सीधी परिभाषाएँ और लेखक बार-बार पूछे जाते हैं।"
+        },
+        {
+          "type": "h2",
+          "text": "3. Revise — One-Look Exam Capsule"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rhyme Royal = 7 lines (ababbcc)",
+            "Ottava Rima = 8 (abababcc)",
+            "Spenserian = 9 (8 IP + 1 Alexandrine)",
+            "Curtal Sonnet = 10½ lines (Hopkins)",
+            "Pathetic Fallacy = Ruskin",
+            "Negative Capability = Keats",
+            "Objective Correlative = T. S. Eliot",
+            "Catharsis/Hamartia = Aristotle."
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Literary Theory and Schools of Criticism",
+          "publisher": "Purdue Online Writing Lab (OWL)",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_theory_and_schools_of_criticism/index.html",
+          "resourceType": "University Theory Guide",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Direct overview of Formalism, New Criticism, Structuralism, Marxism, Feminism, and Postcolonialism."
+        }
+      ],
+      "sourceUrls": [
+        "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_theory_and_schools_of_criticism/index.html"
+      ]
+    }
+  ]
+}

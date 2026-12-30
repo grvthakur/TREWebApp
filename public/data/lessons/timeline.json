@@ -1,0 +1,614 @@
+{
+  "module": "timeline",
+  "title": "Author & Work Timeline",
+  "levels": [
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "timeline-01",
+      "title": "Chapter 1: Master Chronological Publication Timeline (1000–1997)",
+      "module": "timeline",
+      "levels": [
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Master Chronological Publication Timeline (c. 1000 – 1997)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Year(s)",
+            "Work Title",
+            "Author",
+            "Period / Tradition",
+            "Key Fact"
+          ],
+          "rows": [
+            [
+              "c. 1000 (ms.)",
+              "Beowulf",
+              "Anonymous",
+              "Old English",
+              "Oldest major Germanic epic in English"
+            ],
+            [
+              "c. 1387–1400",
+              "The Canterbury Tales",
+              "Geoffrey Chaucer",
+              "Middle English",
+              "24 tales; Tabard Inn pilgrimage"
+            ],
+            [
+              "1485",
+              "Le Morte d'Arthur",
+              "Sir Thomas Malory",
+              "Middle English",
+              "Printed by William Caxton"
+            ],
+            [
+              "1516 / 1551",
+              "Utopia",
+              "Sir Thomas More",
+              "Renaissance",
+              "Latin 1516; English 1551"
+            ],
+            [
+              "1557",
+              "Tottel's Miscellany",
+              "Richard Tottel (ed.)",
+              "Renaissance",
+              "First major sonnet anthology (Wyatt/Surrey)"
+            ],
+            [
+              "1590 / 1596",
+              "The Faerie Queene",
+              "Edmund Spenser",
+              "Elizabethan",
+              "Spenserian stanza allegory"
+            ],
+            [
+              "1597",
+              "Essays (1st ed.)",
+              "Francis Bacon",
+              "Elizabethan",
+              "Expanded 1612 & 1625 (58 essays)"
+            ],
+            [
+              "1604 (perf. c.1592)",
+              "Doctor Faustus",
+              "Christopher Marlowe",
+              "Elizabethan",
+              "Tragedy of forbidden knowledge"
+            ],
+            [
+              "1609",
+              "Shakespeare's Sonnets",
+              "William Shakespeare",
+              "Elizabethan/Ja c.",
+              "154 sonnets (Fair Youth, Dark Lady)"
+            ],
+            [
+              "1611",
+              "King James Bible (KJV)",
+              "Authorized Committee",
+              "Jacobean",
+              "Landmark English prose rhythm"
+            ],
+            [
+              "1623",
+              "First Folio",
+              "William Shakespeare",
+              "Jacobean",
+              "36 plays compiled by Heminges & Condell"
+            ],
+            [
+              "1667 / 1674",
+              "Paradise Lost",
+              "John Milton",
+              "Puritan/Rest.",
+              "10 books (1667) → 12 books (1674)"
+            ],
+            [
+              "1668",
+              "Essay of Dramatic Poesy",
+              "John Dryden",
+              "Restoration",
+              "Landmark neoclassical criticism"
+            ],
+            [
+              "1678",
+              "The Pilgrim's Progress",
+              "John Bunyan",
+              "Restoration",
+              "Christian allegory (Part I)"
+            ],
+            [
+              "1712 / 1714",
+              "The Rape of the Lock",
+              "Alexander Pope",
+              "Augustan",
+              "2 cantos (1712) → 5 cantos (1714)"
+            ],
+            [
+              "1719",
+              "Robinson Crusoe",
+              "Daniel Defoe",
+              "Augustan",
+              "Early realistic English novel"
+            ],
+            [
+              "1726",
+              "Gulliver's Travels",
+              "Jonathan Swift",
+              "Augustan",
+              "4-part prose satire"
+            ],
+            [
+              "1740",
+              "Pamela",
+              "Samuel Richardson",
+              "Transition",
+              "Epistolary novel"
+            ],
+            [
+              "1749",
+              "Tom Jones",
+              "Henry Fielding",
+              "Transition",
+              "Comic epic in prose"
+            ],
+            [
+              "1755",
+              "Dictionary of English",
+              "Dr. Samuel Johnson",
+              "Transition",
+              "Landmark lexicography"
+            ],
+            [
+              "1789 / 1794",
+              "Songs of Innocence/Exp.",
+              "William Blake",
+              "Pre-Romantic",
+              "Two contrary states of human soul"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Year(s)",
+            "Work Title",
+            "Author",
+            "Period / Tradition",
+            "Key Fact"
+          ],
+          "rows": [
+            [
+              "1798",
+              "Lyrical Ballads",
+              "Wordsworth & Coleridge",
+              "Romantic",
+              "Inaugurates English Romanticism"
+            ],
+            [
+              "1813",
+              "Pride and Prejudice",
+              "Jane Austen",
+              "Romantic",
+              "Domestic comedy of manners"
+            ],
+            [
+              "1817",
+              "Biographia Literaria",
+              "S.T. Coleridge",
+              "Romantic",
+              "Fancy vs. Imagination"
+            ],
+            [
+              "1847",
+              "Jane Eyre / Wuthering Heights",
+              "C. Brontë / E. Brontë",
+              "Victorian",
+              "Landmark Gothic-realist novels"
+            ],
+            [
+              "1850",
+              "In Memoriam / The Prelude",
+              "Tennyson / Wordsworth",
+              "Victorian/Ro m.",
+              "Wordsworth's posth. epic; Tennyson's elegy"
+            ],
+            [
+              "1855",
+              "Leaves of Grass",
+              "Walt Whitman",
+              "American",
+              "Free verse landmark"
+            ],
+            [
+              "1861",
+              "Great Expectations",
+              "Charles Dickens",
+              "Victorian",
+              "Bildungsroman (Pip)"
+            ],
+            [
+              "1891",
+              "Tess of the d'Urbervilles",
+              "Thomas Hardy",
+              "Victorian",
+              "Wessex tragic novel"
+            ],
+            [
+              "1913",
+              "Gitanjali (Nobel Prize)",
+              "Rabindranath Tagore",
+              "Indian Eng.",
+              "First non-European Nobel in Lit."
+            ],
+            [
+              "1922",
+              "The Waste Land / Ulysses",
+              "T.S. Eliot / James Joyce",
+              "Modern",
+              "Peak year of High Modernism"
+            ],
+            [
+              "1935",
+              "Untouchable / Swami & Friends",
+              "M.R. Anand / R.K. Narayan",
+              "Indian Eng.",
+              "Birth of modern Indian Eng. fiction"
+            ],
+            [
+              "1938",
+              "Kanthapura",
+              "Raja Rao",
+              "Indian Eng.",
+              "Gandhian village epic"
+            ],
+            [
+              "1945 / 1949",
+              "Animal Farm / 1984",
+              "George Orwell",
+              "Modern",
+              "Totalitarian satire & dystopia"
+            ],
+            [
+              "1953 / 1955",
+              "Waiting for Godot",
+              "Samuel Beckett",
+              "Postmodern",
+              "Theatre of the Absurd"
+            ],
+            [
+              "1958",
+              "Things Fall Apart / The Guide",
+              "C. Achebe / R.K. Narayan",
+              "Postcolonial",
+              "Dual 1958 classic milestone"
+            ],
+            [
+              "1981",
+              "Midnight's Children",
+              "Salman Rushdie",
+              "Postmodern",
+              "Booker Prize; magical realism"
+            ],
+            [
+              "1997",
+              "The God of Small Things",
+              "Arundhati Roy",
+              "Contempora ry",
+              "Booker Prize"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Major Literary Characters Master Table"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Key Characters",
+            "Work Title",
+            "Author"
+          ],
+          "rows": [
+            [
+              "Hamlet, Ophelia, Claudius, Polonius",
+              "Hamlet",
+              "Shakespeare"
+            ],
+            [
+              "Macbeth, Lady Macbeth, Banquo, Macduff",
+              "Macbeth",
+              "Shakespeare"
+            ],
+            [
+              "Othello, Desdemona, Iago, Cassio",
+              "Othello",
+              "Shakespeare"
+            ],
+            [
+              "Prospero, Miranda, Ariel, Caliban",
+              "The Tempest",
+              "Shakespeare"
+            ],
+            [
+              "Shylock, Portia, Antonio, Bassanio",
+              "The Merchant of Venice",
+              "Shakespeare"
+            ],
+            [
+              "Satan, Adam, Eve, Archangel Michael",
+              "Paradise Lost",
+              "John Milton"
+            ],
+            [
+              "Belinda, Baron, Ariel (sylph)",
+              "The Rape of the Lock",
+              "Alexander Pope"
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 3,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Project Gutenberg — Free Literary Classics",
+          "publisher": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/",
+          "resourceType": "Public-Domain Literary Library",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Primary editions for major chronological literary works."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/"
+      ],
+      "sourceRefs": [
+        "Project Gutenberg — Project Gutenberg — Free Literary Classics"
+      ]
+    },
+    {
+      "id": "timeline-02",
+      "title": "3. Frequently Confused Authors & Titles",
+      "module": "timeline",
+      "levels": [
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "3. Frequently Confused Authors & Titles"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Key Characters",
+            "Work Title",
+            "Author"
+          ],
+          "rows": [
+            [
+              "Elizabeth Bennet, Mr. Darcy, Wickham",
+              "Pride and Prejudice",
+              "Jane Austen"
+            ],
+            [
+              "Pip, Estella, Miss Havisham, Magwitch",
+              "Great Expectations",
+              "Charles Dickens"
+            ],
+            [
+              "Heathcliff, Catherine Earnshaw, Linton",
+              "Wuthering Heights",
+              "Emily Brontë"
+            ],
+            [
+              "Raju, Rosie, Marco",
+              "The Guide",
+              "R.K. Narayan"
+            ],
+            [
+              "Bakha, Lakha, Sohini",
+              "Untouchable",
+              "Mulk Raj Anand"
+            ],
+            [
+              "Moorthy, Ratna, Achakka",
+              "Kanthapura",
+              "Raja Rao"
+            ],
+            [
+              "Vladimir, Estragon, Pozzo, Lucky",
+              "Waiting for Godot",
+              "Samuel Beckett"
+            ],
+            [
+              "Willy Loman, Biff, Happy",
+              "Death of a Salesman",
+              "Arthur Miller"
+            ],
+            [
+              "Santiago, Manolin",
+              "The Old Man and the Sea",
+              "Ernest Hemingway"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item A",
+            "Correct Author / Info A",
+            "Confused With (Item B)",
+            "Correct Author / Info B"
+          ],
+          "rows": [
+            [
+              "The Rainbow (novel)",
+              "D.H. Lawrence (1915)",
+              "Rainbow Part 1 & 2 (textbooks)",
+              "Bihar SCERT Cl. 11-12"
+            ],
+            [
+              "A Defence of Poetry",
+              "P.B. Shelley (1821/1840)",
+              "An Apology for Poetry (Defence of Poesie)",
+              "Sir Philip Sidney (1595)"
+            ],
+            [
+              "George Eliot",
+              "Mary Ann Evans (Victorian novelist)",
+              "T.S. Eliot",
+              "Modernist poet & critic"
+            ],
+            [
+              "All for Love (1677)",
+              "John Dryden (heroic tragedy)",
+              "All's Well That Ends Well",
+              "William Shakespeare"
+            ],
+            [
+              "The Prelude",
+              "William Wordsworth (1850)",
+              "The Waste Land",
+              "T.S. Eliot (1922)"
+            ],
+            [
+              "Mac Flecknoe",
+              "John Dryden (1682)",
+              "The Dunciad",
+              "Alexander Pope (1728)"
+            ],
+            [
+              "Sons and Lovers",
+              "D.H. Lawrence (1913)",
+              "Fathers and Sons",
+              "Ivan Turgenev (1862)"
+            ],
+            [
+              "A Tale of Two Cities",
+              "Charles Dickens (1859)",
+              "A Tale of a Tub",
+              "Jonathan Swift (1704)"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "4. Verified Famous Literary Quotations (With Exact Source)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quotation",
+            "Author",
+            "Work & Reference"
+          ],
+          "rows": [
+            [
+              "\"To be, or not to be, that is the question.\"",
+              "William Shakespeare",
+              "Hamlet (Act III, Sc. 1)"
+            ],
+            [
+              "\"Brevity is the soul of wit.\"",
+              "William Shakespeare",
+              "Hamlet (Act II, Sc. 2)"
+            ],
+            [
+              "\"To justify the ways of God to men.\"",
+              "John Milton",
+              "Paradise Lost (Book I, l. 26)"
+            ],
+            [
+              "\"A little learning is a dang'rous thing.\"",
+              "Alexander Pope",
+              "An Essay on Criticism (1711)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quotation",
+            "Author",
+            "Work & Reference"
+          ],
+          "rows": [
+            [
+              "\"To err is human, to forgive divine.\"",
+              "Alexander Pope",
+              "An Essay on Criticism (1711)"
+            ],
+            [
+              "\"Poetry is the spontaneous overflow of powerful feelings.\"",
+              "William Wordsworth",
+              "Preface to Lyrical Ballads (1800)"
+            ],
+            [
+              "\"A thing of beauty is a joy for ever.\"",
+              "John Keats",
+              "Endymion (Book I, l. 1)"
+            ],
+            [
+              "\"Beauty is truth, truth beauty.\"",
+              "John Keats",
+              "Ode on a Grecian Urn (1819)"
+            ],
+            [
+              "\"April is the cruellest month.\"",
+              "T.S. Eliot",
+              "The Waste Land (1922, l. 1)"
+            ],
+            [
+              "\"Where the mind is without fear and the head is held high.\"",
+              "Rabindranath Tagore",
+              "Gitanjali #35 (Rainbow 1)"
+            ],
+            [
+              "\"Reading maketh a full man; conference a ready man; and writing an exact man.\"",
+              "Francis Bacon",
+              "'Of Studies' (Essays)"
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 2,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Project Gutenberg — Free Literary Classics",
+          "publisher": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/",
+          "resourceType": "Public-Domain Literary Library",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Primary texts for classic character analysis."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/"
+      ],
+      "sourceRefs": [
+        "Project Gutenberg — Project Gutenberg — Free Literary Classics"
+      ]
+    }
+  ]
+}

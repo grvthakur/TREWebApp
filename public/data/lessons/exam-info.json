@@ -1,0 +1,828 @@
+{
+  "module": "exam-info",
+  "title": "Official Notification & Pattern",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "exam-info-01",
+      "title": "Chapter 1: Official Notification, Pattern & Verification Audit",
+      "module": "exam-info",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Chapter 1: Official Notification, Pattern & Verification Audit"
+        },
+        {
+          "type": "h3",
+          "text": "1. Research Methodology & Official Status Audit"
+        },
+        {
+          "type": "p",
+          "text": "Critical Verification Disclosure (Research Date: 26 December 2026)"
+        },
+        {
+          "type": "p",
+          "text": "All TRE-4 policy rules, vacancy totals, marking rules, age limits, and reservation provisions in this report come directly from Tier-1 official PDFs hosted on bpsc.bihar.gov.in (Advt. No. 15/2026 dated 22.09.2026, Corrigendum dated 29.09.2026, Extension Notice dated 26.10.2026, Option 'E' Notice dated 11.05.2026, and Exam Calendar dated 20.11.2026)."
+        },
+        {
+          "type": "p",
+          "text": "As of 26 December 2026, the TRE-4 written examination date remains To Be Decided (TBD) on the official Exam Calendar."
+        },
+        {
+          "type": "p",
+          "text": "This report separates CONFIRMED — TRE-4 provisions from HISTORICAL cycle data (TRE-1, TRE-2, TRE-3) and PROVISIONAL planning assumptions so that zero"
+        },
+        {
+          "type": "p",
+          "text": "historical or third-party claims are misrepresented as confirmed TRE-4 rules."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Information Domain",
+            "Verification Label",
+            "Official Basis & Scope Disclosure"
+          ],
+          "rows": [
+            [
+              "TRE-4 Advertisement & Vacancies",
+              "CONFIRMED - TRE-4",
+              "Advt. No. 15/2026 (22.09.2026) & Corrigendum (29.09.2026) confirm 33,320 total posts and 3,946 English posts (6-8: 1,929; 9-10: 696; 11-12: 1,321)."
+            ],
+            [
+              "TRE-4 Exam Date",
+              "CONFIRMED - TRE-4",
+              "BPSC Exam Calendar dated 20-11-2026 (SN 33, Advt. 15/2026) leaves Written Exam Date blank (TBD). Application closed 03.11.2026."
+            ],
+            [
+              "TRE-4 Pattern, Duration & Marks",
+              "CONFIRMED - TRE-4",
+              "150 MCQs, 150 Marks, 2h30m: Part-I Language (30 Q Qualifying, min 30%), Part-II GS (40 Q), Part-III English (80 Q)."
+            ],
+            [
+              "Negative Marking & Option 'E'",
+              "CONFIRMED - TRE-4",
+              "Advt. 15/2026 p.15 & Notice 11.05.2026: 1/3 negative mark for every wrong answer AND every blank question without Option 'E' (Not Attempted)."
+            ],
+            [
+              "Part-I English vs Hindi Sub-Split",
+              "PROVISIONAL",
+              "Advt. 15/2026 confirms 30 total Q in Part-I (English + Hindi/Urdu/Bangla). Historical TRE-2/3 booklets used 8 English + 22 Hindi/Urdu/Bangla."
+            ],
+            [
+              "Detailed Chapter-wise English Syllabus",
+              "PROVISIONAL",
+              "Advt. 15/2026 pp.13-14 gives broad reference ('SCERT/NCERT curriculum, standard aligned to min. qualification'); no chapter list published by BPSC."
+            ],
+            [
+              "Multi-Level Application & Result Rule",
+              "CONFIRMED - TRE-4",
+              "Single online application with Priority Order; 'One Candidate, One Result' stepwise allotment (Advt. 15/2026 pp.12, 15). Max 5 attempts."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Information Domain",
+            "Verification Label",
+            "Official Basis & Scope Disclosure"
+          ],
+          "rows": [
+            [
+              "TRE-1/2/3 Historical Cut-Offs",
+              "HISTORICAL",
+              "Exact category-wise cut-offs extracted from official BPSC result PDFs for TRE-1 (9-10, 11-12), TRE-2 (6-8, 9- 10, 11- 12), TRE-3 (9-10, 11-12). TRE-3 6-8 Ed. Dept cut-off pending direct PDF retrieval."
+            ],
+            [
+              "TRE-4 Expected Cut-Offs",
+              "UNVERIFIED",
+              "Cannot be predicted reliably due to first-time -1/3 negative marking, Option 'E' rule, and 40% Bihar- schooling reservation."
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "2. BPSC TRE-4 (Advt. No. 15/2026) Official Breakdown & Vacancies"
+        },
+        {
+          "type": "p",
+          "text": "Advertisement No. 15/2026 (published 22 September 2026) is the operative official notification for BPSC TRE- 4.0, formally cancelling and replacing Advt. No. 14/2026. The table below summarizes the chronological official document trail and exact English vacancy distribution."
+        },
+        {
+          "type": "p",
+          "text": "2.1 Official Document Chronology"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Date",
+            "Document",
+            "Key Official Substance",
+            "Official File Reference"
+          ],
+          "rows": [
+            [
+              "11 Feb 2026",
+              "Press Release (TRE- 4.0)",
+              "Confirmed requisition received via GAD for Classes 1-12 under Education & Welfare Depts.",
+              "Press-Release-TRE-4.0_BPSC- 20260211- am7sv1.pdf"
+            ],
+            [
+              "11 May 2026",
+              "Important Notice (5th Option 'E')",
+              "Mandated 5 options (A,B,C,D,E) in upcoming MCQ exams; E = 'Not Attempted'; blank without E = -1/3.",
+              "Kaagaz_20260502_160639877178_BP SC- 20260502-zjmn51.pdf"
+            ],
+            [
+              "18 Aug 2026",
+              "Advt. No. 14/2026 (Superseded)",
+              "Initial TRE-4 advertisement; postponed 31.08.2026 and later cancelled by Advt. 15/2026.",
+              "Advertisement-142026-TRE- 4.0_BPSC- 20260818-jwk5si.pdf"
+            ],
+            [
+              "22 Sep 2026",
+              "Advt. No. 15/2026 (Active TRE-4)",
+              "Main 24-page official advertisement for 32,388 posts; registration 25.09.2026 to 26.10.2026.",
+              "Advertisement-152026-TRE- 4.0_BPSC- 20260922-dbsf04.pdf"
+            ],
+            [
+              "29 Sep 2026",
+              "Notice-cum- Corrigendum",
+              "Added 493 (9-10) + 439 (11-12) posts -> total 33,320; clarified CTET/STET passing cutoffs.",
+              "Important-Notice-cum- Corrigendum- 152026...qxkdgl.pdf"
+            ],
+            [
+              "26 Oct 2026",
+              "Application Date Extension",
+              "In light of SLP(C) 28464/2025, payment extended to 02.11.2026 & form submission to 03.11.2026.",
+              "Image_125_BPSC-20261026- l3wn9q.pdf"
+            ],
+            [
+              "20 Nov 2026",
+              "Official BPSC Exam Calendar",
+              "Lists Advt. 15/2026 (TRE 4.0) with 33,320 vacancies; Written Exam Date blank (TBD).",
+              "exam-calender-date-20-11-26.pdf (Page 3, SN 33)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "2.2 English & Total Vacancy Matrix (Advt. 15/2026 + Corrigendum)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Teaching Level",
+            "Subject",
+            "Total Posts",
+            "Category & Horizontal Breakdown",
+            "Basic Pay",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Primary (Classes 1-5)",
+              "General, Urdu, Bangla",
+              "3,84 7",
+              "N/A (Not English target)",
+              "Rs. 25,000 + allowances",
+              "Advt. 15/2026 p.1"
+            ],
+            [
+              "Middle (Classes 6-8)",
+              "English (Graduate Grade)",
+              "1,92 9",
+              "513 UR | 122 EWS | 382 EBC | 228 BC | 584 SC | 33 ST | 67 WBC (574 Women Horiz.)",
+              "Rs. 28,000 + allowances",
+              "Advt. 15/2026 p.2 (Sr.4)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Teaching Level",
+            "Subject",
+            "Total Posts",
+            "Category & Horizontal Breakdown",
+            "Basic Pay",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Middle (Classes 6-8 All Subjects)",
+              "6 Subjects Total",
+              "8,56 3",
+              "Includes Math/Sci, Soc. Sci, Hindi, English, Sanskrit, Urdu",
+              "Rs. 28,000 + allowances",
+              "Advt. 15/2026 pp.1- 2"
+            ],
+            [
+              "Secondary (Classes 9- 10)",
+              "English (TGT)",
+              "696",
+              "223 UR | 30 EWS | 37 EBC | 51 BC | 328 SC | 16 ST | 11 WBC (178 Women Horiz.)",
+              "Rs. 31,000 + allowances",
+              "Advt. 15/2026 p.2 (Sr.2)"
+            ],
+            [
+              "Secondary (Classes 9- 10 + Special)",
+              "16 Subjects Total (incl. Corr.)",
+              "4,37 0",
+              "3,877 initial + 493 added on 29.09.2026 (non-English subjects)",
+              "Rs. 31,000 + allowances",
+              "Advt. p.3 + Corr. p.1"
+            ],
+            [
+              "Higher Secondary (Classes 11-12)",
+              "English (PGT)",
+              "1,32 1",
+              "313 UR | 38 EWS | 168 EBC | 61 BC | 658 SC | 35 ST | 48 WBC (235 Women Horiz.)",
+              "Rs. 32,000 + allowances",
+              "Advt. 15/2026 p.4 (Sr.19)"
+            ],
+            [
+              "Higher Secondary (Classes 11-12)",
+              "30 Subjects Total (incl. Corr.)",
+              "16,5 40",
+              "16,101 initial + 439 added on 29.09.2026 (non-English languages)",
+              "Rs. 32,000 + allowances",
+              "Advt. p.4 + Corr. p.2"
+            ],
+            [
+              "TOTAL ENGLISH (6-8 + 9-10 + 11-12)",
+              "All 3 Target Levels",
+              "3,94 6",
+              "1,049 UR | 190 EWS | 587 EBC | 340 BC | 1,570 SC | 84 ST | 126 WBC",
+              "Rs. 28k - 32k Basic",
+              "Verified Exact Sum"
+            ],
+            [
+              "GRAND TOTAL TRE-4 (All Posts)",
+              "Classes 1-12 All Subjects",
+              "33,3 20",
+              "32,388 initial (22.09.2026) + 932 Corrigendum (29.09.2026)",
+              "Gazette / Non- Gazetted",
+              "Advt. 15/2026 + Calendar"
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "3. Level-Wise Examination Pattern Analysis (6-8, 9-10, 11-12)"
+        },
+        {
+          "type": "p",
+          "text": "**Crucial TRE-4 Exam-Day Rule:** Option 'E' Is 'Not Attempted', NOT 'None of the Above'"
+        },
+        {
+          "type": "p",
+          "text": "Advt. 15/2026 (Page 15) and BPSC Notice dated 11.05.2026 explicitly state that each MCQ carries 5 options (A,"
+        },
+        {
+          "type": "hindi",
+          "text": "B, C, D, E) where Option 'E' = 'प्रयास नहीं किया गया (Not Attempted)'. If you do NOT know the answer, you MUST"
+        },
+        {
+          "type": "p",
+          "text": "bubble Option E. Leaving a bubble completely blank triggers a -1/3 mark penalty, identical to marking a wrong"
+        },
+        {
+          "type": "p",
+          "text": "answer from A–D. Note: Multiple coaching sites erroneously claim Option E means 'None/More than one of"
+        },
+        {
+          "type": "p",
+          "text": "the above'—primary BPSC documentation disproves this for TRE-4."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parameter",
+            "Level 1: Classes 6-8 (Middle)",
+            "Level 2: Classes 9-10 (Secondary)",
+            "Level 3: Classes 11-12 (Higher Sec.)"
+          ],
+          "rows": [
+            [
+              "Total Questions / Marks",
+              "150 Questions / 150 Marks (1 mark each)",
+              "150 Questions / 150 Marks (1 mark each)",
+              "150 Questions / 150 Marks (1 mark each)"
+            ],
+            [
+              "Examination Duration",
+              "2 Hours 30 Minutes (150 mins)",
+              "2 Hours 30 Minutes (150 mins)",
+              "2 Hours 30 Minutes (150 mins)"
+            ],
+            [
+              "Part-I: Language (Qualifying)",
+              "30 Q / 30 Marks (English + Hindi/Urdu/Bangla). Min 30% (9 marks) mandatory. Not in merit.",
+              "30 Q / 30 Marks (English + Hindi/Urdu/Bangla). Min 30% (9 marks) mandatory. Not in merit.",
+              "30 Q / 30 Marks (English + Hindi/Urdu/Bangla). Min 30% (9 marks) mandatory. Not in merit."
+            ],
+            [
+              "Part-I Language Split (Historical)",
+              "Provisional: 8 Q English + 22 Q Hindi/Urdu/Bangla (based on TRE-2/3 booklets).",
+              "Provisional: 8 Q English + 22 Q Hindi/Urdu/Bangla (based on TRE-2/3 booklets).",
+              "Provisional: 8 Q English + 22 Q Hindi/Urdu/Bangla (based on TRE-2/3 booklets)."
+            ],
+            [
+              "Part-II: General Studies (Merit)",
+              "40 Q / 40 Marks: Elementary Math, General Awareness, General Science, Indian National Movement, Geography.",
+              "40 Q / 40 Marks: Elementary Math, General Awareness, General Science, Indian National Movement, Geography.",
+              "40 Q / 40 Marks: Elementary Math, General Awareness, General Science, Indian National Movement, Geography."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parameter",
+            "Level 1: Classes 6-8 (Middle)",
+            "Level 2: Classes 9-10 (Secondary)",
+            "Level 3: Classes 11-12 (Higher Sec.)"
+          ],
+          "rows": [
+            [
+              "Part-II Curriculum Standard",
+              "SCERT-linked; difficulty aligned to Graduation (min qualification).",
+              "Secondary curriculum-linked; difficulty aligned to Graduation (min qualification).",
+              "Higher Secondary curriculum- linked; difficulty aligned to Post-Graduation (min qual.)."
+            ],
+            [
+              "Part-III: English Subject (Merit)",
+              "80 Q / 80 Marks. SCERT/NCERT Middle curriculum; Graduate standard.",
+              "80 Q / 80 Marks. SCERT/NCERT Secondary curriculum; Graduate standard.",
+              "80 Q / 80 Marks. SCERT/NCERT Higher Secondary curriculum; Post-Graduate standard."
+            ],
+            [
+              "Merit Scoring Base",
+              "120 Marks (Part-II 40 + Part-III 80)",
+              "120 Marks (Part-II 40 + Part-III 80)",
+              "120 Marks (Part-II 40 + Part-III 80)"
+            ],
+            [
+              "Negative Marking & Options",
+              "5 Options (A-E). -1/3 for wrong answer; -1/3 if unanswered without shading 'E'.",
+              "5 Options (A-E). -1/3 for wrong answer; -1/3 if unanswered without shading 'E'.",
+              "5 Options (A-E). -1/3 for wrong answer; -1/3 if unanswered without shading 'E'."
+            ],
+            [
+              "Interview / Re-evaluation",
+              "No Interview | No Re- evaluation",
+              "No Interview | No Re- evaluation",
+              "No Interview | No Re- evaluation"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Important Distinction in Part-II (GS) Syllabus Across Levels: In Advt. 15/2026 pp. 13-14, Primary (1-5) explicitly lists 8 GS topics (including Mental Ability Test, Social Science, and Environment), whereas Middle (6- 8), Secondary (9-10), and Higher Secondary (11-12) explicitly list 5 GS domains: (1) Elementary Mathematics,"
+        },
+        {
+          "type": "p",
+          "text": "(2) General Awareness, (3) General Science, (4) Indian National Movement, and (5) Geography. Reasoning/Polity/Bihar-specific GK may still appear indirectly under General Awareness or Geography and are cross-checked against historical PYQs in Review Phase."
+        },
+        {
+          "type": "h3",
+          "text": "4. Four-Cycle Evolution: TRE-1 vs. TRE-2 vs. TRE-3 vs. TRE-4"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "TRE-1 (2023)",
+            "TRE-2 (2023)",
+            "TRE-3 (2024)",
+            "TRE-4 (2026 Confirmed)"
+          ],
+          "rows": [
+            [
+              "Advertise ment No.",
+              "26/2023 (30.05.2023)",
+              "27/2023 (04.11.2023)",
+              "22/2024 (07.02.2024)",
+              "15/2026 (22.09.2026) [Supersedes 14/2026]"
+            ],
+            [
+              "Classes 6- 8 Included?",
+              "No (only 1-5, 9-10, 11-12)",
+              "Yes (Education + BC- EBC Dept)",
+              "Yes",
+              "Yes (8,563 total; 1,929 English)"
+            ],
+            [
+              "Paper Structure",
+              "2 Separate Papers: Paper- 1 Lang (100 Q, 2h) + Paper-2 Main (120 Q, 2h)",
+              "Single Paper: 150 Q (30 Lang + 40 GS + 80 Subj), 2h30m",
+              "Single Paper: 150 Q (30 Lang + 40 GS + 80 Subj), 2h30m",
+              "Single Paper: 150 Q (30 Lang + 40 GS + 80 Subj), 2h30m"
+            ],
+            [
+              "Language Qualifyin g Rule",
+              "30% of 100 (25 Eng + 75 Hindi/Urdu/Bangla)",
+              "30% of 30; later reduced to ZERO for 6- 12 (18.12.2023 notice)",
+              "30% of 30 (strictly enforced)",
+              "30% of 30; selected language applies to all levels"
+            ],
+            [
+              "Negative Marking",
+              "Removed via 18.08.2023 Notice (No negative marking)",
+              "No negative marking (Advt. 27/2023 p.17)",
+              "No negative marking (Advt. 22/2024 p.11)",
+              "YES: -1/3 per wrong answer AND -1/3 if unanswered without Option 'E'"
+            ],
+            [
+              "Options Format",
+              "5 options (A-E: None/More than one)",
+              "5 options (A-E: None/More than one)",
+              "5 options (A-E: None/More than one)",
+              "5 options (A-D answers; E = 'Not Attempted')"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "TRE-1 (2023)",
+            "TRE-2 (2023)",
+            "TRE-3 (2024)",
+            "TRE-4 (2026 Confirmed)"
+          ],
+          "rows": [
+            [
+              "Max Exam Attempts",
+              "3 attempts",
+              "3 attempts",
+              "3 attempts",
+              "5 attempts (2024 Amendment Rules, Advt. p.16)"
+            ],
+            [
+              "75% Qualifyin g Relaxatio n",
+              "Yes (up to 75% vacancies)",
+              "Yes (Advt. 27/2023 p.18)",
+              "Yes (Advt. 22/2024 p.11)",
+              "OMITTED from Advt. 15/2026 p.15 note"
+            ],
+            [
+              "40% Bihar Schooling Rule",
+              "No",
+              "No",
+              "No",
+              "YES (40% posts for Bihar Matric/Inter passers, Notif. 2128, p.11)"
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "5. Multi-Level Eligibility & Application Restrictions Audit"
+        },
+        {
+          "type": "p",
+          "text": "Although your eligibility for all three teaching levels is taken as a working assumption, official Advt. No. 15/2026 provisions impose five concrete legal and strategic constraints on appearing across multiple levels:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Restriction Dimension",
+            "Classes 6-8",
+            "Classes 9-10",
+            "Classes 11-12",
+            "Practical Impact on Multi- Level Aspirants"
+          ],
+          "rows": [
+            [
+              "Minimum Age (on 01.08.2026)",
+              "18 Years",
+              "21 Years",
+              "21 Years",
+              "Candidate aged 18-20 can appear ONLY for 6-8, NOT 9- 10 or 11-12."
+            ],
+            [
+              "Max Age (on 01.08.2024)",
+              "37 (UR-M), 40 (UR- F/BC/EBC), 42 (SC/ST/TG)",
+              "Same",
+              "Same",
+              "Additional 5-10 yr relaxation for Bihar Govt servants/PwD/SLP petitioners."
+            ],
+            [
+              "Academic Qualificatio n",
+              "Graduation (Honours or Subsidiary in English) + D.El.Ed/B.Ed (50%/45%)",
+              "Graduation/PG (50%/45%) with English as Honours/Subsidiary + B.Ed",
+              "Post- Graduation in English (50%/45%) + B.Ed",
+              "Must hold BOTH Honours/Subsidiary UG English AND MA English for all 3 levels."
+            ],
+            [
+              "Mandatory TET / STET",
+              "CTET Paper-II OR BTET Paper- II",
+              "Bihar STET Paper-I (English)",
+              "Bihar STET Paper-II (English)",
+              "STET-2026 appearing allowed on Self-Declaration ONLY if passed before written exam."
+            ],
+            [
+              "Application Submission",
+              "Single Online Application across all eligible levels",
+              "Same application",
+              "Same application",
+              "Must rank Preference Order (e.g., 1st: 11-12, 2nd: 9-10, 3rd: 6-8)."
+            ],
+            [
+              "'One Candidate, One Result'",
+              "Stepwise Allotment by Priority",
+              "Stepwise Allotment by Priority",
+              "Stepwise Allotment by Priority",
+              "CRITICAL: Selection in Preference 1 automatically cancels lower preferences!"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Key Multi-Level Strategic Takeaways (Advt. 15/2026 Pages 11, 12, 14, 15, 16)"
+        },
+        {
+          "type": "p",
+          "text": "**Single Application & Priority Lock:** You submit ONE application ranking levels by preference (e.g., 1. Class 11- 12, 2. Class 9-10, 3. Class 6-8). Once qualified in your higher preference, lower preferences lapse automatically —you cannot choose between offers after results."
+        },
+        {
+          "type": "p",
+          "text": "**Subject Consistency:** You may select only ONE concerned subject (English) where you cleared TET/STET (p.16), and your Part-I Language choice applies across all levels (p.14)."
+        },
+        {
+          "type": "p",
+          "text": "Tie-Breaker Order (p.16): (1) Total Merit Marks (Part-II+III out of 120) -> (2) Part-III English Marks (out of 80) -> (3) Part-I Qualifying Language Marks (out of 30) -> (4) Older Age -> (5) Devanagari Alphabetical Name."
+        },
+        {
+          "type": "p",
+          "text": "Therefore, Part-III English carries double strategic value (80/120 merit + primary tie-breaker). 40% Bihar Schooling & Domicile Rule: Under Education Dept Notif. 2128 (05.08.2025), 40% of seats are earmarked for candidates who passed Matric/Inter from Bihar schools; caste/EWS/women/PwD reservations require Bihar domicile; out-of-state candidates (male & female) require 60% in CTET/BTET and compete strictly in UR open seats."
+        },
+        {
+          "type": "h3",
+          "text": "6. Qualifying Criteria & Verified Historical Cut-Off Analysis"
+        },
+        {
+          "type": "p",
+          "text": "Candidates must sharply distinguish between minimum qualifying marks (the statutory eligibility floor set by Bihar Personnel Dept Resolutions 2374 & 962) and actual merit cut-offs (the score of the last recommended candidate against available vacancies). Passing the qualifying floor does NOT guarantee selection in competitive UR/BC/EWS pools."
+        },
+        {
+          "type": "p",
+          "text": "6.1 Minimum Qualifying Thresholds (on 120 Merit Marks; Plus 30% = 9/30 in Part-I Language)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Category",
+            "Minimum %",
+            "Marks / 120",
+            "Statutory Remarks"
+          ],
+          "rows": [
+            [
+              "Unreserved (UR)",
+              "40.0%",
+              "48.0 / 120",
+              "Minimum statutory eligibility threshold ONLY (not final selection cut-off)"
+            ],
+            [
+              "Backward Class (BC)",
+              "36.5%",
+              "43.8 / 120",
+              "Bihar domicile BC certificate (NCL) required"
+            ],
+            [
+              "Extremely Backward Class (EBC)",
+              "34.0%",
+              "40.8 / 120",
+              "Bihar domicile EBC certificate (NCL) required"
+            ],
+            [
+              "SC / ST / Bihar Women / PwD",
+              "32.0%",
+              "38.4 / 120",
+              "Notice how TRE-1/2/3 SC/ST cut-offs frequently hit 39.00 (~32% floor)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "6.2 Verified Historical Official English Cut-Off Marks (Out of 120; Part-3 Out of 80 in Parentheses)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cycle",
+            "Level & Subject",
+            "UR",
+            "UR(F)",
+            "EWS",
+            "EWS(F",
+            ")EBC",
+            "EBC(F",
+            ")BC",
+            "BC(F)",
+            "SC",
+            "SC(F)",
+            "ST",
+            "Official Source"
+          ],
+          "rows": [
+            [
+              "TRE-1 (26/2023) Rev.",
+              "9-10 English",
+              "48",
+              "NA",
+              "48",
+              "39",
+              "41",
+              "39",
+              "44",
+              "39",
+              "39",
+              "NA",
+              "45",
+              "TRE1_Revised_Cutoff_20231212.pdf p.2"
+            ],
+            [
+              "TRE-1 (26/2023) Rev.",
+              "11-12 English",
+              "59",
+              "NA",
+              "48",
+              "40",
+              "41",
+              "39",
+              "44",
+              "39",
+              "42",
+              "NA",
+              "54",
+              "TRE1_Revised_Cutoff_20231212.pdf p.3"
+            ],
+            [
+              "TRE-2 (27/2023)",
+              "6-8 English (4,238 sel.)",
+              "82 (P3:5 9)",
+              "76 (54)",
+              "76 (58)",
+              "70 (55)",
+              "73 (56)",
+              "61 (44)",
+              "76 (55)",
+              "69 (53)",
+              "59 (45)",
+              "39 (23)",
+              "68 (52)",
+              "NB-2023-12-23-24.pdf p.148"
+            ],
+            [
+              "TRE-2 (27/2023)",
+              "9-10 English (4,082 sel.)",
+              "74 (P3:5 1)",
+              "73 (52)",
+              "67 (47)",
+              "67 (47)",
+              "60 (48)",
+              "59 (49)",
+              "67 (51)",
+              "67 (51)",
+              "39 (22)",
+              "39 (26)",
+              "44 (38)",
+              "NB-2023-12-24-19.pdf p.143"
+            ],
+            [
+              "TRE-2 (27/2023)",
+              "11-12 English (2,682 sel.)",
+              "63 (P3:4 3)",
+              "62 (46)",
+              "53 (39)",
+              "53 (38)",
+              "41 (22)",
+              "39 (20)",
+              "56 (34)",
+              "56 (34)",
+              "39 (25)",
+              "40 (26)",
+              "41 (28)",
+              "NB-2023-12-26-05.pdf p.95"
+            ],
+            [
+              "TRE-3 (22/2024)",
+              "6-8 English (2,873 sel.)",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "PEN DIN G",
+              "Dist. Alloc. NB-2025-01-10-04.pdf confirms 2,873 sel.; 15.12.2024 cut- off PDF pending"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cycle",
+            "Level & Subject",
+            "UR",
+            "UR(F)",
+            "EWS",
+            "EWS(F",
+            ")EBC",
+            "EBC(F",
+            ")BC",
+            "BC(F)",
+            "SC",
+            "SC(F)",
+            "ST",
+            "Official Source"
+          ],
+          "rows": [
+            [
+              "TRE-3 (22/2024)",
+              "9-10 English (Ed. Dept)",
+              "61 (P3:4 1)",
+              "60 (41)",
+              "58 (38)",
+              "58 (38)",
+              "49 (30)",
+              "49 (31)",
+              "58 (31)",
+              "57 (38)",
+              "39 (21)",
+              "39 (18)",
+              "45 (30)",
+              "NB-2024-12-16-02.pdf p.105"
+            ],
+            [
+              "TRE-3 (22/2024) Rev.",
+              "11-12 English (Ed. Dept)",
+              "50 (P3:2 9)",
+              "50 (29)",
+              "48 (24)",
+              "47 (31)",
+              "40 (28)",
+              "39 (19)",
+              "44 (26)",
+              "44 (26)",
+              "41 (24)",
+              "40 (24)",
+              "NA (F:46)",
+              "NB-2025-03-05-04.pdf p.36"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Analytical Observation (Without Unsupported Prediction)"
+        },
+        {
+          "type": "p",
+          "text": "Across verified TRE-2 and TRE-3 data, Class 6-8 and 9-10 English cut-offs were substantially higher (UR 61- 82/120) than Class 11-12 English (UR 50-63/120) because graduate applicant density in 6-10 exceeds PG+STET-II supply in 11-12, AND Part-3 scores in 11-12 (29-43/80) indicate tougher postgraduate/literary questioning."
+        },
+        {
+          "type": "p",
+          "text": "Because TRE-4 introduces -1/3 negative marking for the first time, raw cut-offs cannot be projected from no-negative-marking cycles—our strategy therefore targets high net accuracy (>80% attempt accuracy) rather than raw guessing."
+        }
+      ],
+      "readingMinutes": 16,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "BPSC Official Calendar (AEDO / TRE 4.0 — Tentative)",
+          "publisher": "BPSC",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
+          "resourceType": "Official Exam Calendar PDF",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Tentative TRE-4 exam window: 24–27 April 2027 (Advt. 15/2026)."
+        }
+      ],
+      "sourceUrls": [
+        "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf"
+      ],
+      "sourceRefs": [
+        "BPSC — BPSC Official Calendar (AEDO / TRE 4.0 — Tentative)"
+      ]
+    }
+  ]
+}

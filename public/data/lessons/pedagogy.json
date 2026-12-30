@@ -1,0 +1,189 @@
+{
+  "module": "pedagogy",
+  "title": "English Pedagogy (Reference)",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "pedagogy-01",
+      "title": "Chapter 1: ELT Methods, LSRW Skills & Assessment Essentials (Supplementary)",
+      "module": "pedagogy",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 14,
+      "learnMasterRevise": true,
+      "sourceRefs": [
+        "British Council TeachingEnglish — Teaching Resources & ESL Pedagogy"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Major English Language Teaching (ELT) Methods"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Method / Approach",
+            "Core Principle",
+            "Strength & Limitation"
+          ],
+          "rows": [
+            [
+              "**Grammar–Translation (GTM)**",
+              "Rules taught deductively via L1 translation & reading literature",
+              "Good for reading/accuracy; neglects speaking & listening."
+            ],
+            [
+              "**Direct Method**",
+              "L2 only; no L1 translation; inductive grammar via daily speech",
+              "Builds fluency; hard in large crowded classrooms."
+            ],
+            [
+              "**Audio-Lingual Method**",
+              "Habit formation via pattern drills & dialogue repetition",
+              "Good pronunciation habits; weak creative communication."
+            ],
+            [
+              "**Communicative Language Teaching (CLT)**",
+              "Meaningful real-world communication, fluency, pair/group tasks",
+              "High communicative competence; needs skilled facilitation."
+            ],
+            [
+              "**Bilingual Method (C. J. Dodson)**",
+              "Teacher uses L1 selectively for meaning; students practise in L2",
+              "Time-saving & practical in Indian multilingual classrooms."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. The Four Language Skills (LSRW)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Skill Category",
+            "Included Skills",
+            "Natural Acquisition Order & Classroom Focus"
+          ],
+          "rows": [
+            [
+              "**Receptive (Passive) Skills**",
+              "**Listening** & **Reading**",
+              "Learners *receive and comprehend* language input before producing it."
+            ],
+            [
+              "**Productive (Active) Skills**",
+              "**Speaking** & **Writing**",
+              "Learners *generate* spoken or written output for communication."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "3. Key Language Acquisition Theories"
+        },
+        {
+          "type": "rule",
+          "id": "ped-chomsky",
+          "number": "01",
+          "title": "Noam Chomsky — Universal Grammar & LAD",
+          "coreRule": "Humans are born with an innate biological faculty called the **Language Acquisition Device (LAD)** containing **Universal Grammar (UG)**—deep principles shared across all human languages.",
+          "why": "Children rapidly master complex grammar they were never explicitly taught (the *poverty of the stimulus* argument)."
+        },
+        {
+          "type": "rule",
+          "id": "ped-krashen",
+          "number": "02",
+          "title": "Stephen Krashen — Five Hypotheses (Monitor Model)",
+          "coreRule": "Distinguishes subconscious **Acquisition** from conscious **Learning** and defines optimal growth via **Comprehensible Input (i + 1)**.",
+          "examples": [
+            {
+              "label": "Acquisition vs. Learning",
+              "tone": "neutral",
+              "text": "Natural communication builds *acquisition*; explicit grammar drills produce *learning*."
+            },
+            {
+              "label": "Monitor Hypothesis",
+              "tone": "neutral",
+              "text": "Learned rules act only as an *editor/monitor* when time and focus allow."
+            },
+            {
+              "label": "Input Hypothesis (i + 1)",
+              "tone": "correct",
+              "text": "Students improve best when input is *one step above* their current level (*i + 1*)."
+            },
+            {
+              "label": "Affective Filter",
+              "tone": "neutral",
+              "text": "High anxiety blocks language input; a supportive classroom *lowers the filter*."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "id": "ped-vygotsky",
+          "number": "03",
+          "title": "Lev Vygotsky — ZPD & Scaffolding",
+          "coreRule": "Learning is socially mediated inside the **Zone of Proximal Development (ZPD)**—what a learner can achieve *with guided support* (**scaffolding**) from a teacher or peer before doing it independently."
+        },
+        {
+          "type": "h2",
+          "text": "4. Types of Assessment (Comparison Table)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Assessment Type",
+            "Purpose & Timing",
+            "Classroom Example"
+          ],
+          "rows": [
+            [
+              "**Formative Assessment**",
+              "Assessment **FOR** learning; ongoing feedback during instruction",
+              "Exit slips, short oral quizzes, peer feedback during a unit."
+            ],
+            [
+              "**Summative Assessment**",
+              "Assessment **OF** learning; measures final achievement at end of term",
+              "Annual board examination or final semester merit test."
+            ],
+            [
+              "**Diagnostic Assessment**",
+              "Identifies specific learning gaps, misconceptions, and prior knowledge",
+              "Pre-unit grammar screening test to plan remedial lessons."
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "**त्वरित सारांश:** Receptive = सुनना व पढ़ना (L, R) | Productive = बोलना व लिखना (S, W) • LAD / Universal Grammar = **Chomsky** • Acquisition vs. Learning / i+1 / Affective Filter = **Krashen** • ZPD / Scaffolding = **Vygotsky** • Formative = सीखने *के लिए* | Summative = सीखने *का* मूल्यांकन।"
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Teaching Resources & ESL Pedagogy",
+          "publisher": "British Council TeachingEnglish",
+          "url": "https://www.teachingenglish.org.uk/",
+          "resourceType": "ELT Pedagogy Portal",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Unverified",
+          "note": "Supplementary reference for CLT, LSRW skills, and assessment. Open in browser to confirm live access."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.teachingenglish.org.uk/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "module": "general-studies",
+  "title": "General Studies & Worked Maths",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "general-studies-01",
+      "title": "Chapter 1: General Studies Overview & Elementary Math Foundations",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "0. Why This Standalone GS Volume Matters (40 Merit Marks!)"
+        },
+        {
+          "type": "p",
+          "text": "COMMON FOR ALL CATEGORIES — CLASSES 6–8, 9–10 & 11–12"
+        },
+        {
+          "type": "p",
+          "text": "1/3 of Your Entire Merit Score Lives Here!"
+        },
+        {
+          "type": "p",
+          "text": "In BPSC TRE-4 (Advt. 15/2026), Part-II General Studies carries 40 out of 120 merit marks (33.3%) across ALL"
+        },
+        {
+          "type": "p",
+          "text": "three teaching levels. Edition had only compact revision sheets; this Complete Notes Volume teaches"
+        },
+        {
+          "type": "p",
+          "text": "Elementary Math, Reasoning, General Science, Indian National Movement, Geography, Polity & Economy from"
+        },
+        {
+          "type": "hindi",
+          "text": "basics to exam level with 30 step-by-step solved problems and 20 exam-grade A–E MCQs. सरल हिंदी में: इस"
+        },
+        {
+          "type": "hindi",
+          "text": "पुस्तक को ध्यान से पढ़ने के बाद आपको अलग से कोई मोटी GS या गणित की किताब खरीदने की आवश्यकता नहीं रहेगी।"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Official Part-II Domain (Advt. 15/2026)",
+            "Typical Share",
+            "Priority"
+          ],
+          "rows": [
+            [
+              "Elementary Mathematics & Mental Ability",
+              "8–10 Qs",
+              "Priority A (High ROI)"
+            ],
+            [
+              "General Science (Physics, Chem, Biology)",
+              "8–10 Qs",
+              "Priority A (NCERT 6–10)"
+            ],
+            [
+              "Indian National Movement (1857–1947 + Bihar)",
+              "8–10 Qs",
+              "Priority A (Core BPSC)"
+            ],
+            [
+              "Geography (India, Bihar, Environment)",
+              "6–8 Qs",
+              "Priority A"
+            ],
+            [
+              "General Awareness, Polity, Economy & CA",
+              "6–8 Qs",
+              "Priority B (+ Bihar/CA PDF)"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "1. Elementary Mathematics — Concepts & 20 Solved Worked Examples"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Core Formula Sheet",
+            "Formula / Shortcut"
+          ],
+          "rows": [
+            [
+              "Percentage",
+              "x% of y = (x×y)/100 | % Change = (Diff / Original) × 100 | Successive: a+b+(ab/100)"
+            ],
+            [
+              "Profit & Loss",
+              "Profit% = (SP−CP)/CP×100 | Loss% = (CP−SP)/CP×100 | Discount on MP"
+            ],
+            [
+              "SI & CI",
+              "SI = PRT/100 | CI = P[(1+R/100)^n − 1] | 2-yr (CI−SI) = P(R/100)²"
+            ],
+            [
+              "Average & Ratio",
+              "Avg = Sum/n | Sum = Avg × n | If a:b = b:c, b = √(ac)"
+            ],
+            [
+              "Speed–Time–Distance",
+              "km/h → m/s (×5/18) | m/s → km/h (×18/5) | Avg Speed (equal dist) = 2xy/(x+y)"
+            ],
+            [
+              "Mensuration",
+              "Rectangle: lw, 2(l+w) | Triangle: ½bh | Circle: πr², 2πr | Cylinder: πr²h | Cube: a³, 6a²"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Core Formula Sheet Formula / Shortcut"
+        },
+        {
+          "type": "p",
+          "text": "LCM & HCF LCM × HCF = Product of 2 numbers | Polygon interior sum = (n−2)×180°"
+        },
+        {
+          "type": "p",
+          "text": "20 Step-by-Step Solved Worked Examples"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topic",
+            "Problem",
+            "Step-by-Step Solution"
+          ],
+          "rows": [
+            [
+              "1. Percentage Change",
+              "A salary rises from Rs 20,000 to Rs 25,000. Find % increase.",
+              "Increase = 25,000 − 20,000 = Rs 5,000. % Increase = (5,000 / 20,000) × 100 = 25%."
+            ],
+            [
+              "2. Successive % Discount",
+              "Find single equivalent discount for 20% and 10%.",
+              "Formula: a + b − (ab/100) = 20 + 10 − (200/100) = 28% (NOT 30%!)."
+            ],
+            [
+              "3. Profit & Loss",
+              "By selling an article for Rs 540, a shopkeeper loses 10%. Find CP and SP for 20% gain.",
+              "90% of CP = 540 ⇒ CP = 540 / 0.9 = Rs 600. For 20% gain: SP = 600 × 1.20 = Rs 720."
+            ],
+            [
+              "4. Simple Interest",
+              "In how many years will Rs 4,000 double at 8% p.a. simple interest?",
+              "SI = 4,000. T = (SI × 100)/(P × R) = (4,000 × 100)/(4,000 × 8) = 12.5 years."
+            ],
+            [
+              "5. Compound Interest",
+              "Find CI on Rs 10,000 at 10% p.a. for 2 years compounded annually.",
+              "A = 10,000 × (1.1)² = 12,100 ⇒ CI = 12,100 − 10,000 = Rs 2,100."
+            ],
+            [
+              "6. CI − SI Difference (2 yrs)",
+              "Find CI − SI on Rs 5,000 at 6% p.a. for 2 years.",
+              "Shortcut: P × (R/100)² = 5,000 × (36/10,000) = Rs 18."
+            ],
+            [
+              "7. Ratio & Proportion",
+              "Divide Rs 720 between A and B in ratio 4 : 5.",
+              "Sum of parts = 9. A = (4/9)×720 = Rs 320; B = (5/9)×720 = Rs 400."
+            ],
+            [
+              "8. Average (Replacement)",
+              "Average age of 5 teachers is 32. If one leaves and avg becomes 30, find his age.",
+              "Old total = 5×32 = 160; New total = 4×30 = 120 ⇒ Departed age = 160 − 120 = 40 yrs."
+            ],
+            [
+              "9. Time & Work",
+              "A finishes work in 12 days, B in 15 days. Together they finish in?",
+              "1-day work = 1/12 + 1/15 = (5+4)/60 = 9/60 = 3/20 ⇒ Time = 20/3 = 6⅔ days."
+            ],
+            [
+              "10. Pipes & Cisterns",
+              "Pipe A fills in 6 h; leak empties in 12 h. Time to fill together?",
+              "Net rate = 1/6 − 1/12 = 1/12 ⇒ 12 hours."
+            ],
+            [
+              "11. Speed, Distance & Time",
+              "A man goes at 40 km/h and returns at 60 km/h. Find average speed.",
+              "Harmonic Mean: 2xy/(x+y) = (2×40×60)/100 = 48 km/h (NOT 50!)."
+            ],
+            [
+              "12. Train Crossing Pole",
+              "A 150 m train runs at 54 km/h. Time to cross a signal post?",
+              "54 km/h = 54 × (5/18) = 15 m/s. Time = 150 / 15 = 10 seconds."
+            ],
+            [
+              "13. Boat & Stream",
+              "Boat speed in still water = 10 km/h, stream = 2 km/h. Time for 36 km downstream?",
+              "Downstream = 10 + 2 = 12 km/h ⇒ Time = 36 / 12 = 3 hours."
+            ],
+            [
+              "14. LCM & HCF",
+              "LCM of two numbers is 180, HCF is 12. One number is 36. Find the other.",
+              "Product = LCM × HCF ⇒ 2nd number = (180 × 12) / 36 = 60."
+            ],
+            [
+              "15. Algebraic Identity",
+              "If x + 1/x = 5, find x² + 1/x².",
+              "(x + 1/x)² = x² + 1/x² + 2 ⇒ x² + 1/x² = 25 − 2 = 23."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Topic Problem Step-by-Step Solution"
+        },
+        {
+          "type": "p",
+          "text": "16. Linear Equation"
+        },
+        {
+          "type": "p",
+          "text": "Sum of 3 consecutive integers is 78. Find the largest."
+        },
+        {
+          "type": "p",
+          "text": "x + (x+1) + (x+2) = 78 ⇒ 3x = 75 ⇒ x = 25 ⇒ Largest = 27."
+        }
+      ],
+      "readingMinutes": 6,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "NCERT Official Textbooks Portal",
+          "publisher": "NCERT",
+          "url": "https://ncert.nic.in/textbook.php",
+          "resourceType": "Official Textbook Portal",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Official Class 6–10 Mathematics, Science, and Social Science reference textbooks."
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php"
+      ],
+      "sourceRefs": [
+        "NCERT — NCERT Official Textbooks Portal"
+      ]
+    },
+    {
+      "id": "general-studies-02",
+      "title": "2. Mental Ability & Reasoning — 10 Solved Examples",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "2. Mental Ability & Reasoning — 10 Solved Examples"
+        },
+        {
+          "type": "formula",
+          "id": "gs-f-si",
+          "title": "Simple Interest (SI) — Step-by-Step Reference",
+          "lhs": "SI =",
+          "numerator": "P × R × T",
+          "denominator": "100",
+          "variables": [
+            {
+              "symbol": "P",
+              "meaning": "Principal"
+            },
+            {
+              "symbol": "R",
+              "meaning": "Rate % p.a."
+            },
+            {
+              "symbol": "T",
+              "meaning": "Time (years)"
+            }
+          ],
+          "steps": [
+            {
+              "label": "Given",
+              "expr": "P = ₹5,000, R = 8%, T = 3 years"
+            },
+            {
+              "label": "Step 1 — Substitute",
+              "expr": "(5,000 × 8 × 3) / 100 = ₹1,200"
+            }
+          ],
+          "finalAnswer": "₹1,200 (Total Amount = ₹6,200)"
+        },
+        {
+          "type": "formula",
+          "id": "gs-f-cisi",
+          "title": "2-Year CI − SI Difference Shortcut",
+          "lhs": "CI − SI =",
+          "numerator": "P × R²",
+          "denominator": "100²",
+          "steps": [
+            {
+              "label": "Given",
+              "expr": "CI − SI = ₹50, R = 10%, T = 2 years"
+            },
+            {
+              "label": "Step 1 — Substitute",
+              "expr": "50 = P × (10 / 100)² = P × (1 / 100) ⇒ P = ₹5,000"
+            }
+          ],
+          "finalAnswer": "P = ₹5,000",
+          "hindi": "2 वर्ष के लिए CI − SI = P × (R / 100)²। यह सूत्र BPSC परीक्षा में समय बचाने के लिए अत्यंत उपयोगी है।"
+        },
+        {
+          "type": "formula",
+          "id": "gs-f-speed",
+          "title": "Speed Conversion (km/h ↔ m/s) & Train Crossing",
+          "lhs": "Speed =",
+          "numerator": "Distance",
+          "denominator": "Time",
+          "suffix": "(× 18/5 for km/h)",
+          "steps": [
+            {
+              "label": "Given",
+              "expr": "Total distance = 500 m, Time = 25 s"
+            },
+            {
+              "label": "Step 1 — Speed in m/s",
+              "expr": "500 / 25 = 20 m/s"
+            },
+            {
+              "label": "Step 2 — Convert to km/h",
+              "expr": "20 × (18 / 5) = 72 km/h"
+            }
+          ],
+          "finalAnswer": "72 km/h"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Topic",
+            "Problem",
+            "Step-by-Step Solution"
+          ],
+          "rows": [
+            [
+              "17. Mensuration (Rectangle)",
+              "Length 15 m, breadth 8 m. Find diagonal and area.",
+              "Diagonal = √(15² + 8²) = √289 = 17 m; Area = 15×8 = 120 sq m."
+            ],
+            [
+              "18. Mensuration (Circle)",
+              "Radius = 14 cm (π = 22/7). Find circumference and area.",
+              "C = 2×(22/7)×14 = 88 cm; A = (22/7)×14×14 = 616 sq cm."
+            ],
+            [
+              "19. Geometry (Angles)",
+              "Exterior angle of a regular polygon is 45°. Find number of sides.",
+              "n = 360° / 45° = 8 sides (regular octagon)."
+            ],
+            [
+              "20. Probability (Basic)",
+              "A fair die is tossed once. Probability of getting a prime number?",
+              "Primes: {2, 3, 5} (3 outcomes). P = 3/6 = 1/2."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Master these 10 high-frequency reasoning patterns before entering the exam hall. Always draw diagrams for Blood Relations, Directions, and Syllogisms."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern",
+            "Sample Problem",
+            "Solved Method"
+          ],
+          "rows": [
+            [
+              "Number Series",
+              "2, 6, 12, 20, 30, ?",
+              "Differences: +4, +6, +8, +10, +12 ⇒ 30 + 12 = 42 (pattern: n²+n)."
+            ],
+            [
+              "Alphabet Coding",
+              "If CAT = 24, then DOG = ?",
+              "Sum of letter positions: C(3)+A(1)+T(20)=24 ⇒ D(4)+O(15)+G(7) = 26."
+            ],
+            [
+              "Shift Coding",
+              "If BOOK → CPPL, then READ → ?",
+              "Each letter +1 ⇒ R→S, E→F, A→B, D→E ⇒ SFBE."
+            ],
+            [
+              "Blood Relation",
+              "A says, 'B is the son of my mother's only daughter.' How is A related to B (if A is male)?",
+              "Mother's only daughter = A's sister ⇒ A is B's maternal uncle."
+            ],
+            [
+              "Direction Sense",
+              "Walk 3 km North, turn right, walk 4 km East. Distance from start?",
+              "Pythagoras: √(3² + 4²) = 5 km (North-East)."
+            ],
+            [
+              "Syllogism",
+              "All poets are readers. Some readers are teachers. Conclusion: 'Some poets are teachers'?",
+              "Does NOT definitely follow — circles for poets and teachers need not overlap."
+            ],
+            [
+              "Analogy",
+              "Clock : Time :: Thermometer : ?",
+              "Clock measures Time; Thermometer measures Temperature."
+            ],
+            [
+              "Odd One Out",
+              "121, 144, 169, 195, 225",
+              "195 (all others are perfect squares: 11², 12², 13², 15²)."
+            ],
+            [
+              "Ranking",
+              "Ravi is 12th from left and 18th from right in a row. Total students?",
+              "Formula: L + R − 1 = 12 + 18 − 1 = 29."
+            ],
+            [
+              "Calendar Trick",
+              "If 1 Jan 2026 is Thursday, what day is 1 Jan 2027?",
+              "2026 is a non-leap year (+1 odd day) ⇒ Friday."
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 2,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "NCERT Official Textbooks Portal",
+          "publisher": "NCERT",
+          "url": "https://ncert.nic.in/textbook.php",
+          "resourceType": "Official Textbook Portal",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Foundation school mathematics reference."
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php"
+      ],
+      "sourceRefs": [
+        "NCERT — NCERT Official Textbooks Portal"
+      ]
+    },
+    {
+      "id": "general-studies-03",
+      "title": "3. General Science — Physics, Chemistry & Biology (NCERT 6–10 Core)",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "3. General Science — Physics, Chemistry & Biology (NCERT 6–10 Core)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "Topic",
+            "Detailed Exam-Ready Concept Notes"
+          ],
+          "rows": [
+            [
+              "Physics",
+              "Motion & Laws",
+              "1st Law (Inertia): Body stays at rest/uniform motion unless external force acts. 2nd Law: F = ma (SI: Newton). 3rd Law: Equal & opposite action– reaction (recoil, rocket). Momentum p = mv."
+            ],
+            [
+              "Physics",
+              "Work, Power, Energy",
+              "W = F·d·cosθ (Joule). KE = ½mv²; PE = mgh. Power = W/t (Watt; 1 HP = 746 W). 1 kWh (commercial unit) = 3.6 × 10⁶ J."
+            ],
+            [
+              "Physics",
+              "Light & Optics",
+              "Speed in vacuum: 3×10⁸ m/s. Concave mirror: dentist, shaving, headlights (real/inverted mostly; magnified erect inside focus). Convex mirror: rear-view (always erect & diminished). Myopia → Concave lens; Hypermetropia → Convex lens; Presbyopia → Bifocal. Sky blue = Rayleigh scattering; twinkling = atmospheric refraction."
+            ],
+            [
+              "Physics",
+              "Electricity & Sound",
+              "Ohm's Law: V = IR. Series: R = R₁+R₂; Parallel: 1/R = 1/R₁+1/R₂. Fuse: low melting point (tin– lead). Sound is longitudinal mechanical wave (cannot travel in vacuum; fastest in solids). Audible: 20 Hz–20 kHz."
+            ],
+            [
+              "Chemistry",
+              "Acids, Bases & pH",
+              "pH < 7 acid (sour, blue litmus → red); pH = 7 neutral; pH > 7 base (bitter, red → blue). Stomach acid: HCl; Vinegar: Acetic; Lemon: Citric; Ant sting: Formic (Methanoic); Curd: Lactic."
+            ],
+            [
+              "Chemistry",
+              "Common Compounds",
+              "Baking Soda: NaHCO₃ | Washing Soda: Na₂CO₃·10H₂O | Bleaching Powder: CaOCl₂ | Plaster of Paris: CaSO₄·½H₂O | Quicklime: CaO | Slaked Lime: Ca(OH)₂."
+            ],
+            [
+              "Chemistry",
+              "Metals & Alloys",
+              "Liquid metal: Mercury (Hg); Liquid non-metal: Bromine (Br). Brass = Cu + Zn | Bronze = Cu + Sn | Solder = Pb + Sn | Stainless Steel = Fe + Cr + Ni + C. Galvanization coats iron with Zinc."
+            ],
+            [
+              "Chemistry",
+              "Gases & Environment",
+              "Air: N₂ (78%), O₂ (21%), Ar (0.9%), CO₂ (0.04%). Greenhouse gases: CO₂, CH₄, N₂O, H₂O vapour. Ozone layer (stratosphere) blocks UV-B; CFCs deplete it (Montreal Protocol 1987)."
+            ],
+            [
+              "Biology",
+              "Cell & Organelles",
+              "Cell wall (cellulose — plants only). Mitochondria = powerhouse (ATP). Chloroplast = photosynthesis (light + dark). Ribosome = protein synthesis. Lysosome = suicidal bag. Nucleus = control center (DNA)."
+            ],
+            [
+              "Biology",
+              "Human Systems",
+              "Heart: 4 chambers (2 atria, 2 ventricles). Universal donor: O−; Universal recipient: AB+. Pulmonary vein carries oxygenated blood. Blood pH ≈ 7.4. Nephron = kidney unit; Neuron = nervous unit."
+            ],
+            [
+              "Biology",
+              "Vitamins & Diseases",
+              "A (Retinol) → Night blindness | B₁ (Thiamine) → Beriberi | C (Ascorbic) → Scurvy | D (Calciferol) → Rickets | E → Sterility/weakness | K → Impaired clotting. Bacterial: TB, Cholera, Typhoid | Viral: Polio, Dengue, AIDS, Rabies | Protozoan: Malaria, Kala-azar (Bihar!)."
+            ],
+            [
+              "Biology",
+              "Plant Kingdom",
+              "Xylem = water & minerals (upward). Phloem = food (bidirectional). Stomata = gas exchange & transpiration. Auxin/Gibberellin = growth; Abscisic acid = dormancy/wilting."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "4. Indian National Movement (1857–1947) — Complete Narrative"
+        },
+        {
+          "type": "h2",
+          "text": "Timeline"
+        },
+        {
+          "type": "p",
+          "text": "BPSC's Single Highest-Scoring History Domain"
+        },
+        {
+          "type": "p",
+          "text": "Every BPSC examination draws heavily from 1857–1947, especially Bihar's extraordinary contribution (Veer Kunwar Singh, Champaran 1917, Bankipore 1912, Gaya 1922, Swami Sahajanand, JP Narayan, Dr. Rajendra Prasad)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Year(s)",
+            "Milestone / Movement",
+            "Key Leaders, Outcome & Exam Relevance"
+          ],
+          "rows": [
+            [
+              "1857",
+              "First War of Independence",
+              "Meerut (10 May 1857). Delhi: Bahadur Shah II; Kanpur: Nana Saheb; Jhansi: Rani Lakshmibai; Lucknow: Begum Hazrat Mahal; Bihar (Jagdishpur): Veer Kunwar Singh."
+            ],
+            [
+              "1828 / 1875",
+              "Socio-Religious Reforms",
+              "Brahmo Samaj (Raja Ram Mohan Roy, 1828; Sati abolished 1829) | Arya Samaj (Dayananda Saraswati, 1875) | Ramakrishna Mission (Vivekananda, 1897)."
+            ],
+            [
+              "1885",
+              "Indian National Congress",
+              "Founded in Bombay (A. O. Hume). 1st President: W. C. Bonnerjee (72 delegates). Moderate Phase (1885–1905): Naoroji ('Drain of Wealth'), Gokhale."
+            ],
+            [
+              "1905–1907",
+              "Bengal Partition & Swadeshi",
+              "Lord Curzon partitioned Bengal (16 Oct 1905); Swadeshi/Boycott launched. 1906: Muslim League (Dhaka). 1907: Surat Split (Moderates vs Extremists: Lal–Bal–Pal)."
+            ],
+            [
+              "1909–1916",
+              "Reforms, Ghadar & Lucknow",
+              "1909: Morley–Minto (separate electorates). 1911: Partition annulled; capital shifted to Delhi. 1912: Bankipore (Patna) INC session. 1916: Home Rule (Tilak & Annie Besant) + Lucknow Pact."
+            ],
+            [
+              "1917–1918",
+              "Early Gandhian Satyagrahas",
+              "1917 Champaran (Bihar): indigo tinkathia system (invited by Rajkumar Shukla). 1918 Ahmedabad Mill Strike (hunger strike). 1918 Kheda (Sardar Patel)."
+            ],
+            [
+              "1919–1922",
+              "Jallianwala & Non- Cooperation",
+              "Rowlatt Act → Jallianwala Bagh massacre (13 Apr 1919, Amritsar). Khilafat + Non- Cooperation (1920). Suspended after Chauri Chaura (Feb 1922). 1922: Gaya INC session (C. R. Das)."
+            ],
+            [
+              "1928–1931",
+              "Simon, Lahore & Dandi March",
+              "1928: Simon Commission boycott (Lala Lajpat Rai martyred). 1929: Lahore INC (Nehru) — Purna Swaraj. 12 Mar–6 Apr 1930: Dandi Salt March (Civil Disobedience). 1931: Gandhi–Irwin Pact; Bhagat Singh, Sukhdev, Rajguru martyred."
+            ],
+            [
+              "1932–1939",
+              "Poona Pact & Provincial Rule",
+              "1932: Poona Pact (Gandhi–Ambedkar). 1934: Bihar Socialist Party (JP, Acharya Narendra Dev). 1935: Govt. of India Act. 1936: All India Kisan Sabha (Swami Sahajanand). 1939: Forward Bloc (S. C. Bose)."
+            ],
+            [
+              "1940–1947",
+              "Quit India to Independence",
+              "1940: August Offer. 8 Aug 1942: Quit India ('Do or Die'); Azad Dasta underground in Bihar (JP Narayan). 1946: Cabinet Mission; Constituent Assembly (9 Dec 1946; Pres. Dr. Rajendra Prasad). 15 Aug 1947: Independence."
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 5,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "NCERT Official Textbooks Portal",
+          "publisher": "NCERT",
+          "url": "https://ncert.nic.in/textbook.php",
+          "resourceType": "Official Textbook Portal",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "General Science (Physics, Chemistry, Biology) NCERT Classes 6–10."
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php"
+      ],
+      "sourceRefs": [
+        "NCERT — NCERT Official Textbooks Portal"
+      ]
+    },
+    {
+      "id": "general-studies-04",
+      "title": "5. Indian Geography, Polity & Economy Essentials",
+      "module": "general-studies",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "5. Indian Geography, Polity & Economy Essentials"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Domain",
+            "Core Topic",
+            "Essential Self-Contained Notes"
+          ],
+          "rows": [
+            [
+              "Geography",
+              "Location & Peaks",
+              "India: 8°4'N–37°6'N, 68°7'E–97°25'E. Standard Meridian: 82°30'E (Mirzapur, IST = GMT+5:30). Tropic of Cancer (23.5°N) crosses 8 states (GJ, RJ, MP, CG, JH, WB, TR, MZ). Highest undisputed peak in India: Kanchenjunga (8,586 m)."
+            ],
+            [
+              "Geography",
+              "Rivers & Soils",
+              "Himalayan: Indus, Ganga (longest, 2,525 km), Brahmaputra. Peninsular East-flowing: Mahanadi, Godavari ('Dakshin Ganga'), Krishna, Kaveri. West-flowing: Narmada, Tapi (rift valleys, estuaries). Soils: Alluvial (most fertile, Ganga plain), Black/Regur (cotton), Red, Laterite (leached)."
+            ],
+            [
+              "Geography",
+              "Climate & Ecology",
+              "SW Monsoon (Jun–Sep) gives ~75–80% rainfall; Retreating/NE Monsoon feeds Tamil Nadu. Biosphere Reserves (18); Ramsar Wetlands & National Parks (Jim Corbett = 1st, 1936; Valmiki = only NP in Bihar)."
+            ],
+            [
+              "Polity",
+              "Constitution Basics",
+              "Adopted: 26 Nov 1949; Enforced: 26 Jan 1950. Drafting Chair: Dr. B. R. Ambedkar. Fundamental Rights (Part III, Art. 12–35): Equality (14–18; Art. 17 untouchability), Freedom (19–22; Art. 21A Right to Education), Exploitation (23–24), Religion (25–28), Cultural/Ed (29–30), Constitutional Remedies (32)."
+            ],
+            [
+              "Polity",
+              "Amendments & Bodies",
+              "42nd (1976): 'Socialist, Secular, Integrity' + Fundamental Duties (Part IV- A, Art. 51A). 44th (1978): Right to Property → legal right (Art. 300A). 73rd (1992): Panchayati Raj (11th Sch.). 74th (1992): Municipalities (12th Sch.). 86th (2002): Art. 21A."
+            ],
+            [
+              "Polity",
+              "Union Government",
+              "President (min 35 yrs; Art. 52; Financial Emergency Art. 360). VP = ex- officio Chair, Rajya Sabha. Parliament: Lok Sabha (min 25 yrs, Money Bill origin) + Rajya Sabha (min 30 yrs, permanent House). Max gap between sessions = 6 months."
+            ],
+            [
+              "Economy",
+              "Macro Basics",
+              "GDP = total value of final goods/services within borders. Monetary Policy: RBI (Repo, Reverse Repo, CRR, SLR). Fiscal Policy: Union Budget (Art. 112 — Annual Financial Statement). Inflation measured by CPI & WPI. Five-Year Plans replaced by NITI Aayog (1 Jan 2015)."
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 6,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "NCERT Official Textbooks Portal",
+          "publisher": "NCERT",
+          "url": "https://ncert.nic.in/textbook.php",
+          "resourceType": "Official Textbook Portal",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Indian History, Geography, and Polity NCERT Classes 6–12."
+        }
+      ],
+      "sourceUrls": [
+        "https://ncert.nic.in/textbook.php"
+      ],
+      "sourceRefs": [
+        "NCERT — NCERT Official Textbooks Portal"
+      ]
+    }
+  ]
+}

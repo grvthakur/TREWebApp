@@ -1,0 +1,338 @@
+{
+  "module": "bihar-ca",
+  "title": "Bihar Special & Current Affairs",
+  "levels": [
+    "6-8",
+    "9-10",
+    "11-12"
+  ],
+  "lessons": [
+    {
+      "id": "bihar-ca-01",
+      "title": "Chapter 1: Bihar Special — History, Geography, Polity & Culture",
+      "module": "bihar-ca",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "1. Bihar Special — Complete History, Geography, Polity & Culture"
+        },
+        {
+          "type": "p",
+          "text": "COMMON FOR ALL CATEGORIES — HIGH-YIELD BPSC FOCUS"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Domain",
+            "Detailed Exam-Ready Facts"
+          ],
+          "rows": [
+            [
+              "Ancient Bihar",
+              "16 Mahajanapadas: Magadha (Rajagriha/Pataliputra), Vajji (Vaishali — world's earliest republic), Anga (Champa). Buddhism: Bodh Gaya enlightenment; 1st Council (Rajgir, 483 BCE), 3rd Council (Pataliputra, Ashoka). Jainism: Mahavira born at Kundagrama (Vaishali), attained Nirvana at Pawapuri. Mauryan Empire: Chandragupta Maurya, Kautilya (Arthashastra), Ashoka (Pillars/Edicts). Ancient Universities: Nalanda (Kumaragupta I; destroyed c.1193), Vikramashila (Dharmapala), Odantapuri (Gopala)."
+            ],
+            [
+              "Medieval Bihar",
+              "Sher Shah Suri (Sasaram tomb; Grand Trunk Road; introduced silver Rupiya). Patna renamed/revived by Sher Shah (1541). Guru Gobind Singh born at Patna Sahib (1666)."
+            ],
+            [
+              "Modern Bihar",
+              "Separated from Bengal Presidency: 22 March 1912 (Bihar Diwas). Orissa split: 1936. Jharkhand split: 15 Nov 2000. 1857: Veer Kunwar Singh (Jagdishpur). 1917: Champaran Satyagraha. 1st CM: Dr. Shri Krishna Singh; 1st Governor: Jairamdas Daulatram."
+            ],
+            [
+              "Geography & Rivers",
+              "Area: 94,163 sq km (12th in India). Borders: Nepal (N), UP (W), JH (S), WB (E). Ganga bisects Bihar W→E. North tributaries (Himalayan): Ghaghara, Gandak, Burhi Gandak, Bagmati, Kosi ('Sorrow of Bihar'), Mahananda. South tributaries: Son, Punpun, Phalgu, Kiul. Only National Park: Valmiki NP (West Champaran). Highest point: Someshwar Fort (874 m)."
+            ],
+            [
+              "Administrative & Polity",
+              "Divisions: 9 | Districts: 38 | Lok Sabha: 40 | Rajya Sabha: 16 | Vidhan Sabha: 243 | Vidhan Parishad: 75. High Court: Patna (est. 1916). State symbols: Bird (House Sparrow), Flower (Marigold), Animal (Gaur), Tree (Peepal)."
+            ],
+            [
+              "Culture & GI Tags",
+              "Madhubani (Mithila) Painting, Manjusha Art (Bhagalpur), Sikki craft. Key GI tags: Shahi Litchi (Muzaffarpur), Bhagalpuri Silk, Katarni Rice, Magahi Paan, Zardalu Mango, Makhana (Mithila)."
+            ],
+            [
+              "Census 2011 Snapshot",
+              "Total Pop.: 10.41 crore (3rd largest). Pop. Density: 1,106/sq km (highest in India). Literacy: 61.8% (Highest: Rohtas 73.37%; Lowest: Purnia 51.08%). Sex Ratio: 918."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "2. Verified Dated Current Affairs (2025 – December 2026)"
+        },
+        {
+          "type": "p",
+          "text": "**Verified Fact-Date Stamp:** Updated Through 28 December 2026"
+        },
+        {
+          "type": "p",
+          "text": "Every figure below was freshly verified from official PIB, PRS India, Nobel Prize, Booker Prize & Sahitya Akademi releases. No future or unverified events are included."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Category",
+            "Verified Highlight (2025–2026)",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Bihar Budget 2026–27",
+              "Total Outlay: ₹3,47,590 cr (+9.7%); GSDP: ₹13,09,155 cr; Fiscal Deficit: 2.99% of GSDP (₹39,112 cr); Revenue Surplus: ₹1,143 cr.",
+              "Presented by FM Bijendra Prasad Yadav."
+            ],
+            [
+              "Bihar Education 2026–27",
+              "Combined Ed + Higher Ed: ₹68,216.95 cr (Education ₹60,205 cr + Higher Ed ₹8,012 cr) — highest sector allocation!",
+              "Model schools, degree college per block, Education City."
+            ]
+          ]
+        }
+      ],
+      "readingMinutes": 2,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Official Bihar Budget 2026–27 Analysis",
+          "publisher": "PRS Legislative Research",
+          "url": "https://prsindia.org/budgets/states/bihar-budget-analysis-2026-27",
+          "resourceType": "Official Budget Analysis",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "GSDP, revenue surplus, fiscal deficit, and sector allocations for FY 2026–27."
+        }
+      ],
+      "sourceUrls": [
+        "https://prsindia.org/budgets/states/bihar-budget-analysis-2026-27"
+      ],
+      "sourceRefs": [
+        "PRS Legislative Research — Official Bihar Budget 2026–27 Analysis"
+      ]
+    },
+    {
+      "id": "bihar-ca-02",
+      "title": "3. Practice MCQs — Bihar Special & 2026 Current Affairs",
+      "module": "bihar-ca",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "3. Practice MCQs — Bihar Special & 2026 Current Affairs"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Category",
+            "Verified Highlight (2025–2026)",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Saat Nishchay-3 (2025–30)",
+              "Targets doubling per capita income, 1 crore jobs/opportunities by 2030, and Jannayak Karpoori Thakur Kisan Samman Nidhi (₹3,000/yr top-up to PM-KISAN).",
+              "Total farmer support: ₹9,000/yr."
+            ],
+            [
+              "Union Budget 2026–27",
+              "Total Exp.: ₹53,47,315 cr (+7.7%); Capex: ₹12.2 lakh cr; Fiscal Deficit: 4.3% of GDP; Education Ministry: ₹1,39,289.48 cr (+8.27%).",
+              "School Ed ₹83,562 cr | Higher Ed ₹55,727 cr."
+            ],
+            [
+              "Padma Awards 2026",
+              "Total 131 awards: 5 Padma Vibhushan, 13 Padma Bhushan, 113 Padma Shri (19 women, 16 posthumous).",
+              "Announced Jan 2026 (PIB)."
+            ],
+            [
+              "Nobel Prize in Literature",
+              "2025: László Krasznahorkai (Hungary) | 2026: Anne Carson (Canada).",
+              "Extremely high-yield for English teachers!"
+            ],
+            [
+              "Booker Prize",
+              "2025: David Szalay (Flesh) | 2026: M. John Harrison (The End of Everything).",
+              "First sci-fi author & oldest winner (2026)."
+            ],
+            [
+              "Sahitya Akademi 2025",
+              "Announced 16 Mar 2026 (24 languages, ₹1 lakh). English: Navtej Sarna (Crimson Spring) | Hindi: Mamta Kalia (Jeete Jee Allahabad).",
+              "Urdu: Pritpal Singh Betab (<i>Safar Jaari Hai</i>)."
+            ],
+            [
+              "59th Jnanpith Award",
+              "Vinod Kumar Shukla (eminent Hindi poet & novelist).",
+              "Highest Indian literary honour."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pre-Exam Self-Update Protocol (When BPSC Announces Exam Date)"
+        },
+        {
+          "type": "p",
+          "text": "1. Cover the 6–8 months immediately preceding the announced TRE-4 date. 2. Check PIB (pib.gov.in), Bihar"
+        },
+        {
+          "type": "p",
+          "text": "IPRD (state.bihar.gov.in/prdbihar), and Nobel/Booker/Sahitya Akademi updates. 3. Focus on 5 domains: Bihar schemes, Education/NEP policies, Literary awards (highest relevance for English!), National appointments/summits, and Sports."
+        },
+        {
+          "type": "p",
+          "text": "Answers & Explanations"
+        },
+        {
+          "type": "p",
+          "text": "1. BCA-Q1 → (B): Verified Bihar Budget 2026–27 outlay = ₹3,47,590 crore (+9.7%). 2. BCA-Q2 → (C): Combined Education + Higher Education Dept. = ₹68,216.95 crore (~19.6%+ of budget). 3. BCA-Q3 → (B): Canadian poet/essayist Anne Carson won the 2026 Nobel Prize in Literature (Krasznahorkai won 2025). 4."
+        },
+        {
+          "type": "p",
+          "text": "BCA-Q4 → (A): Navtej Sarna won for his novel 'Crimson Spring'; Mamta Kalia won in Hindi for 'Jeete Jee Allahabad'. 5. BCA-Q5 → (B): M. John Harrison won Booker 2026; David Szalay won Booker 2025 for 'Flesh'. 6. BCA-Q6 → (B): Renowned Hindi poet & novelist Vinod Kumar Shukla. 7. BCA-Q7 → (C): 131 total: 5 Padma Vibhushan, 13 Padma Bhushan, 113 Padma Shri. 8."
+        },
+        {
+          "type": "p",
+          "text": "BCA-Q8 → (C): Union Budget 2026–27 targets 4.3% of GDP (down from 4.4% RE in 2025–26). 9. BCA-Q9 → (C): ₹3,000/yr state top-up on PM-KISAN (total ₹9,000/yr). 10. BCA-Q10 → (B): Vikramashila (Bhagalpur district) was founded by Pala King Dharmapala."
+        }
+      ],
+      "readingMinutes": 4,
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "2026 Nobel Prize in Literature — Official Release",
+          "publisher": "NobelPrize.org",
+          "url": "https://www.nobelprize.org/prizes/literature/",
+          "resourceType": "Primary Award Source",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Official announcement confirming Anne Carson (Canada) as 2026 Laureate."
+        },
+        {
+          "title": "The Booker Prize 2026 — Official Announcement",
+          "publisher": "The Booker Prizes",
+          "url": "https://thebookerprizes.com/",
+          "resourceType": "Primary Award Source",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Official Booker Prize hub confirming 2026 winner M. John Harrison."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/literature/",
+        "https://thebookerprizes.com/"
+      ],
+      "sourceRefs": [
+        "NobelPrize.org — 2026 Nobel Prize in Literature — Official Release",
+        "The Booker Prizes — The Booker Prize 2026 — Official Announcement"
+      ]
+    },
+    {
+      "id": "bihar-ca-03",
+      "title": "Verified Current Affairs 2026 Digest (Dec 2025 – Dec 2026 · National, Bihar & Literary Awards)",
+      "module": "bihar-ca",
+      "levels": [
+        "6-8",
+        "9-10",
+        "11-12"
+      ],
+      "readingMinutes": 24,
+      "subject": "Bihar & Current Affairs",
+      "topic": "Current Affairs 2026",
+      "chapterNumber": 3,
+      "learnMasterRevise": true,
+      "sourceRefs": [
+        "PRS Legislative Research — Official Bihar Budget 2026–27 Analysis"
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Current Affairs 2026"
+      },
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Learn: High-Yield Verified 2026 Facts (Updated 30 Dec 2026)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Category",
+            "Verified Highlight (2025–2026)",
+            "Exam Source"
+          ],
+          "rows": [
+            [
+              "BPSC TRE 4.0",
+              "Advt. 15/2026 · 33,320 posts · Exam Window: 24–27 Apr 2027 (Tentative) · Result by 30 Jul 2027.",
+              "BPSC Calendar (29 Dec 2026)"
+            ],
+            [
+              "Literary Awards (2026)",
+              "Nobel in Literature: Anne Carson (Canada) · Booker Prize: M. John Harrison ('The End of Everything') · 60th Jnanpith: R. Vairamuthu · 35th Saraswati Samman: Ramkumar Mukhopadhyay.",
+              "nobelprize.org / thebookerprizes.com"
+            ],
+            [
+              "Bihar Budget 2026–27",
+              "Total: ₹3,47,589.76 cr · GSDP proj.: ₹13.1 lakh cr (15% growth) · Capital Outlay: ₹63,455.84 cr (~18.26%) · Scheme Exp.: ₹1,22,155 cr.",
+              "PRS India / Drishti IAS"
+            ],
+            [
+              "Union Budget 2026–27",
+              "Fiscal deficit target: 4.3% of GDP · New GDP base: 2022–23 · New CPI base: 2024 · Startup India FoF 2.0: ₹10,000 cr · PM RAHAT: ₹1.5 lakh cashless care.",
+              "Union Budget / PIB"
+            ],
+            [
+              "Bihar Schemes",
+              "Jeevika (20th year Oct 2026), Jeevika Didi Ki Silai Ghar Yojana, Mukhyamantri Gau Dhan Vikas Rin Yojana, Mukhyamantri Mahila Rojgar Yojana, Prakhand Parivahan Yojana.",
+              "BRLPS / Bihar Govt"
+            ],
+            [
+              "Sports & Honours",
+              "ICC T20 WC 2026: India beat NZ by 96 runs (8 Mar 2026, Ahmedabad) · Women's ACT Hockey: India beat China 3–1 (Nov 2026) · Padma Bhushan: Vijay Amritraj · Padma Shri: Rohit Sharma & Harmanpreet Kaur.",
+              "ICC / Hockey India / MHA"
+            ],
+            [
+              "Appointments & Science",
+              "Foreign Secretary: Pavan Kapoor (Dec 2026) · Delhi CP: Anurag Kumar (Jul 2026) · Oskar Klein Medal: Prof. Ashoke Sen · Whitley Award: Parveen Shaikh.",
+              "ACC / MEA"
+            ]
+          ]
+        },
+        {
+          "type": "hindi",
+          "text": "परीक्षा विशेष: साहित्य शिक्षक परीक्षा के लिए 2026 के दोनों सर्वोच्च अंतरराष्ट्रीय साहित्य पुरस्कार — Nobel Prize (Anne Carson) और Booker Prize (M. John Harrison — 'The End of Everything') — अनिवार्य रूप से याद रखें।"
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "externalReferences": [
+        {
+          "title": "Official Bihar Budget 2026–27 Analysis",
+          "publisher": "PRS Legislative Research",
+          "url": "https://prsindia.org/budgets/states/bihar-budget-analysis-2026-27",
+          "resourceType": "Official Budget Analysis",
+          "language": "English",
+          "freeAccess": true,
+          "lastVerified": "2026-12-30",
+          "status": "Verified",
+          "note": "Verified fiscal indicators for Bihar."
+        }
+      ],
+      "sourceUrls": [
+        "https://prsindia.org/budgets/states/bihar-budget-analysis-2026-27"
+      ]
+    }
+  ]
+}
