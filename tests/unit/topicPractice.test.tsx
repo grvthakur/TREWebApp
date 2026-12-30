@@ -749,11 +749,9 @@ describe('Topic-Wise Practice Infrastructure & PDF Fixes (R3 / M2)', () => {
       </MemoryRouter>,
     );
 
-    await waitFor(() => {
-      expect(screen.getByText(/Test Mode/i)).toBeInTheDocument();
-    });
-    // Switch to Single Q mode for single-question Test Mode assertion
-    fireEvent.click(screen.getByRole('button', { name: 'Single Q' }));
+    // Wait for autostart session view to mount, then switch to Single Q mode
+    const singleQBtn = await screen.findByRole('button', { name: 'Single Q' });
+    fireEvent.click(singleQBtn);
 
     // Pick option in Test Mode -> neutral selected state, NO instant reveal or explanation!
     await act(async () => {
