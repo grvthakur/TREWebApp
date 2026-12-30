@@ -85,7 +85,7 @@ describe('Digital Textbook Pilot & Separation Regressions', () => {
   it('validates textbook-chapter-matrix board metadata and separates series overviews', () => {
     const chapters = (matrixData as unknown as { chapters: Array<{ board: string; textbook: string; isSeriesOverview?: boolean; hasStandaloneNotes?: boolean }> }).chapters;
     const real = chapters.filter((c) => !c.isSeriesOverview);
-    expect(real.length).toBe(186);
+    expect(real.length).toBe(188);
     expect(real.every((c) => c.hasStandaloneNotes)).toBe(true);
     const mislabeledFirstFlight = real.filter((c) => c.textbook === 'First Flight' && c.board !== 'NCERT');
     expect(mislabeledFirstFlight.length).toBe(0);

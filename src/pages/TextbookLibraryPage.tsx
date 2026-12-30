@@ -71,7 +71,8 @@ const STANDALONE_CHAPTER_ROUTES: Record<string, string> = {
 };
 
 function sectionFromSourceFiles(sf: Record<string, number>): string {
-  const keys = Object.keys(sf);
+  const keys = Object.keys(sf).filter((k) => sf[k] > 0);
+  if (keys.length > 1) return 'all';
   if (keys.includes('textbooks-68.json')) return 'textbooks-68';
   if (keys.includes('textbooks-910.json')) return 'textbooks-910';
   if (keys.includes('textbooks-1112.json')) return 'textbooks-1112';
@@ -316,8 +317,9 @@ export const TextbookLibraryPage: React.FC = () => {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-ghost py-1 px-2.5 text-xs"
+                        title="Opens the official board textbook portal"
                       >
-                        Read Original Chapter <ExternalLink className="w-3 h-3" />
+                        Open textbook portal <ExternalLink className="w-3 h-3" />
                       </a>
                     </div>
                   </div>

@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Bookmark, CheckCircle2, ChevronDown, ChevronLeft, ChevronRight, Flag, XCircle } from 'lucide-react';
+import { PassageCard } from './PassageCard';
 import type { OptionKey, Question } from '../types';
 
 type BookFilter = 'all' | 'unanswered' | 'correct' | 'incorrect' | 'bookmarked';
@@ -218,6 +219,9 @@ export const QuestionBookView: React.FC<Props> = ({
                   id={`qb-q-${origIdx}`}
                   className="p-4 space-y-2.5 scroll-mt-32"
                 >
+                  {q.passage && (
+                    <PassageCard title={q.passageTitle} passage={q.passage} compact />
+                  )}
                   <div className="flex items-start justify-between gap-2">
                     <div className={`text-sm font-semibold leading-snug ${DEVANAGARI_RE.test(q.stem) ? 'hindi' : ''}`}>
                       <span className="text-indigo-700 dark:text-indigo-300 font-bold mr-1.5">Q{seq}.</span>

@@ -70,13 +70,18 @@ export async function runCloudSync(): Promise<SyncReport> {
         throw new Error('SYNC_ABORTED_ACCOUNT_CHANGED');
       }
     };
+    const assertOk = (label: string, res: { error?: { message?: string } | null } | null | undefined) => {
+      if (res?.error) {
+        throw new Error(`Sync failed for ${label}: ${res.error.message || 'Unknown error'}`);
+      }
+    };
 
     // 1. Push profile (only if user has initialized their own profile)
     assertValid();
     const profile = await db.profile.get('default');
     if (profile && profile.onboarded) {
       assertValid();
-      await supabase.from('profiles').upsert({
+      assertOk('profiles', await supabase.from('profiles').upsert({
         user_id: user.id,
         display_name: profile.name,
         levels: profile.levels,
@@ -87,7 +92,7 @@ export async function runCloudSync(): Promise<SyncReport> {
         theme: profile.theme,
         font_size: profile.fontSize,
         updated_at: new Date().toISOString(),
-      });
+      }));
     }
 
     // 2. Push bookmarks
@@ -95,7 +100,7 @@ export async function runCloudSync(): Promise<SyncReport> {
     const bms = await db.bookmarks.toArray();
     if (bms.length) {
       assertValid();
-      await supabase.from('bookmarks').upsert(
+      assertOk('bookmarks', await supabase.from('bookmarks').upsert(
         bms.map((b) => ({
           user_id: user.id,
           item_id: b.id,
@@ -103,7 +108,7 @@ export async function runCloudSync(): Promise<SyncReport> {
           title: b.title,
           route: b.route,
         }))
-      );
+      ));
     }
 
     // 3. Push notes
@@ -111,7 +116,7 @@ export async function runCloudSync(): Promise<SyncReport> {
     const notes = await db.notes.toArray();
     if (notes.length) {
       assertValid();
-      await supabase.from('personal_notes').upsert(
+      assertOk('personal_notes', await supabase.from('personal_notes').upsert(
         notes.map((n) => ({
           user_id: user.id,
           note_id: n.id,
@@ -120,7 +125,7 @@ export async function runCloudSync(): Promise<SyncReport> {
           content: n.content,
           updated_at: new Date(n.updatedAt).toISOString(),
         }))
-      );
+      ));
     }
 
     // 4. Push completed lessons & planner tasks
@@ -129,26 +134,26 @@ export async function runCloudSync(): Promise<SyncReport> {
     const lessons = comp.filter((c) => c.kind === 'lesson');
     if (lessons.length) {
       assertValid();
-      await supabase.from('lesson_progress').upsert(
+      assertOk('lesson_progress', await supabase.from('lesson_progress').upsert(
         lessons.map((l) => ({
           user_id: user.id,
           lesson_id: l.id,
           status: 'completed',
           updated_at: new Date(l.completedAt).toISOString(),
         }))
-      );
+      ));
     }
     const tasks = comp.filter((c) => c.kind === 'task');
     if (tasks.length) {
       assertValid();
-      await supabase.from('planner_progress').upsert(
+      assertOk('planner_progress', await supabase.from('planner_progress').upsert(
         tasks.map((t) => ({
           user_id: user.id,
           task_id: t.id,
           completed: true,
           updated_at: new Date(t.completedAt).toISOString(),
         }))
-      );
+      ));
     }
 
     // 5. Push vocabulary progress
@@ -156,7 +161,7 @@ export async function runCloudSync(): Promise<SyncReport> {
     const vp = await db.vocabProgress.toArray();
     if (vp.length) {
       assertValid();
-      await supabase.from('vocabulary_progress').upsert(
+      assertOk('vocabulary_progress', await supabase.from('vocabulary_progress').upsert(
         vp.map((v) => ({
           user_id: user.id,
           vocab_id: v.vocabId,
@@ -168,7 +173,7 @@ export async function runCloudSync(): Promise<SyncReport> {
           favourite: v.favourite,
           updated_at: new Date().toISOString(),
         }))
-      );
+      ));
     }
 
     // 6. Push mistake notebook
@@ -188,14 +193,14 @@ export async function runCloudSync(): Promise<SyncReport> {
         });
       }
       assertValid();
-      await supabase.from('mistake_notebook').upsert(
+      assertOk('mistake_notebook', await supabase.from('mistake_notebook').upsert(
         Array.from(mMap.entries()).map(([question_id, v]) => ({
           user_id: user.id,
           question_id,
           ...v,
           updated_at: new Date().toISOString(),
         }))
-      );
+      ));
     }
 
     // 7. Push active mock session (deadline-based recovery across devices!)
@@ -203,7 +208,7 @@ export async function runCloudSync(): Promise<SyncReport> {
     const actives = await db.activeMock.toArray();
     for (const am of actives) {
       assertValid();
-      await supabase.from('mock_attempts').upsert({
+      assertOk('mock_attempts (active)', await supabase.from('mock_attempts').upsert({
         user_id: user.id,
         client_id: `active-${am.mockId}`,
         mock_id: am.mockId,
@@ -217,15 +222,15 @@ export async function runCloudSync(): Promise<SyncReport> {
         review_marks: am.reviewMarks,
         visited: am.visited,
         updated_at: new Date().toISOString(),
-      }, { onConflict: 'user_id,client_id' });
+      }, { onConflict: 'user_id,client_id' }));
     }
 
-    // 8. Push submitted mock attempts
+    // 8. Push submitted mock attempts & remove stale remote active rows for submitted mocks
     assertValid();
     const mAttempts = await db.mockAttempts.toArray();
     for (const ma of mAttempts) {
       assertValid();
-      await supabase.from('mock_attempts').upsert({
+      assertOk('mock_attempts (submitted)', await supabase.from('mock_attempts').upsert({
         user_id: user.id,
         client_id: `done-${ma.mockId}-${ma.submittedAt}`,
         mock_id: ma.mockId,
@@ -240,7 +245,12 @@ export async function runCloudSync(): Promise<SyncReport> {
         review_marks: ma.reviewMarks,
         score_snapshot: ma.score,
         updated_at: new Date().toISOString(),
-      }, { onConflict: 'user_id,client_id' });
+      }, { onConflict: 'user_id,client_id' }));
+      if (!actives.some((a) => a.mockId === ma.mockId)) {
+        await supabase.from('mock_attempts').delete()
+          .eq('user_id', user.id)
+          .eq('client_id', `active-${ma.mockId}`);
+      }
     }
 
     // 9. Push handwritten notebooks & pages (editable stroke JSON, strictly scoped per UUID)

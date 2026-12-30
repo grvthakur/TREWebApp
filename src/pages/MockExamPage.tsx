@@ -24,7 +24,13 @@ import {
 import { contentService } from '../services/contentService';
 import { downloadMockResultPdf } from '../services/pdfService';
 import { db, type ActiveMockState } from '../storage/db';
-import { calculateMockScore, SCORING_CONFIG } from '../utils/scoring';
+import {
+  calculateMockScore,
+  getScoringConfigForPaper,
+  parsePaperPart,
+  SCORING_CONFIG,
+} from '../utils/scoring';
+import { PassageCard } from '../components/PassageCard';
 import { formatHMS, getRemainingSeconds, getTimerWarningLevel, type TimerWarningLevel } from '../utils/timers';
 import type { MockData, MockScoreBreakdown, OptionKey, Question } from '../types';
 
@@ -65,7 +71,8 @@ function getQuestionNumber(q: Question, idx: number): number {
 }
 
 function getQuestionPart(q: Question, idx: number): MockPartKey {
-  if (q.part === 'Part-I' || q.part === 'Part-II' || q.part === 'Part-III') return q.part;
+  const parsed = parsePaperPart(q.part) ?? parsePaperPart(q.sectionLabel);
+  if (parsed) return parsed;
   const num = getQuestionNumber(q, idx);
   if (num <= 30) return 'Part-I';
   if (num <= 70) return 'Part-II';
@@ -190,13 +197,12 @@ export const MockExamPage: React.FC = () => {
         if (items.length === 0) throw new Error('PYQ paper not found');
         const qs: Question[] = items.map((it, idx) => {
           const partKey: MockPartKey =
-            it.part === 'Part-I' || it.part === 'Part-II' || it.part === 'Part-III'
-              ? it.part
-              : levelCode === 'common'
-                ? 'Part-I'
-                : idx < 40
-                  ? 'Part-II'
-                  : 'Part-III';
+            parsePaperPart(it.part) ??
+            (levelCode === 'common'
+              ? 'Part-I'
+              : idx < 40
+                ? 'Part-II'
+                : 'Part-III');
           return {
             id: it.id,
             mockNo: idx + 1,
@@ -239,7 +245,7 @@ export const MockExamPage: React.FC = () => {
           maxMarks: qs.length,
           meritMarks: levelCode === 'common' ? 0 : qs.length,
           qualifyingPass: 9,
-          negativeMark: levelCode === 'common' ? 0 : 1 / 3,
+          negativeMark: 0,
           questions: qs,
         };
       }
@@ -313,16 +319,49 @@ export const MockExamPage: React.FC = () => {
       .catch(() => {});
   }, [started, submitted, mock, deadlineAt, idx, responses, review, visited, remaining]);
 
+  const [submitError, setSubmitError] = useState<string | null>(null);
+
   const finalizeSubmit = useCallback(async () => {
     if (!mock || submittedRef.current) return;
     submittedRef.current = true;
+    setSubmitError(null);
     const latestResponses = responsesRef.current;
     const latestReview = reviewRef.current;
     const latestRemaining = remainingRef.current;
     const totalSecs = mock.durationMinutes * 60;
     const elapsed = Math.max(0, Math.min(totalSecs, totalSecs - latestRemaining));
 
-    const score = calculateMockScore(mock.questions, latestResponses);
+    const score = calculateMockScore(
+      mock.questions,
+      latestResponses,
+      getScoringConfigForPaper(mock.id, mock.negativeMark),
+    );
+
+    // Atomically persist completed attempt AND clear activeMock so active work is never lost on failure
+    try {
+      await db.transaction('rw', [db.activeMock, db.mockAttempts], async () => {
+        await db.mockAttempts.add({
+          mockId: mock.id,
+          mockTitle: mock.title,
+          level: mock.level,
+          submittedAt: Date.now(),
+          timeTakenSeconds: elapsed,
+          responses: latestResponses,
+          reviewMarks: latestReview,
+          score,
+        });
+        await db.activeMock.delete(mock.id);
+      });
+    } catch (err) {
+      submittedRef.current = false;
+      setSubmitError(
+        err instanceof Error
+          ? `Could not save your exam (${err.message}). Your answers are still safe — please retry Submit.`
+          : 'Could not save your exam. Your answers are still safe — please retry Submit.',
+      );
+      return;
+    }
+
     setResult(score);
     setTimeTakenSeconds(elapsed);
     setSubmitted(true);
@@ -331,26 +370,6 @@ export const MockExamPage: React.FC = () => {
     setShowPaperModal(false);
     setMobilePaletteOpen(false);
     setSavedActive(null);
-
-    try {
-      await db.activeMock?.delete(mock.id);
-    } catch {
-      // ignore storage cleanup errors
-    }
-    try {
-      await db.mockAttempts?.add({
-        mockId: mock.id,
-        mockTitle: mock.title,
-        level: mock.level,
-        submittedAt: Date.now(),
-        timeTakenSeconds: elapsed,
-        responses: latestResponses,
-        reviewMarks: latestReview,
-        score,
-      });
-    } catch {
-      // ignore attempt persistence errors
-    }
   }, [mock]);
 
   // Deadline-based countdown timer (resistant to background tabs & browser refresh)
@@ -574,10 +593,14 @@ export const MockExamPage: React.FC = () => {
             </div>
             <span
               className={`px-3 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide ${
-                result.qualifyingPassed ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white'
+                result.qualifyingTotal === 0
+                  ? 'bg-slate-500/80 text-white'
+                  : result.qualifyingPassed
+                    ? 'bg-emerald-500 text-white'
+                    : 'bg-rose-500 text-white'
               }`}
             >
-              Part-I Qualifying: {result.qualifyingPassed ? 'PASS' : 'FAIL'}
+              Part-I Qualifying: {result.qualifyingTotal === 0 ? 'N/A' : result.qualifyingPassed ? 'PASS' : 'FAIL'}
             </span>
           </div>
 
@@ -590,10 +613,10 @@ export const MockExamPage: React.FC = () => {
             </div>
             <div className="rounded-xl bg-white/10 p-3">
               <div className="text-2xl sm:text-3xl font-bold">
-                {result.qualifyingCorrect}/{result.qualifyingTotal}
+                {result.qualifyingTotal === 0 ? 'N/A' : `${result.qualifyingCorrect}/${result.qualifyingTotal}`}
               </div>
               <div className="text-xs text-teal-100">
-                Qualifying ({result.qualifyingPassed ? 'PASS' : 'FAIL'})
+                Qualifying ({result.qualifyingTotal === 0 ? 'N/A' : result.qualifyingPassed ? 'PASS' : 'FAIL'})
               </div>
             </div>
             <div className="rounded-xl bg-white/10 p-3">
@@ -667,7 +690,9 @@ export const MockExamPage: React.FC = () => {
                   const sw = result.sectionWise[p.key] || { correct: 0, wrong: 0, optionE: 0, blank: 0, total: 0 };
                   const net =
                     p.key === 'Part-I'
-                      ? `${sw.correct} / ${sw.total} (${result.qualifyingPassed ? 'PASS' : 'FAIL'})`
+                      ? sw.total === 0
+                        ? 'N/A'
+                        : `${sw.correct} / ${sw.total} (${result.qualifyingPassed ? 'PASS' : 'FAIL'})`
                       : `${Number((sw.correct - (sw.wrong + sw.blank) * SCORING_CONFIG.negativeMarkWrong).toFixed(2))} / ${sw.total}`;
                   return (
                     <tr key={p.key} className="border-b" style={{ borderColor: 'var(--border-subtle)' }}>
@@ -757,6 +782,7 @@ export const MockExamPage: React.FC = () => {
                     </span>
                   </div>
 
+                  {mq.passage && <PassageCard title={mq.passageTitle} passage={mq.passage} compact />}
                   <div className={`text-sm font-semibold ${hasHindi(mq.stem) ? 'hindi' : ''}`}>
                     <b>{num}.</b> {mq.stem}
                   </div>
@@ -1403,6 +1429,7 @@ export const MockExamPage: React.FC = () => {
                             setVisited((prev) => (prev.includes(num) ? prev : [...prev, num]));
                           }}
                         >
+                          {qq.passage && <PassageCard title={qq.passageTitle} passage={qq.passage} compact />}
                           <div className="flex flex-wrap items-start justify-between gap-2">
                             <div className={`font-semibold leading-relaxed flex-1 min-w-0 ${hasHindi(qq.stem) ? 'hindi' : ''}`}>
                               <span className="text-indigo-700 dark:text-teal-300 font-bold mr-1.5">Q{num}.</span>
@@ -1509,6 +1536,7 @@ export const MockExamPage: React.FC = () => {
               className="max-w-3xl mx-auto card p-5 sm:p-6 space-y-5"
               style={{ fontSize: `${stemFontSize}px` }}
             >
+              {q.passage && <PassageCard title={q.passageTitle} passage={q.passage} />}
               <div className={`font-semibold leading-relaxed ${hasHindi(q.stem) ? 'hindi' : ''}`}>
                 <span className="text-indigo-700 dark:text-teal-300 font-bold mr-1.5">Q{qNum}.</span>
                 {q.stem}
@@ -1738,7 +1766,8 @@ export const MockExamPage: React.FC = () => {
                         Jump to Q{n}
                       </button>
                     </div>
-                    <div className={`text-sm font-semibold ${hasHindi(mq.stem) ? 'hindi' : ''}`}>
+                    {mq.passage && <PassageCard title={mq.passageTitle} passage={mq.passage} compact />}
+                  <div className={`text-sm font-semibold ${hasHindi(mq.stem) ? 'hindi' : ''}`}>
                       {mq.stem}
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 text-secondary">
@@ -1848,12 +1877,17 @@ export const MockExamPage: React.FC = () => {
               </div>
             </div>
 
+            {submitError && (
+              <div className="mx-5 mb-2 callout-err-theme text-xs font-semibold" role="alert">
+                {submitError}
+              </div>
+            )}
             <div className="px-5 py-3.5 border-t flex flex-wrap items-center justify-end gap-2" style={{ borderColor: 'var(--border-subtle)' }}>
               <button onClick={() => setShowSubmitModal(false)} className="btn-ghost text-xs">
                 Return to Test
               </button>
               <button onClick={() => finalizeSubmit()} className="btn-teal text-xs font-bold">
-                Confirm &amp; Submit Test
+                {submitError ? 'Retry Submit' : 'Confirm & Submit Test'}
               </button>
             </div>
           </div>

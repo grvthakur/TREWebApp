@@ -24,6 +24,7 @@ import {
 import { contentService } from '../services/contentService';
 import { downloadQuestionsPdf } from '../services/pdfService';
 import { QuestionBookView } from '../components/QuestionBookView';
+import { PassageCard } from '../components/PassageCard';
 import { db, getActiveDbUserId } from '../storage/db';
 import type {
   AttemptRecord,
@@ -265,17 +266,20 @@ export function computeDynamicFacets(
     .map(([value, info]) => ({ value, label: info.label, count: info.count }));
 
   let resolvedChapter = 'all';
+  let explicitChapterMissing = false;
   if (requestedChapter && requestedChapter !== 'all') {
     if (chapterCounts.has(requestedChapter)) {
       resolvedChapter = requestedChapter;
     } else {
       const byTitle = chapters.find((c) => c.label.toLowerCase() === requestedChapter.toLowerCase());
       if (byTitle) resolvedChapter = byTitle.value;
+      else explicitChapterMissing = true;
     }
   }
 
-  const matchingQuestions =
-    resolvedChapter === 'all'
+  const matchingQuestions = explicitChapterMissing
+    ? []
+    : resolvedChapter === 'all'
       ? topicPool
       : topicPool.filter((q) => getQuestionChapterId(q) === resolvedChapter);
 
@@ -1687,6 +1691,8 @@ export const TopicPracticePage: React.FC = () => {
               </div>
             </div>
           )}
+
+          {q.passage && <PassageCard title={q.passageTitle} passage={q.passage} />}
 
           <div className={`text-base font-semibold leading-relaxed ${DEVANAGARI_RE.test(q.stem) ? 'hindi' : ''}`}>
             {q.stem}

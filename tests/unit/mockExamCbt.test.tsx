@@ -51,6 +51,7 @@ vi.mock('../../src/storage/db', () => ({
       }),
       toArray: vi.fn(async () => [...mockAttemptStore]),
     },
+    transaction: vi.fn(async (_mode: string, _tables: unknown, cb: () => Promise<unknown>) => cb()),
   },
 }));
 

@@ -1,0 +1,58 @@
+{
+  "branch": "release-1-fixes",
+  "baseMainHead": "bfe62e1",
+  "date": "2026-12-30",
+  "mergedToMain": false,
+  "deployed": false,
+  "remoteDatabaseModified": false,
+  "verification": {
+    "syncDerivedBanksSecondRunDrift": 0,
+    "auditContentM4": {
+      "passed": true,
+      "totalQuestions": 7182,
+      "uniqueQuestionIds": 7182,
+      "duplicateStems": 0,
+      "emptyExplanations": 0,
+      "devanagariArtifacts": 0,
+      "mockFilesChecked": 30,
+      "mockAndQuizDriftCount": 0,
+      "lessonModules": 16,
+      "totalLessons": 260,
+      "vocabCount": 955,
+      "pyqTotal": 520,
+      "pyqPopulated": 520
+    },
+    "typecheck": "PASS",
+    "verifyRelease": {
+      "status": "PASS",
+      "testFiles": 4,
+      "testsPassed": 17
+    },
+    "fullTestSuite": {
+      "status": "PASS",
+      "testFiles": 22,
+      "testsPassed": 91
+    },
+    "productionBuild": {
+      "status": "PASS",
+      "duration": "21.25s"
+    }
+  },
+  "keyMetrics": {
+    "historicalPyqRecognised": "520/520 (incl. 52 E keys)",
+    "zeroMatchLessonFilters": 0,
+    "textbookMatrixRealChapters": 188,
+    "rainbowIIChaptersAt50": "21/21",
+    "mathLessonsWired": "5/5",
+    "dailyQuizzesDirectlyAccessible": "90/90",
+    "unresolvedRcPassageRefsInMocks": 0,
+    "qualifyingDistribution": { "A": 164, "B": 164, "C": 166, "D": 166 },
+    "mockLevelTagConflictsRemaining": { "total": 580, "part": "Part-III", "6-8": 300, "9-10": 215, "11-12": 65 },
+    "comprehensionLongestCorrectCue": "83/100"
+  },
+  "findingsSummary": {
+    "PASS": [1, 2, 3, 4, 5, 6, 10, 11, 13, 16, 19],
+    "PARTIAL": [7, 8, 9, 12, 14, 15, 17, 18, 20],
+    "BLOCKED": []
+  }
+}

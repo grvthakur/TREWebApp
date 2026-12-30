@@ -125,7 +125,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Mathematics Textbooks (Classes 6–10)"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Elementary Math"
+      }
     },
     {
       "id": "math-02",
@@ -265,7 +269,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Mathematics Textbooks (Classes 6–10)"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Elementary Math"
+      }
     },
     {
       "id": "math-03",
@@ -361,7 +369,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Mathematics Textbooks (Classes 6–10)"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Elementary Math"
+      }
     },
     {
       "id": "math-04",
@@ -437,7 +449,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Mathematics Textbooks (Classes 6–10)"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Elementary Math"
+      }
     },
     {
       "id": "math-05",
@@ -542,7 +558,11 @@
       ],
       "sourceRefs": [
         "NCERT — NCERT Mathematics Textbooks (Classes 6–10)"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Math & Reasoning"
+      }
     }
   ]
 }

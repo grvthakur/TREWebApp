@@ -3,7 +3,7 @@
   "totalQuestionsMapped": 896,
   "questionsWithSpecificChapterTitle": 895,
   "uniqueChapters": 302,
-  "chaptersAtTarget50Plus": 0,
+  "chaptersAtTarget50Plus": 21,
   "chapters": [
     {
       "board": "Bihar SCERT",
@@ -11,10 +11,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-acceptance-speech",
       "chapterTitle": "Acceptance Speech",
-      "existingMcqCount": 2,
+      "existingMcqCount": 3,
       "targetMcqCount": 50,
-      "deficit": 48,
+      "deficit": 47,
       "sourceFiles": {
+        "textbooks-910.json": 2,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -32,11 +33,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-gillu",
       "chapterTitle": "Gillu",
-      "existingMcqCount": 8,
+      "existingMcqCount": 9,
       "targetMcqCount": 50,
-      "deficit": 42,
+      "deficit": 41,
       "sourceFiles": {
-        "textbooks-910.json": 6,
+        "textbooks-910.json": 8,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -54,11 +55,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-god-made-the-country",
       "chapterTitle": "God Made the Country",
-      "existingMcqCount": 8,
+      "existingMcqCount": 9,
       "targetMcqCount": 50,
-      "deficit": 42,
+      "deficit": 41,
       "sourceFiles": {
-        "textbooks-910.json": 6,
+        "textbooks-910.json": 8,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -76,11 +77,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-koel",
       "chapterTitle": "Koel",
-      "existingMcqCount": 8,
+      "existingMcqCount": 9,
       "targetMcqCount": 50,
-      "deficit": 42,
+      "deficit": 41,
       "sourceFiles": {
-        "textbooks-910.json": 6,
+        "textbooks-910.json": 8,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -98,11 +99,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-martha",
       "chapterTitle": "Martha",
-      "existingMcqCount": 8,
+      "existingMcqCount": 9,
       "targetMcqCount": 50,
-      "deficit": 42,
+      "deficit": 41,
       "sourceFiles": {
-        "textbooks-910.json": 6,
+        "textbooks-910.json": 8,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -120,10 +121,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-me-and-the-ecology-bit",
       "chapterTitle": "Me and the Ecology Bit",
-      "existingMcqCount": 2,
+      "existingMcqCount": 3,
       "targetMcqCount": 50,
-      "deficit": 48,
+      "deficit": 47,
       "sourceFiles": {
+        "textbooks-910.json": 2,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -141,11 +143,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-ode-on-solitude",
       "chapterTitle": "Ode on Solitude",
-      "existingMcqCount": 8,
+      "existingMcqCount": 9,
       "targetMcqCount": 50,
-      "deficit": 42,
+      "deficit": 41,
       "sourceFiles": {
-        "textbooks-910.json": 6,
+        "textbooks-910.json": 8,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -163,10 +165,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-polythene-bag",
       "chapterTitle": "Polythene Bag",
-      "existingMcqCount": 2,
+      "existingMcqCount": 3,
       "targetMcqCount": 50,
-      "deficit": 48,
+      "deficit": 47,
       "sourceFiles": {
+        "textbooks-910.json": 2,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -184,10 +187,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-the-empty-heart",
       "chapterTitle": "The Empty Heart",
-      "existingMcqCount": 2,
+      "existingMcqCount": 3,
       "targetMcqCount": 50,
-      "deficit": 48,
+      "deficit": 47,
       "sourceFiles": {
+        "textbooks-910.json": 2,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -205,11 +209,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-the-pace-for-living",
       "chapterTitle": "The Pace for Living",
-      "existingMcqCount": 8,
+      "existingMcqCount": 9,
       "targetMcqCount": 50,
-      "deficit": 42,
+      "deficit": 41,
       "sourceFiles": {
-        "textbooks-910.json": 6,
+        "textbooks-910.json": 8,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -227,10 +231,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-the-sleeping-porter",
       "chapterTitle": "The Sleeping Porter",
-      "existingMcqCount": 2,
+      "existingMcqCount": 3,
       "targetMcqCount": 50,
-      "deficit": 48,
+      "deficit": 47,
       "sourceFiles": {
+        "textbooks-910.json": 2,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -248,11 +253,11 @@
       "textbook": "Panorama II",
       "chapterId": "bihar-scert-class-10-panorama-ii-what-is-wrong-with-indian-films",
       "chapterTitle": "What Is Wrong with Indian Films",
-      "existingMcqCount": 8,
+      "existingMcqCount": 9,
       "targetMcqCount": 50,
-      "deficit": 42,
+      "deficit": 41,
       "sourceFiles": {
-        "textbooks-910.json": 6,
+        "textbooks-910.json": 8,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -333,12 +338,12 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-a-child-is-born",
       "chapterTitle": "A Child Is Born",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
-        "textbooks-shared.json": 1,
-        "textbooks-1112.json": 50
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
       "teachingLevels": [
@@ -355,12 +360,12 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-a-marriage-proposal-scert",
       "chapterTitle": "A Marriage Proposal (SCERT)",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
-        "textbooks-shared.json": 1,
-        "textbooks-1112.json": 50
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
       "teachingLevels": [
@@ -377,7 +382,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-a-pinch-of-snuff",
       "chapterTitle": "A Pinch of Snuff",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -399,7 +404,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-an-epitaph",
       "chapterTitle": "An Epitaph",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -421,11 +426,11 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-bharat-is-my-home",
       "chapterTitle": "Bharat Is My Home",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
-        "textbooks-1112.json": 6,
+        "textbooks-1112.json": 50,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -464,7 +469,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-how-free-is-the-press",
       "chapterTitle": "How Free Is the Press",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -486,7 +491,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-i-have-a-dream",
       "chapterTitle": "I Have a Dream",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -508,7 +513,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-ideas-that-have-helped-mankind",
       "chapterTitle": "Ideas That Have Helped Mankind",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -530,12 +535,12 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-india-through-a-traveller",
       "chapterTitle": "India Through a Traveller",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
-        "textbooks-shared.json": 1,
-        "textbooks-1112.json": 50
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
       "teachingLevels": [
@@ -556,7 +561,8 @@
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
-        "textbooks-1112.json": 6
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
       "teachingLevels": [
@@ -573,7 +579,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-my-grandmother",
       "chapterTitle": "My Grandmother",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -595,7 +601,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-now-the-leaves-are-falling-fast",
       "chapterTitle": "Now the Leaves Are Falling Fast",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -617,7 +623,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-snake",
       "chapterTitle": "Snake",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -639,7 +645,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-song-of-myself",
       "chapterTitle": "Song of Myself",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -661,7 +667,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-sweetest-love-i-do-not-goe",
       "chapterTitle": "Sweetest Love I Do Not Goe",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -683,12 +689,12 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-the-artist",
       "chapterTitle": "The Artist",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
-        "textbooks-shared.json": 1,
-        "textbooks-1112.json": 50
+        "textbooks-1112.json": 50,
+        "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
       "teachingLevels": [
@@ -705,7 +711,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-the-earth",
       "chapterTitle": "The Earth",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -727,7 +733,7 @@
       "textbook": "Rainbow II",
       "chapterId": "bihar-scert-class-12-rainbow-ii-the-soldier",
       "chapterTitle": "The Soldier",
-      "existingMcqCount": 50,
+      "existingMcqCount": 51,
       "targetMcqCount": 50,
       "deficit": 0,
       "sourceFiles": {
@@ -1177,7 +1183,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1199,7 +1205,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1284,7 +1290,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1306,7 +1312,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1370,7 +1376,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1392,7 +1398,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1477,7 +1483,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1520,7 +1526,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1542,7 +1548,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1564,7 +1570,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -1670,7 +1676,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -1692,7 +1698,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -1777,7 +1783,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -1820,7 +1826,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -1842,7 +1848,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -1948,7 +1954,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -1970,7 +1976,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -1992,7 +1998,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2056,7 +2062,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -2078,7 +2084,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -2100,7 +2106,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -2122,7 +2128,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -2165,7 +2171,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2187,7 +2193,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2209,7 +2215,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2252,7 +2258,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2274,7 +2280,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2296,7 +2302,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2318,7 +2324,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2361,7 +2367,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2383,7 +2389,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Core Textbook",
@@ -2468,7 +2474,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -2490,7 +2496,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -2512,7 +2518,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-1112.json": 5,
+        "textbooks-1112.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -2534,7 +2540,7 @@
       "targetMcqCount": 50,
       "deficit": 44,
       "sourceFiles": {
-        "textbooks-68.json": 5
+        "textbooks-68.json": 6
       },
       "bookType": "Supplementary Reader",
       "teachingLevels": [
@@ -2555,7 +2561,7 @@
       "targetMcqCount": 50,
       "deficit": 44,
       "sourceFiles": {
-        "textbooks-68.json": 5
+        "textbooks-68.json": 6
       },
       "bookType": "Supplementary Reader",
       "teachingLevels": [
@@ -2576,7 +2582,7 @@
       "targetMcqCount": 50,
       "deficit": 44,
       "sourceFiles": {
-        "textbooks-68.json": 5
+        "textbooks-68.json": 6
       },
       "bookType": "Supplementary Reader",
       "teachingLevels": [
@@ -2618,7 +2624,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2640,7 +2646,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2683,7 +2689,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2705,7 +2711,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2727,7 +2733,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2749,7 +2755,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2771,7 +2777,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2793,7 +2799,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2815,7 +2821,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -2879,7 +2885,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3002,7 +3008,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3024,7 +3030,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3046,7 +3052,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3089,7 +3095,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3111,7 +3117,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3217,7 +3223,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3260,7 +3266,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3282,7 +3288,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3304,7 +3310,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3326,7 +3332,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3369,7 +3375,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3391,7 +3397,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3455,7 +3461,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3477,7 +3483,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3499,7 +3505,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3521,7 +3527,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3543,7 +3549,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3565,7 +3571,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3608,7 +3614,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3630,7 +3636,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3652,7 +3658,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3712,11 +3718,12 @@
       "textbook": "It So Happened",
       "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
       "chapterTitle": "How the Camel Got His Hump",
-      "existingMcqCount": 6,
+      "existingMcqCount": 7,
       "targetMcqCount": 50,
-      "deficit": 44,
+      "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5
+        "textbooks-68.json": 6,
+        "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
       "teachingLevels": [
@@ -3733,10 +3740,11 @@
       "textbook": "It So Happened",
       "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
       "chapterTitle": "How the Camel got his Hump",
-      "existingMcqCount": 1,
+      "existingMcqCount": 7,
       "targetMcqCount": 50,
-      "deficit": 49,
+      "deficit": 43,
       "sourceFiles": {
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3779,7 +3787,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3822,7 +3830,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3844,7 +3852,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-68.json": 5,
+        "textbooks-68.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -3887,7 +3895,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3909,7 +3917,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3973,7 +3981,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -3995,7 +4003,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4017,7 +4025,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4081,7 +4089,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4103,7 +4111,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4125,7 +4133,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4147,7 +4155,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4190,7 +4198,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4212,7 +4220,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4234,7 +4242,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Main Reader",
@@ -4319,7 +4327,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -4341,7 +4349,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -4363,7 +4371,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -4385,7 +4393,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -4407,7 +4415,7 @@
       "targetMcqCount": 50,
       "deficit": 43,
       "sourceFiles": {
-        "textbooks-910.json": 5,
+        "textbooks-910.json": 6,
         "textbooks-shared.json": 1
       },
       "bookType": "Supplementary Reader",
@@ -4439,11 +4447,53 @@
       "validationStatus": "Validated (Board/Class Verified)",
       "isSeriesOverview": false,
       "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-ode-to-autumn",
+      "chapterTitle": "Ode to Autumn",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Exact chapterId match)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
+    },
+    {
+      "board": "Bihar SCERT",
+      "schoolClass": "Class 12",
+      "textbook": "Rainbow II",
+      "chapterId": "bihar-scert-class-12-rainbow-ii-macavity-the-mystery-cat",
+      "chapterTitle": "Macavity: The Mystery Cat",
+      "existingMcqCount": 50,
+      "targetMcqCount": 50,
+      "deficit": 0,
+      "sourceFiles": {
+        "textbooks-1112.json": 50
+      },
+      "bookType": "Core Textbook",
+      "teachingLevels": [
+        "11-12"
+      ],
+      "officialPortalUrl": "https://scert.bihar.gov.in/",
+      "validationStatus": "Validated (Exact chapterId match)",
+      "isSeriesOverview": false,
+      "hasStandaloneNotes": true
     }
   ],
   "validatedAt": "2026-12-30",
   "fixedBoardAssignments": 89,
   "fixedClassAssignments": 7,
-  "realChapterCount": 186,
+  "realChapterCount": 188,
   "seriesOverviewCount": 26
 }

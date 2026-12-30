@@ -28,6 +28,9 @@ export interface Question {
   classLabel?: string;
   sourceRef?: string;
   sourceUrl?: string;
+  passageId?: string;
+  passageTitle?: string;
+  passage?: string;
   solutionSteps?: string[];
   verificationStatus?: QuestionVerificationStatus;
   academicReviewNote?: string;

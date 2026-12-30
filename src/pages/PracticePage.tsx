@@ -290,9 +290,9 @@ export const PracticePage: React.FC = () => {
           </div>
         </div>
         <div className="card p-5">
-          <h2 className="text-base font-bold mb-3">Daily Quizzes (First 18 of 90)</h2>
-          <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">
-            {dailyQuizzes.slice(0, 18).map((dq) => (
+          <h2 className="text-base font-bold mb-3">Daily Quizzes ({dailyQuizzes.length} of {dailyQuizzes.length})</h2>
+          <div className="grid grid-cols-3 sm:grid-cols-6 gap-2 max-h-72 overflow-y-auto pr-1">
+            {dailyQuizzes.map((dq) => (
               <button key={dq.id} onClick={() => { setSession(dq.questions); setMode('learning'); setIdx(0); setAnswers({}); setRevealed({}); setSubmitted(false); }} className="rounded-lg border border-slate-200 dark:border-slate-700 px-2 py-2 text-xs font-semibold hover:border-teal-600">
                 Day {dq.day}
               </button>

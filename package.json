@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "verify:release": "node scripts/audit_content.mjs --phase=m4 && vitest run tests/unit/pyqScoringRegression.test.ts tests/unit/linksAndCountsRegression.test.ts tests/unit/allLessonsIntegrity.test.ts tests/unit/releaseGateRegression.test.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.121.0",
