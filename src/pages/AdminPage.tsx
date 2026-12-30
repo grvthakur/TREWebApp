@@ -10,6 +10,7 @@ import { isSupabaseConfigured } from '../services/supabaseClient';
 import { checkCurrentUserRole } from '../services/syncEngine';
 import { AdminExamConfigPanel } from '../components/AdminExamConfigPanel';
 import { AdminUsersPanel } from '../components/AdminUsersPanel';
+import { AdminDeploymentCard } from '../components/AdminBuildInfoButton';
 import {
   parseJsonQuestions,
   parseStructuredTxtQuestions,
@@ -284,6 +285,7 @@ export const AdminPage: React.FC = () => {
             <div className="card p-4"><div className="text-xs text-muted">CMS Draft Items</div><div className="text-2xl font-bold">{draftAdmin}</div></div>
             <div className="card p-4"><div className="text-xs text-muted">CMS Published Items</div><div className="text-2xl font-bold">{publishedAdmin}</div></div>
           </div>
+          <AdminDeploymentCard />
           <div className="card p-5 space-y-2.5">
             <h2 className="text-base font-bold">Managed Content Queue ({records.length})</h2>
             {records.length === 0 ? (

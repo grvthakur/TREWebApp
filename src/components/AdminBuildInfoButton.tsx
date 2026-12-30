@@ -244,3 +244,99 @@ export const AdminBuildInfoButton: React.FC<Props> = ({ isAdminVerified }) => {
     </div>
   );
 };
+
+export const AdminDeploymentCard: React.FC = () => {
+  const [info, setInfo] = useState<BuildInfoPayload | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const load = useCallback(async () => {
+    setLoading(true);
+    setError(null);
+    try {
+      const res = await fetch(`./build-info.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      setInfo((await res.json()) as BuildInfoPayload);
+    } catch {
+      setError('Unable to load build-info.json.');
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    load();
+  }, [load]);
+
+  const repoUrl = info?.repositoryUrl || 'https://github.com/grvthakur/TREWebApp';
+  const actionsUrl = info?.workflowUrl || 'https://github.com/grvthakur/TREWebApp/actions';
+
+  return (
+    <div className="card p-5 space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 className="text-base font-bold flex items-center gap-2">
+            <Info className="w-4 h-4 text-indigo-600" /> Deployment &amp; GitHub Details
+          </h2>
+          <p className="text-xs text-muted">
+            Live build metadata from <code>build-info.json</code> (auto-generated on every Vite build &amp; GitHub Actions deploy).
+          </p>
+        </div>
+        <button type="button" onClick={load} className="btn-ghost py-1.5 px-2.5 text-xs">
+          <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} /> Refresh
+        </button>
+      </div>
+
+      {error && <div className="text-xs text-rose-600 dark:text-rose-400 font-medium">{error}</div>}
+
+      {info && (
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div className="rounded-lg p-3" style={{ backgroundColor: 'var(--elevated)' }}>
+            <div className="text-muted">Version / Env</div>
+            <div className="font-bold mt-0.5">v{info.appVersion} &middot; {info.environment}</div>
+          </div>
+          <div className="rounded-lg p-3" style={{ backgroundColor: 'var(--elevated)' }}>
+            <div className="text-muted">Branch &amp; Commit</div>
+            <div className="font-mono font-bold mt-0.5">{info.branch} &middot; {info.shortSha}</div>
+          </div>
+          <div className="rounded-lg p-3" style={{ backgroundColor: 'var(--elevated)' }}>
+            <div className="text-muted">Built (IST)</div>
+            <div className="font-semibold mt-0.5">{formatIstDateTime(info.builtAt)}</div>
+          </div>
+          <div className="rounded-lg p-3" style={{ backgroundColor: 'var(--elevated)' }}>
+            <div className="text-muted">Deployed / Status</div>
+            <div className="font-semibold mt-0.5">{formatIstDateTime(info.deployedAt)} &middot; {info.deploymentStatus}</div>
+          </div>
+        </div>
+      )}
+
+      {info && (
+        <div className="text-xs text-muted">
+          Latest Commit: <b style={{ color: 'var(--text)' }}>{info.commitMessage}</b> &middot;{' '}
+          {info.stats.totalUniqueMcqs.toLocaleString()} MCQs &middot; {info.stats.officialPyqs} PYQs &middot;{' '}
+          {info.stats.studyLessons} lessons &middot; {info.stats.textbooks} books / {info.stats.textbookChapters} chapters &middot;{' '}
+          {info.stats.mockTests} mocks &middot; {info.stats.dailyQuizzes}D / {info.stats.weeklyTests}W quizzes
+        </div>
+      )}
+
+      <div className="flex flex-wrap gap-2 pt-1">
+        <a href={repoUrl} target="_blank" rel="noopener noreferrer" className="btn-primary py-1.5 px-3 text-xs">
+          GitHub Repository <ExternalLink className="w-3.5 h-3.5" />
+        </a>
+        <a href={actionsUrl} target="_blank" rel="noopener noreferrer" className="btn-teal py-1.5 px-3 text-xs">
+          GitHub Actions (Deploy Logs) <ExternalLink className="w-3.5 h-3.5" />
+        </a>
+        {info?.commitUrl && (
+          <a href={info.commitUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost py-1.5 px-3 text-xs">
+            View Current Commit <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+        )}
+        {info?.latestChangesUrl && (
+          <a href={info.latestChangesUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost py-1.5 px-3 text-xs">
+            Latest Changes <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+        )}
+      </div>
+    </div>
+  );
+};
