@@ -16,7 +16,7 @@ const KEY_FORMULAS = [
 
 function isMathQuestion(q: Question): boolean {
   const s = `${q.subtopic || ''} ${q.topic || ''} ${q.sectionLabel || ''}`.toLowerCase();
-  return /math|quant|reason|number|percent|profit|interest|ratio|average|time|speed|algebra|geometry|mensuration|fraction|hcf|lcm|equation|series|coding/.test(s);
+  return /math|quant|reason|number|percent|profit|loss|discount|interest|ratio|proportion|average|partner|time|work|pipe|cistern|speed|train|boat|stream|age|algebra|geometry|mensuration|fraction|decimal|simplif|hcf|lcm|equation|series|coding|data interpretation/.test(s);
 }
 
 export const MathematicsPage: React.FC = () => {
@@ -66,7 +66,7 @@ export const MathematicsPage: React.FC = () => {
             <BookOpen className="w-3.5 h-3.5" /> GS Notes
           </Link>
           <Link
-            to="/topic-practice?level=all&section=general-studies&autostart=1&mode=practice"
+            to="/topic-practice?level=all&section=general-studies&mathOnly=1&autostart=1&mode=practice&returnTo=%2Fmathematics"
             className="btn-teal py-1.5 px-3 text-xs"
           >
             <PlayCircle className="w-3.5 h-3.5" /> Practice Now

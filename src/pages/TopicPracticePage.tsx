@@ -435,6 +435,9 @@ export const TopicPracticePage: React.FC = () => {
   const lessonParam = searchParams.get('lesson');
   const returnToParam = searchParams.get('returnTo');
   const autostartParam = searchParams.get('autostart') === '1';
+  const mathOnlyParam = searchParams.get('mathOnly') === '1';
+  const retryMistakesParam = searchParams.get('retryMistakes') === '1';
+  const retryIdsParam = searchParams.get('retryIds');
   const requestedSizeParam = searchParams.get('size');
   const requestedModeParam = searchParams.get('mode');
 
@@ -689,7 +692,10 @@ export const TopicPracticePage: React.FC = () => {
       (initialSection && initialSection !== 'all') ||
         (initialTopic && initialTopic !== 'all') ||
         (initialChapter && initialChapter !== 'all') ||
-        lessonParam,
+        lessonParam ||
+        mathOnlyParam ||
+        retryMistakesParam ||
+        retryIdsParam,
     );
 
     if (autostartParam && hasDirectFilter) {
@@ -700,8 +706,27 @@ export const TopicPracticePage: React.FC = () => {
         requestedSizeParam === '100'
           ? (Number(requestedSizeParam) as SessionSizeOption)
           : 'all';
-      const sectionMatched = initialSection === 'all' || facets.resolvedSection === initialSection;
-      const chosen = sectionMatched ? sliceSessionQuestions(filteredQuestions, launchSize) : [];
+      let chosen: Question[] = [];
+      if (retryIdsParam) {
+        const wanted = new Set(retryIdsParam.split(',').map((s) => s.trim()).filter(Boolean));
+        chosen = allQuestions.filter((q) => wanted.has(q.id));
+      } else if (retryMistakesParam) {
+        const wrongIds = new Set<string>();
+        latestAttempts.forEach((att, qid) => {
+          if (!att.isCorrect) wrongIds.add(qid);
+        });
+        chosen = allQuestions.filter((q) => wrongIds.has(q.id));
+      } else if (mathOnlyParam) {
+        const mathPool = filteredQuestions.filter((q) => {
+          const s = `${q.topic || ''} ${q.subtopic || ''}`.toLowerCase();
+          return (q as Question & { mathCategory?: boolean }).mathCategory === true ||
+            /math|quant|reason|number|percent|profit|loss|discount|interest|ratio|proportion|average|partner|time|work|pipe|cistern|speed|train|boat|stream|age|algebra|geometry|mensuration|fraction|decimal|simplif|hcf|lcm|equation|series|coding|data interpretation/.test(s);
+        });
+        chosen = sliceSessionQuestions(mathPool, launchSize);
+      } else {
+        const sectionMatched = initialSection === 'all' || facets.resolvedSection === initialSection;
+        chosen = sectionMatched ? sliceSessionQuestions(filteredQuestions, launchSize) : [];
+      }
       if (chosen.length > 0) {
         setMode(requestedModeParam === 'test' ? 'test' : 'learning');
         setSessionSize(launchSize);
@@ -712,7 +737,7 @@ export const TopicPracticePage: React.FC = () => {
         setSkipped({});
         setElapsedSeconds(0);
         setSubmitted(false);
-        setIsIncorrectRetry(false);
+        setIsIncorrectRetry(Boolean(retryMistakesParam || retryIdsParam));
       } else {
         setAutostartEmptyNotice(true);
       }
@@ -722,6 +747,10 @@ export const TopicPracticePage: React.FC = () => {
     allQuestions,
     sessionStorageKey,
     autostartParam,
+    mathOnlyParam,
+    retryMistakesParam,
+    retryIdsParam,
+    latestAttempts,
     initialSection,
     initialTopic,
     initialChapter,

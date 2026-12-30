@@ -21,6 +21,7 @@ export const RevisionBookmarksPage: React.FC = () => {
   const [notes, setNotes] = useState<NoteRecord[]>([]);
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
   const [mistakeFilter, setMistakeFilter] = useState<'active' | 'repeated' | 'mastered' | 'all'>('active');
+  const [activeTab, setActiveTab] = useState<'mistakes' | 'bookmarks' | 'notes' | 'scheduled'>('mistakes');
 
   const load = () => {
     db.bookmarks.toArray().then(setBookmarks);
@@ -100,10 +101,32 @@ export const RevisionBookmarksPage: React.FC = () => {
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
+          <Link to="/topic-practice?retryMistakes=1&autostart=1&mode=practice" className="btn-primary py-1.5 px-3 text-xs">
+            <RotateCcw className="w-3.5 h-3.5" /> Retry All Mistakes
+          </Link>
           <Link to="/custom-test" className="btn-teal py-1.5 px-3 text-xs">
-            <RotateCcw className="w-3.5 h-3.5" /> Retry Mistakes in Custom Test
+            <RotateCcw className="w-3.5 h-3.5" /> Custom Mistake Test
           </Link>
         </div>
+      </div>
+
+      {/* Consolidated Revision Centre Tabs */}
+      <div className="flex flex-wrap gap-1.5 border-b pb-2" style={{ borderColor: 'var(--border)' }}>
+        {([
+          ['mistakes', `Mistake Notebook (${mistakes.length})`],
+          ['bookmarks', `Bookmarks (${bookmarks.length})`],
+          ['notes', `Notes (${notes.length})`],
+          ['scheduled', `Scheduled Revision (${dueReviewCount})`],
+        ] as const).map(([key, label]) => (
+          <button
+            key={key}
+            type="button"
+            onClick={() => setActiveTab(key)}
+            className={activeTab === key ? 'btn-primary py-1.5 px-3 text-xs' : 'btn-ghost py-1.5 px-3 text-xs'}
+          >
+            {label}
+          </button>
+        ))}
       </div>
 
       {/* Spaced Revision Queue Summary */}
@@ -127,6 +150,7 @@ export const RevisionBookmarksPage: React.FC = () => {
       </div>
 
       {/* Weak Topic Identification */}
+      {(activeTab === 'mistakes' || activeTab === 'scheduled') && (
       <div className="card p-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-base font-bold flex items-center gap-2">
@@ -155,11 +179,13 @@ export const RevisionBookmarksPage: React.FC = () => {
           </div>
         )}
       </div>
+      )}
 
-      {/* Deduplicated Mistake Notebook */}
+      {/* Deduplicated Mistake Notebook (all mistakes, continuous vertical scroll) */}
+      {(activeTab === 'mistakes' || activeTab === 'scheduled') && (
       <div className="card p-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-base font-bold">Mistake Notebook ({mistakes.length} Unique)</h2>
+          <h2 className="text-base font-bold">Mistake Notebook ({visibleMistakes.length} shown of {mistakes.length} Unique)</h2>
           <div className="flex flex-wrap gap-1">
             {([
               ['active', 'Needs Review'],
@@ -175,7 +201,7 @@ export const RevisionBookmarksPage: React.FC = () => {
           <p className="text-xs text-muted">No mistakes in this view.</p>
         ) : (
           <div className="divide-y text-xs" style={{ borderColor: 'var(--border-subtle)' }}>
-            {visibleMistakes.slice(0, 50).map((m) => (
+            {visibleMistakes.map((m) => (
               <div key={m.questionId} className="py-2.5 flex flex-wrap items-center justify-between gap-2">
                 <div className="space-y-0.5">
                   <div>
@@ -197,18 +223,26 @@ export const RevisionBookmarksPage: React.FC = () => {
                     <b className="text-emerald-700 dark:text-emerald-400">{m.correctAnswer}</b>
                   </div>
                 </div>
-                <Link to={`/topic-practice?section=${encodeURIComponent(m.section)}&topic=${encodeURIComponent(m.subtopic)}`} className="btn-ghost py-1 px-2.5 text-[11px]">
-                  Retry Topic
-                </Link>
+                <div className="flex flex-wrap gap-1.5">
+                  <Link to={`/topic-practice?retryIds=${encodeURIComponent(m.questionId)}&autostart=1&mode=practice`} className="btn-primary py-1 px-2.5 text-[11px]">
+                    Retry Q
+                  </Link>
+                  <Link to={`/topic-practice?section=${encodeURIComponent(m.section)}&topic=${encodeURIComponent(m.subtopic)}`} className="btn-ghost py-1 px-2.5 text-[11px]">
+                    Retry Topic
+                  </Link>
+                </div>
               </div>
             ))}
           </div>
         )}
       </div>
+      )}
 
       {/* Bookmarks & Notes */}
+      {(activeTab === 'bookmarks' || activeTab === 'notes') && (
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-        <div className="card p-5 space-y-3">
+        {activeTab === 'bookmarks' && (
+        <div className="card p-5 space-y-3 lg:col-span-2">
           <h2 className="text-base font-bold flex items-center gap-2"><Bookmark className="w-4 h-4 text-teal-700" /> Saved Bookmarks ({bookmarks.length})</h2>
           {bookmarks.length === 0 ? (
             <p className="text-xs text-muted">No bookmarks saved yet. Click &ldquo;Save&rdquo; on any lesson or question.</p>
@@ -225,8 +259,10 @@ export const RevisionBookmarksPage: React.FC = () => {
             </div>
           )}
         </div>
+        )}
 
-        <div className="card p-5 space-y-3">
+        {activeTab === 'notes' && (
+        <div className="card p-5 space-y-3 lg:col-span-2">
           <h2 className="text-base font-bold">Personal Notes ({notes.length})</h2>
           {notes.length === 0 ? (
             <p className="text-xs text-muted">No personal notes yet. Add notes while reading any study chapter.</p>
@@ -241,7 +277,9 @@ export const RevisionBookmarksPage: React.FC = () => {
             </div>
           )}
         </div>
+        )}
       </div>
+      )}
     </div>
   );
 };

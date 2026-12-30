@@ -83,7 +83,7 @@ export const PracticePage: React.FC = () => {
         const qs = await contentService.getQuestionSection(s.slug);
         qs.forEach((q) => { if (ids.has(q.id)) all.push(q); });
       }
-      setSession(all.slice(0, 30));
+      setSession(all);
       setMode('learning');
       setIdx(0); setAnswers({}); setRevealed({}); setSubmitted(false);
     } finally {
@@ -218,16 +218,21 @@ export const PracticePage: React.FC = () => {
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold">
-            Practice Zone ({totalQuestions > 0 ? totalQuestions.toLocaleString() : '0'} Unique MCQs)
+            Practice Centre ({totalQuestions > 0 ? totalQuestions.toLocaleString() : '0'} Unique MCQs)
           </h1>
-          <p className="text-xs text-slate-500">Custom topic practice, mistake revision, 90 daily quizzes, and 12 weekly sectional tests.</p>
+          <p className="text-xs text-slate-500">Topic practice, mistake revision, custom tests, 90 daily quizzes, and 12 weekly sectional tests.</p>
         </div>
-        <Link
-          to={`/topic-practice?section=${encodeURIComponent(selectedSlug)}`}
-          className="btn-teal py-2 px-3.5 text-xs"
-        >
-          <Layers className="w-4 h-4" /> Open Topic-Wise Practice
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Link
+            to={`/topic-practice?section=${encodeURIComponent(selectedSlug)}`}
+            className="btn-teal py-2 px-3.5 text-xs"
+          >
+            <Layers className="w-4 h-4" /> Topic-Wise Practice
+          </Link>
+          <Link to="/custom-test" className="btn-ghost py-2 px-3.5 text-xs">
+            Custom Test Builder
+          </Link>
+        </div>
       </div>
 
       <div className="card p-5 flex flex-wrap items-center justify-between gap-4 border-l-4 border-teal-600">

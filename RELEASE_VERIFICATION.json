@@ -1,6 +1,7 @@
 {
   "branch": "release-1-fixes",
   "baseMainHead": "bfe62e1",
+  "previousCheckpoint": "620a94c",
   "date": "2026-12-30",
   "mergedToMain": false,
   "deployed": false,
@@ -11,6 +12,7 @@
       "passed": true,
       "totalQuestions": 7182,
       "uniqueQuestionIds": 7182,
+      "uniqueTopicsCount": 131,
       "duplicateStems": 0,
       "emptyExplanations": 0,
       "devanagariArtifacts": 0,
@@ -26,16 +28,16 @@
     "verifyRelease": {
       "status": "PASS",
       "testFiles": 4,
-      "testsPassed": 17
+      "testsPassed": 19
     },
     "fullTestSuite": {
       "status": "PASS",
       "testFiles": 22,
-      "testsPassed": 91
+      "testsPassed": 93
     },
     "productionBuild": {
       "status": "PASS",
-      "duration": "21.25s"
+      "duration": "21.28s"
     }
   },
   "keyMetrics": {
@@ -43,16 +45,37 @@
     "zeroMatchLessonFilters": 0,
     "textbookMatrixRealChapters": 188,
     "rainbowIIChaptersAt50": "21/21",
-    "mathLessonsWired": "5/5",
+    "mathQuestionsReclassified": "618/618 into 19 individual canonical topics",
+    "mathPracticeIsolation": "mathOnly=1 (zero non-math GS leakage)",
+    "mathLessonsWired": "5/5 individual math topics",
     "dailyQuizzesDirectlyAccessible": "90/90",
+    "mistakeNotebookCapRemoved": true,
+    "sidebarConsolidated": true,
     "unresolvedRcPassageRefsInMocks": 0,
     "qualifyingDistribution": { "A": 164, "B": 164, "C": 166, "D": 166 },
     "mockLevelTagConflictsRemaining": { "total": 580, "part": "Part-III", "6-8": 300, "9-10": 215, "11-12": 65 },
-    "comprehensionLongestCorrectCue": "83/100"
+    "comprehensionLongestCorrectCue": "83/100",
+    "comprehensionDistinctPassages": 8,
+    "textbookChaptersBelow50": 167,
+    "sectionTopicBucketsBelow50": 46
   },
-  "findingsSummary": {
-    "PASS": [1, 2, 3, 4, 5, 6, 10, 11, 13, 16, 19],
-    "PARTIAL": [7, 8, 9, 12, 14, 15, 17, 18, 20],
-    "BLOCKED": []
+  "subjectCounts": {
+    "comprehension": 100,
+    "general-studies": 928,
+    "grammar": 1230,
+    "literary-terms": 226,
+    "literature": 905,
+    "pg-advanced": 596,
+    "qualifying": 660,
+    "textbooks-1112": 1194,
+    "textbooks-68": 240,
+    "textbooks-910": 246,
+    "textbooks-shared": 200,
+    "vocabulary": 657
+  },
+  "teachingLevelCoverage": {
+    "6-8": { "comprehension": 66, "general-studies": 928, "grammar": 806, "literary-terms": 70, "literature": 6, "pg-advanced": 0, "qualifying": 660, "textbooks-68": 240, "textbooks-shared": 80, "vocabulary": 481 },
+    "9-10": { "comprehension": 95, "general-studies": 928, "grammar": 715, "literary-terms": 181, "literature": 888, "pg-advanced": 102, "qualifying": 660, "textbooks-910": 246, "textbooks-shared": 69, "vocabulary": 636 },
+    "11-12": { "comprehension": 100, "general-studies": 928, "grammar": 764, "literary-terms": 226, "literature": 905, "pg-advanced": 596, "qualifying": 660, "textbooks-1112": 1194, "textbooks-shared": 51, "vocabulary": 657 }
   }
 }

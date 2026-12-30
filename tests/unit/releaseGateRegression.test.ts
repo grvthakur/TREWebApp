@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import mockExamSrc from '../../src/pages/MockExamPage.tsx?raw';
 import practicePageSrc from '../../src/pages/PracticePage.tsx?raw';
+import revisionPageSrc from '../../src/pages/RevisionBookmarksPage.tsx?raw';
+import mathPageSrc from '../../src/pages/MathematicsPage.tsx?raw';
+import topicPracticeSrc from '../../src/pages/TopicPracticePage.tsx?raw';
+import appLayoutSrc from '../../src/layouts/AppLayout.tsx?raw';
 import mathLessonsData from '../../public/data/lessons/mathematics.json';
 import gsData from '../../public/data/questions/general-studies.json';
 import matrixData from '../../public/data/textbook-chapter-matrix.json';
@@ -16,9 +20,22 @@ describe('Release 1 Gate Regressions', () => {
     expect(practicePageSrc).not.toContain('dailyQuizzes.slice(0, 18)');
     expect(practicePageSrc).not.toContain('First 18 of 90');
     expect(practicePageSrc).toContain('dailyQuizzes.map(');
+    expect(practicePageSrc).not.toContain('all.slice(0, 30)');
   });
 
-  it('wires math-01..math-05 practiceFilters to existing general-studies topics', () => {
+  it('removes 50-item Mistake Notebook cap and provides Retry All Mistakes + consolidated tabs', () => {
+    expect(revisionPageSrc).not.toContain('visibleMistakes.slice(0, 50)');
+    expect(revisionPageSrc).toContain('retryMistakes=1');
+    expect(revisionPageSrc).toContain('retryIds=');
+    expect(revisionPageSrc).toContain('Scheduled Revision');
+    expect(topicPracticeSrc).toContain('retryMistakesParam');
+    expect(topicPracticeSrc).toContain('retryIdsParam');
+  });
+
+  it('isolates Mathematics Practice Now to mathOnly=1 and wires math-01..math-05 to individual math topics', () => {
+    expect(mathPageSrc).toContain('mathOnly=1');
+    expect(topicPracticeSrc).toContain('mathOnlyParam');
+
     const math = mathLessonsData as unknown as {
       lessons: Array<{ id: string; practiceFilter?: { section: string; topic?: string } }>;
     };
@@ -29,9 +46,22 @@ describe('Release 1 Gate Regressions', () => {
     for (const lesson of math.lessons) {
       expect(lesson.practiceFilter?.section).toBe('general-studies');
       expect(lesson.practiceFilter?.topic).toBeTruthy();
+      expect(lesson.practiceFilter?.topic).not.toBe('Elementary Math');
+      expect(lesson.practiceFilter?.topic).not.toBe('Math & Reasoning');
       const matched = gsQs.filter((q) => q.topic === lesson.practiceFilter!.topic);
       expect(matched.length, `${lesson.id} matched 0 GS Qs`).toBeGreaterThan(0);
     }
+  });
+
+  it('consolidates overlapping sidebar entries cleanly', () => {
+    expect(appLayoutSrc).toContain("label: 'Textbook Library'");
+    expect(appLayoutSrc).toContain("label: 'Practice Centre'");
+    expect(appLayoutSrc).toContain("label: 'Revision Centre'");
+    expect(appLayoutSrc).toContain("label: 'Bihar Special'");
+    expect(appLayoutSrc).toContain("label: 'Monthly Current Affairs'");
+    expect(appLayoutSrc).not.toContain("label: 'Focus Timer'");
+    expect(appLayoutSrc).not.toContain("label: 'Bookmarks & Notes'");
+    expect(appLayoutSrc).not.toContain("label: 'Textbooks & Refs'");
   });
 
   it('tracks all 21 Rainbow II chapters at >= 50 MCQs in textbook-chapter-matrix.json', () => {
