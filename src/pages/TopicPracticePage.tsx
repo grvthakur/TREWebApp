@@ -2341,7 +2341,7 @@ export const TopicPracticePage: React.FC = () => {
                 <div key={pyq.id} className="card-elevated p-3.5 space-y-2 text-xs">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="badge-theme px-2 py-0.5 rounded font-bold text-[10px]">{pyq.cycle}</span>
+                      <span className="badge-theme px-2 py-0.5 rounded font-bold text-[11px]">{pyq.cycle}</span>
                       <span className="font-semibold text-muted">
                         {pyq.level} &middot; {pyq.part} &middot; Q{pyq.qno || '—'}
                       </span>

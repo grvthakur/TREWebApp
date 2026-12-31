@@ -543,7 +543,7 @@ export const AdminPage: React.FC = () => {
                           <div className="text-rose-600 text-[11px] mt-0.5">{it.errors.join(' · ')}</div>
                         )}
                       </div>
-                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold self-start ${it.errors.length === 0 ? 'acad-ok' : 'acad-err'}`}>
+                      <span className={`px-2 py-0.5 rounded text-[11px] font-bold self-start ${it.errors.length === 0 ? 'acad-ok' : 'acad-err'}`}>
                         {it.errors.length === 0 ? `Valid (${it.answer})` : 'Invalid'}
                       </span>
                     </div>

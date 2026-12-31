@@ -185,7 +185,7 @@ export const PYQExplorerPage: React.FC = () => {
                   active ? 'border-teal-600 ring-1 ring-teal-600' : 'hover:border-teal-500/60'
                 }`}
               >
-                <div className="flex items-center justify-between gap-1 text-[10px] font-semibold">
+                <div className="flex items-center justify-between gap-1 text-[11px] font-semibold">
                   <span className={`px-1.5 py-0.5 rounded ${pg.count >= 100 ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300' : 'bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300'}`}>
                     {pg.integrity}
                   </span>
@@ -197,7 +197,7 @@ export const PYQExplorerPage: React.FC = () => {
                   <Link
                     to={`/mocks/pyq__${encodeURIComponent(pg.cycle)}__${pg.levelCode}`}
                     onClick={(e) => e.stopPropagation()}
-                    className="btn-teal py-1 px-2.5 text-[10px] font-bold"
+                    className="btn-teal py-1 px-2.5 text-[11px] font-bold"
                   >
                     Start Timed Exam
                   </Link>

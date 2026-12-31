@@ -807,8 +807,8 @@ export const MockExamPage: React.FC = () => {
                           <span>
                             <b>({k})</b> {txt}
                           </span>
-                          {isKey && <span className="text-[10px] font-bold uppercase shrink-0">Key</span>}
-                          {isUser && !isKey && <span className="text-[10px] font-bold uppercase shrink-0">Yours</span>}
+                          {isKey && <span className="text-[11px] font-bold uppercase shrink-0">Key</span>}
+                          {isUser && !isKey && <span className="text-[11px] font-bold uppercase shrink-0">Yours</span>}
                         </div>
                       );
                     })}
@@ -1337,7 +1337,7 @@ export const MockExamPage: React.FC = () => {
               >
                 <span>{p.tabLabel}</span>
                 <span
-                  className={`px-1.5 py-0.5 rounded text-[10px] font-bold ${
+                  className={`px-1.5 py-0.5 rounded text-[11px] font-bold ${
                     isActivePart ? 'bg-white/20 text-white' : 'badge-theme'
                   }`}
                 >
@@ -1575,7 +1575,7 @@ export const MockExamPage: React.FC = () => {
                         </span>
                       </span>
                       {k === 'E' && (
-                        <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-muted shrink-0">
+                        <span className="text-[11px] font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-muted shrink-0">
                           Safe Skip
                         </span>
                       )}

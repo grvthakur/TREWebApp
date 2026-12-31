@@ -293,7 +293,7 @@ export const TutorialPage: React.FC = () => (
                 </span>
                 <div>
                   <h2 className="text-sm font-bold leading-snug">{sec.title}</h2>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-teal-700 dark:text-teal-300">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-teal-700 dark:text-teal-300">
                     {sec.badge}
                   </span>
                 </div>

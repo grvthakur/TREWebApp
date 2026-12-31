@@ -147,7 +147,7 @@ export const AdminBuildInfoButton: React.FC<Props> = ({ isAdminVerified }) => {
           <div className="flex items-center justify-between gap-2 border-b pb-2" style={{ borderColor: 'var(--border-subtle)' }}>
             <div>
               <div className="font-bold text-sm">App &amp; Deployment Info</div>
-              <div className="text-[10px] text-muted uppercase tracking-wider">Admin Only &middot; Live Build Metadata</div>
+              <div className="text-[11px] text-muted uppercase tracking-wider">Admin Only &middot; Live Build Metadata</div>
             </div>
             <div className="flex items-center gap-1">
               <button
@@ -195,7 +195,7 @@ export const AdminBuildInfoButton: React.FC<Props> = ({ isAdminVerified }) => {
                     href={info.workflowUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-teal-600 dark:text-teal-400 underline text-[10px] shrink-0"
+                    className="text-teal-600 dark:text-teal-400 underline text-[11px] shrink-0"
                   >
                     Actions &rarr;
                   </a>

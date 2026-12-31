@@ -374,7 +374,7 @@ export const SyllabusPage: React.FC = () => {
                         />
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-center gap-1.5 mb-1">
-                            <span className="badge-theme text-[10px] font-bold px-2 py-0.5 rounded uppercase">
+                            <span className="badge-theme text-[11px] font-bold px-2 py-0.5 rounded uppercase">
                               {it.status}
                             </span>
                             <span className="text-[11px] font-semibold text-muted">

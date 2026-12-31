@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
 import {
-  BarChart3, Bookmark, BookOpen, CalendarDays, CheckSquare, ChevronLeft, ChevronRight,
-  ClipboardList, Compass, Download, FileQuestion, FileText, GraduationCap, HelpCircle, Home,
-  Info, Layers, Library, Menu, Moon, PenTool, Search, Settings, ShieldCheck, Sparkles, Sun, Timer, User, X,
+  BarChart3, Bookmark, BookOpen, Calculator, CalendarDays, CheckSquare, ChevronDown, ChevronLeft, ChevronRight,
+  ClipboardList, Compass, Download, FileQuestion, FileText, Globe, GraduationCap, HelpCircle, History, Home,
+  Info, KeyRound, Languages, Layers, Library, ListChecks, MapPin, Menu, Moon, PenTool, Search, Settings,
+  ShieldCheck, SlidersHorizontal, Sparkles, Sun, Target, Timer, TrendingUp, User, X,
 } from 'lucide-react';
 import type { SearchEntry, ThemeMode } from '../types';
 import { contentService } from '../services/contentService';
@@ -17,7 +18,7 @@ const NAV_GROUPS = [
     items: [
       { to: '/', label: 'Dashboard', icon: Home },
       { to: '/planner', label: 'Study Planner', icon: CalendarDays },
-      { to: '/syllabus', label: 'Syllabus Explorer', icon: CheckSquare },
+      { to: '/syllabus', label: 'Syllabus Explorer', icon: ListChecks },
       { to: '/tutorial', label: 'How to Use (Tutorial)', icon: HelpCircle },
     ],
   },
@@ -31,23 +32,23 @@ const NAV_GROUPS = [
       { to: '/study/terms', label: 'Literary Terms', icon: Layers },
       { to: '/study/linguistics', label: 'Criticism & Linguistics', icon: Compass },
       { to: '/textbooks', label: 'Textbook Library', icon: Library },
-      { to: '/general-studies', label: 'General Studies', icon: ClipboardList },
-      { to: '/mathematics', label: 'Mathematics & Quant', icon: CheckSquare },
-      { to: '/study/bihar-ca', label: 'Bihar Special', icon: Info },
-      { to: '/study/qualifying-language', label: 'Qualifying Language', icon: FileText },
-      { to: '/study/pedagogy', label: 'Pedagogy (Ref)', icon: HelpCircle },
+      { to: '/general-studies', label: 'General Studies', icon: Globe },
+      { to: '/mathematics', label: 'Mathematics & Quant', icon: Calculator },
+      { to: '/study/bihar-ca', label: 'Bihar Special', icon: MapPin },
+      { to: '/study/qualifying-language', label: 'Qualifying Language', icon: Languages },
+      { to: '/study/pedagogy', label: 'Pedagogy (Ref)', icon: ClipboardList },
     ],
   },
   {
     label: 'Practice & Exams',
     items: [
       { to: '/pyq', label: 'Previous-Year Qs', icon: FileQuestion },
-      { to: '/pyq-trends', label: 'PYQ Exam Trends', icon: BarChart3 },
+      { to: '/pyq-trends', label: 'PYQ Exam Trends', icon: TrendingUp },
       { to: '/current-affairs', label: 'Monthly Current Affairs', icon: CalendarDays },
-      { to: '/practice', label: 'Practice Centre', icon: CheckSquare },
+      { to: '/practice', label: 'Practice Centre', icon: Target },
       { to: '/mocks', label: 'Mock Tests (60)', icon: Timer },
-      { to: '/custom-test', label: 'Custom Test Builder', icon: CheckSquare },
-      { to: '/test-history', label: 'Test History', icon: BarChart3 },
+      { to: '/custom-test', label: 'Custom Test Builder', icon: SlidersHorizontal },
+      { to: '/test-history', label: 'Test History', icon: History },
       { to: '/revision', label: 'Revision Centre', icon: Bookmark },
       { to: '/notebook', label: 'My Notebook', icon: PenTool },
       { to: '/downloads', label: 'PDF Downloads', icon: Download },
@@ -59,7 +60,7 @@ const NAV_GROUPS = [
       { to: '/analytics', label: 'Progress Analytics', icon: BarChart3 },
       { to: '/profile', label: 'My Profile', icon: User },
       { to: '/exam-info', label: 'Exam Information', icon: Info },
-      { to: '/auth', label: 'Account & Sync', icon: User },
+      { to: '/auth', label: 'Account & Sync', icon: KeyRound },
       { to: '/admin', label: 'Admin CMS', icon: ShieldCheck },
       { to: '/settings', label: 'Settings & Backup', icon: Settings },
     ],
@@ -98,6 +99,22 @@ export const AppLayout: React.FC<Props> = ({
   const [collapsed, setCollapsed] = useState(false);
   const [focusHidden, setFocusHidden] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  // UX-05: Collapsible sidebar groups (persisted safely in localStorage)
+  const [closedGroups, setClosedGroups] = useState<Record<string, boolean>>(() => {
+    try {
+      const raw = localStorage.getItem('tre_sidebar_closed_groups');
+      return raw ? (JSON.parse(raw) as Record<string, boolean>) : {};
+    } catch {
+      return {};
+    }
+  });
+  const toggleGroup = (label: string) => {
+    setClosedGroups((prev) => {
+      const next = { ...prev, [label]: !prev[label] };
+      try { localStorage.setItem('tre_sidebar_closed_groups', JSON.stringify(next)); } catch { /* ignore */ }
+      return next;
+    });
+  };
 
   useEffect(() => {
     const onFocusReading = (e: Event) => {
@@ -145,6 +162,10 @@ export const AppLayout: React.FC<Props> = ({
 
   return (
     <div className="flex min-h-screen">
+      {/* UX-01: Keyboard Skip-to-Content Link (WCAG 2.4.1 Bypass Blocks) */}
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       {/* Desktop Sidebar — sticky full-viewport height so it NEVER goes blank on long lesson scroll */}
       {!focusHidden && (
       <aside className={`app-sidebar hidden lg:flex flex-col shrink-0 lg:sticky lg:top-0 lg:h-screen border-r transition-all duration-200 ${collapsed ? 'w-16' : 'w-64'}`} style={{ backgroundColor: 'var(--sidebar-bg)', color: 'var(--sidebar-text)', borderColor: 'var(--border)' }}>
@@ -175,7 +196,7 @@ export const AppLayout: React.FC<Props> = ({
           {showAdminUI ? (
             <div>
               {!collapsed && (
-                <div className="px-2.5 mb-1.5 text-[10px] font-semibold uppercase tracking-wider" style={{ color: 'var(--accent)' }}>
+                <div className="px-2.5 mb-1.5 text-[11px] font-semibold uppercase tracking-wider" style={{ color: 'var(--accent)' }}>
                   Admin Portal Workspace
                 </div>
               )}
@@ -196,13 +217,23 @@ export const AppLayout: React.FC<Props> = ({
                 })}
               </div>
             </div>
-          ) : NAV_GROUPS.map((g) => (
+          ) : NAV_GROUPS.map((g) => {
+            const isOpen = collapsed || !closedGroups[g.label];
+            return (
             <div key={g.label}>
               {!collapsed && (
-                <div className="px-2.5 mb-1.5 text-[10px] font-bold uppercase tracking-wider" style={{ color: 'var(--accent)' }}>
-                  {g.label}
-                </div>
+                <button
+                  type="button"
+                  onClick={() => toggleGroup(g.label)}
+                  aria-expanded={isOpen}
+                  className="w-full flex items-center justify-between px-2.5 mb-1.5 text-[11px] font-bold uppercase tracking-wider rounded py-0.5 hover:opacity-80 transition"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  <span>{g.label}</span>
+                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-150 ${isOpen ? '' : '-rotate-90'}`} />
+                </button>
               )}
+              {isOpen && (
               <div className="space-y-0.5">
                 {g.items.filter((it) => it.to !== '/admin' || showAdminUI).map((item) => {
                   const Icon = item.icon;
@@ -228,8 +259,10 @@ export const AppLayout: React.FC<Props> = ({
                   );
                 })}
               </div>
+              )}
             </div>
-          ))}
+            );
+          })}
         </nav>
       </aside>
       )}
@@ -253,7 +286,7 @@ export const AppLayout: React.FC<Props> = ({
             <nav className="flex-1 overflow-y-auto py-3 px-2 space-y-4">
               {NAV_GROUPS.map((g) => (
                 <div key={g.label}>
-                  <div className="px-3 mb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">{g.label}</div>
+                  <div className="px-3 mb-1 text-[11px] font-semibold uppercase tracking-wider" style={{ color: 'var(--accent)' }}>{g.label}</div>
                   {g.items.filter((it) => it.to !== '/admin' || showAdminUI).map((item) => {
                     const Icon = item.icon;
                     return (
@@ -264,9 +297,10 @@ export const AppLayout: React.FC<Props> = ({
                         onClick={() => setMobileOpen(false)}
                         className={({ isActive }) =>
                           `flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium ${
-                            isActive ? 'bg-teal-700 text-white' : 'text-slate-300 hover:bg-white/10'
+                            isActive ? 'bg-teal-700 text-white' : 'hover:opacity-90'
                           }`
                         }
+                        style={({ isActive }) => (isActive ? undefined : { color: 'var(--sidebar-text)' })}
                       >
                         <Icon className="w-4 h-4 shrink-0" />
                         <span>{item.label}</span>
@@ -295,7 +329,7 @@ export const AppLayout: React.FC<Props> = ({
             >
               <Search className="w-4 h-4 shrink-0" />
               <span className="truncate">Search lessons, vocab, PYQs...</span>
-              <kbd className="hidden sm:inline ml-auto text-[10px] px-1.5 py-0.5 rounded badge-theme">Ctrl+K</kbd>
+              <kbd className="hidden sm:inline ml-auto text-[11px] px-1.5 py-0.5 rounded badge-theme">Ctrl+K</kbd>
             </button>
           </div>
           <div className="flex items-center gap-2">
@@ -354,7 +388,7 @@ export const AppLayout: React.FC<Props> = ({
           </div>
         </header>
 
-        <main className="flex-1 p-4 lg:p-6 pb-20 lg:pb-8 max-w-7xl w-full mx-auto">
+        <main id="main-content" tabIndex={-1} className="flex-1 p-4 lg:p-6 pb-20 lg:pb-8 max-w-7xl w-full mx-auto focus:outline-none">
           {children}
         </main>
 
@@ -374,8 +408,8 @@ export const AppLayout: React.FC<Props> = ({
                 to={item.to}
                 end={item.to === '/'}
                 className={({ isActive }) =>
-                  `flex flex-col items-center gap-0.5 text-[10px] font-medium px-2 py-1 ${
-                    isActive ? 'text-teal-700 dark:text-teal-300' : 'text-slate-500'
+                  `flex flex-col items-center gap-0.5 text-[11px] font-medium px-2 py-1 ${
+                    isActive ? 'text-teal-700 dark:text-teal-300' : 'text-muted'
                   }`
                 }
               >
@@ -425,7 +459,7 @@ export const AppLayout: React.FC<Props> = ({
                     <div className="text-sm font-semibold truncate">{r.title}</div>
                     <div className="text-xs text-slate-500 truncate hindi">{r.sub}</div>
                   </div>
-                  <span className="shrink-0 text-[10px] uppercase font-bold px-2 py-0.5 rounded bg-navy-100 text-navy-800 dark:bg-slate-700 dark:text-slate-200">
+                  <span className="shrink-0 text-[11px] uppercase font-bold px-2 py-0.5 rounded bg-navy-100 text-navy-800 dark:bg-slate-700 dark:text-slate-200">
                     {r.t}
                   </span>
                 </button>

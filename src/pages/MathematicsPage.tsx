@@ -127,7 +127,7 @@ export const MathematicsPage: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
           {KEY_FORMULAS.map((f) => (
             <div key={f.topic} className="acad-box acad-rule my-0">
-              <div className="font-bold uppercase text-[10px] tracking-wider opacity-80 mb-0.5">{f.topic}</div>
+              <div className="font-bold uppercase text-[11px] tracking-wider opacity-80 mb-0.5">{f.topic}</div>
               <div className="font-mono font-semibold">{f.formula}</div>
             </div>
           ))}

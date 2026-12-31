@@ -253,7 +253,7 @@ export const ProfilePage: React.FC<Props> = ({ profile, userEmail, userRole, onU
             <span className="text-lg font-bold truncate">{profile.name}</span>
             {ext.username && <span className="text-xs font-mono text-muted">@{ext.username}</span>}
             {userRole === 'admin' && (
-              <span className="inline-flex items-center gap-1 badge-theme text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">
+              <span className="inline-flex items-center gap-1 badge-theme text-[11px] font-bold px-2 py-0.5 rounded-full uppercase">
                 <ShieldCheck className="w-3 h-3" /> Administrator
               </span>
             )}
@@ -293,12 +293,12 @@ export const ProfilePage: React.FC<Props> = ({ profile, userEmail, userRole, onU
             <div>
               <label className="block text-xs font-semibold mb-1">Unique Username (optional)</label>
               <input value={draftExt.username} onChange={(e) => { setDraftExt({ ...draftExt, username: e.target.value }); setDirty(true); }} placeholder="e.g., anamika_priya" className="w-full rounded-lg border px-3 py-2 text-sm font-mono" />
-              <p className="text-[10px] text-muted mt-1">3–30 chars: letters, numbers, `_` or `.`</p>
+              <p className="text-[11px] text-muted mt-1">3–30 chars: letters, numbers, `_` or `.`</p>
             </div>
             <div>
               <label className="block text-xs font-semibold mb-1">Mobile Login Identifier (optional)</label>
               <input value={draftExt.mobileLogin} onChange={(e) => { setDraftExt({ ...draftExt, mobileLogin: e.target.value }); setDirty(true); }} placeholder="+9198XXXXXXXX" className="w-full rounded-lg border px-3 py-2 text-sm" />
-              <p className="text-[10px] text-muted mt-1">Alternative identifier only (not used for password recovery).</p>
+              <p className="text-[11px] text-muted mt-1">Alternative identifier only (not used for password recovery).</p>
             </div>
             <div>
               <label className="block text-xs font-semibold mb-1">Date of Birth (optional)</label>

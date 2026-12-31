@@ -5,16 +5,17 @@ export default {
   theme: {
     extend: {
       colors: {
+        // UX-10: Aligned legacy navy aliases with active neutral dark slate palette
         navy: {
-          950: '#0a192f',
-          900: '#0f2342',
-          800: '#1b3b6f',
-          700: '#244d8f',
-          100: '#e6edf7',
-          50: '#f3f6fb',
+          950: '#090e1a',
+          900: '#111827',
+          800: '#182235',
+          700: '#263044',
+          100: '#e2e8f0',
+          50: '#f8fafc',
         },
         teal: {
-          800: '#0f5c57',
+          800: '#115e59',
           700: '#0f766e',
           600: '#0d9488',
           500: '#14b8a6',

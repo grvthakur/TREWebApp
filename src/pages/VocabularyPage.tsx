@@ -246,7 +246,7 @@ export const VocabularyPage: React.FC = () => {
                       <div className="flex items-center gap-1.5">
                         <span className="text-base font-bold">{v.word}</span>
                         <button onClick={() => speakWord(v.word)} className="text-muted hover:text-teal-600"><Volume2 className="w-3.5 h-3.5" /></button>
-                        {p && <span className="text-[10px] uppercase font-bold px-1.5 py-0.5 rounded badge-theme">{p.state}</span>}
+                        {p && <span className="text-[11px] uppercase font-bold px-1.5 py-0.5 rounded badge-theme">{p.state}</span>}
                       </div>
                       <button onClick={() => toggleFav(v)} aria-label="Toggle bookmark">
                         <Star className={`w-4 h-4 ${p?.favourite ? 'fill-amber-400 text-amber-500' : 'text-slate-300'}`} />

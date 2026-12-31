@@ -819,7 +819,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
       return (
         <h3 id={id} key={i} className={`scroll-mt-32 text-[18px] sm:text-[19px] font-bold border-l-[3px] pl-3 mt-7 mb-3 flex flex-wrap items-center gap-2 ${th.bar}`}>
           <span>{cleanDevanagariArtifacts(b.text)}</span>
-          {th.badge && <span className="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded-full badge-theme">{th.badge}</span>}
+          {th.badge && <span className="text-[11px] uppercase tracking-wider font-bold px-2 py-0.5 rounded-full badge-theme">{th.badge}</span>}
         </h3>
       );
     }
@@ -867,7 +867,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
           )}
           {b.hindi && (
             <div className="hindi-helper text-[0.93em]">
-              <div className="text-[10px] font-bold uppercase tracking-wider opacity-80 mb-0.5">हिंदी में समझें</div>
+              <div className="text-[11px] font-bold uppercase tracking-wider opacity-80 mb-0.5">हिंदी में समझें</div>
               <div>{renderFormattedInline(cleanDevanagariArtifacts(b.hindi))}</div>
             </div>
           )}
@@ -879,6 +879,38 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
     }
     if (b.type === 'formula') {
       const id = b.id || `formula-${i}`;
+      const rawText = (b as { text?: string }).text;
+      // UX-11: Support compact { type: 'formula', text: '...' } blocks (used in mathematics & physics/chemistry)
+      // without ever rendering "undefined divided by 1" for missing structured numerator/denominator fields.
+      if (!b.numerator && rawText) {
+        const items = rawText.split(/\s*\|\s*/).map((s) => s.trim()).filter(Boolean);
+        return (
+          <section
+            id={id}
+            key={i}
+            className="scroll-mt-32 my-5 rounded-xl border p-4 sm:p-5 space-y-3 textbook-prose"
+            style={{ borderColor: 'var(--border)', backgroundColor: 'var(--elevated)' }}
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-[17px] sm:text-[18px] font-bold text-indigo-800 dark:text-indigo-200">
+                {cleanDevanagariArtifacts(b.title || 'Key Formulas')}
+              </h3>
+              <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded badge-theme">Formula</span>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              {items.map((item, fi) => (
+                <div
+                  key={fi}
+                  className="rounded-lg border px-3.5 py-2.5 text-sm font-semibold leading-snug"
+                  style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)' }}
+                >
+                  {cleanDevanagariArtifacts(item)}
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      }
       return (
         <section
           id={id}
@@ -887,13 +919,13 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
           style={{ borderColor: 'var(--border)', backgroundColor: 'var(--elevated)' }}
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-[17px] sm:text-[18px] font-bold text-indigo-800 dark:text-indigo-200">{cleanDevanagariArtifacts(b.title)}</h3>
-            <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded badge-theme">Formula</span>
+            <h3 className="text-[17px] sm:text-[18px] font-bold text-indigo-800 dark:text-indigo-200">{cleanDevanagariArtifacts(b.title || 'Formula')}</h3>
+            <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded badge-theme">Formula</span>
           </div>
           <div
             className="flex flex-wrap items-center justify-center gap-2 rounded-lg border px-4 py-3 text-base sm:text-lg font-semibold"
             style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)' }}
-            aria-label={`${b.lhs || ''} ${b.numerator} divided by ${b.denominator || 1} ${b.suffix || ''}`}
+            aria-label={`${b.lhs || ''} ${b.numerator}${b.denominator ? ` divided by ${b.denominator}` : ''} ${b.suffix || ''}`.trim()}
           >
             {b.lhs && <span>{b.lhs}</span>}
             {b.denominator ? (
@@ -945,7 +977,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
     if (b.type === 'hindi') {
       return (
         <div key={i} className="hindi-helper my-4 textbook-prose">
-          <div className="text-[10px] font-bold uppercase tracking-wider opacity-80 mb-1 flex items-center gap-1">
+          <div className="text-[11px] font-bold uppercase tracking-wider opacity-80 mb-1 flex items-center gap-1">
             <Sparkles className="w-3 h-3" /> हिंदी में समझें (Hindi Explanation)
           </div>
           <div>{renderFormattedInline(cleanDevanagariArtifacts(b.text))}</div>
@@ -1039,7 +1071,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
     if (callout) {
       return (
         <div key={i} className={callout.cls}>
-          <div className="text-[10px] font-bold uppercase tracking-wider opacity-90 mb-1 flex items-center gap-1.5">
+          <div className="text-[11px] font-bold uppercase tracking-wider opacity-90 mb-1 flex items-center gap-1.5">
             <KindIcon kind={callout.kind} /> {callout.label}
           </div>
           <div className="leading-relaxed">{renderRichText(b.text)}</div>
@@ -1216,7 +1248,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
                   return n;
                 });
               }}
-              className={`lg:hidden py-1 px-2 text-[10px] font-semibold rounded border ${swipeEnabled ? 'badge-theme' : 'btn-ghost'}`}
+              className={`lg:hidden py-1 px-2 text-[11px] font-semibold rounded border ${swipeEnabled ? 'badge-theme' : 'btn-ghost'}`}
               title="Toggle touch swipe left/right chapter navigation"
             >
               Swipe {swipeEnabled ? 'On' : 'Off'}
@@ -1228,7 +1260,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 border-b pb-4 mb-5 scroll-mt-36" style={{ borderColor: 'var(--border-subtle)' }}>
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2 text-xs text-muted mb-1">
-                <span className="badge-theme px-2 py-0.5 rounded-full font-bold text-[10px] uppercase">{mod.title}</span>
+                <span className="badge-theme px-2 py-0.5 rounded-full font-bold text-[11px] uppercase">{mod.title}</span>
                 <span className="inline-flex items-center gap-1"><Clock className="w-3 h-3" /> ~{lesson.readingMinutes} min read</span>
                 <span>&middot;</span>
                 <span>Levels: {lesson.levels.join(', ')}</span>
@@ -1440,7 +1472,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
                         <span>{ref.title}</span>
                         <ExternalLink className="w-3.5 h-3.5 shrink-0 mt-0.5" />
                       </a>
-                      <span className={`text-[10px] font-bold uppercase px-2 py-0.5 rounded-full shrink-0 ${ref.status === 'Verified' ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' : 'bg-amber-500/15 text-amber-700 dark:text-amber-300'}`}>
+                      <span className={`text-[11px] font-bold uppercase px-2 py-0.5 rounded-full shrink-0 ${ref.status === 'Verified' ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' : 'bg-amber-500/15 text-amber-700 dark:text-amber-300'}`}>
                         {ref.status}
                       </span>
                     </div>
@@ -1448,7 +1480,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
                       <b>{ref.publisher}</b> &middot; {ref.resourceType} &middot; {ref.language} &middot; {ref.freeAccess ? 'Free Access' : 'Paid'}
                     </div>
                     {ref.note && <p className="text-xs leading-relaxed text-muted">{ref.note}</p>}
-                    <div className="text-[10px] text-muted">Last verified: {ref.lastVerified}</div>
+                    <div className="text-[11px] text-muted">Last verified: {ref.lastVerified}</div>
                   </div>
                 ))}
               </div>

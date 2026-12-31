@@ -173,7 +173,7 @@ export const AdminUsersPanel: React.FC = () => {
                     <td className="py-2.5 pr-3">{u.mobile_login || '—'}</td>
                     <td className="py-2.5 pr-3 uppercase">{u.levels || 'all'}</td>
                     <td className="py-2.5 pr-3">
-                      <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded font-bold uppercase text-[10px] ${
+                      <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded font-bold uppercase text-[11px] ${
                         u.role === 'admin'
                           ? 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300'
                           : 'bg-teal-500/15 text-teal-700 dark:text-teal-300'

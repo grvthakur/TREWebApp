@@ -140,10 +140,10 @@ export const DashboardPage: React.FC<Props> = ({ profile }) => {
                   {lessonPct}%
                 </text>
               </svg>
-              <div className="text-[10px] text-indigo-100/90 font-semibold mt-0.5">
+              <div className="text-[11px] text-indigo-100/90 font-semibold mt-0.5">
                 {totals.lessons > 0 ? `${completedCount}/${totals.lessons} Lessons` : 'Curriculum Progress'}
               </div>
-              <div className="text-[9px] text-indigo-200/75 uppercase tracking-wider">Lesson Completion</div>
+              <div className="text-[11px] text-indigo-200/75 uppercase tracking-wider">Lesson Completion</div>
             </div>
           </div>
         </div>

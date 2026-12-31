@@ -19,7 +19,7 @@ export const TextbookReferenceCard: React.FC<Props> = ({ reference }) => (
     <div className="flex flex-wrap items-start justify-between gap-2">
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-1.5 mb-1">
-          <span className={`text-[10px] font-bold uppercase px-2 py-0.5 rounded border ${CAT_BADGE[reference.category]}`}>
+          <span className={`text-[11px] font-bold uppercase px-2 py-0.5 rounded border ${CAT_BADGE[reference.category]}`}>
             {reference.category === 'official' ? 'Official Source' : reference.category}
           </span>
           <span className="text-[11px] font-semibold text-muted">{reference.classLabel} &middot; {reference.editionStatus}</span>
@@ -38,7 +38,7 @@ export const TextbookReferenceCard: React.FC<Props> = ({ reference }) => (
     </div>
 
     <div className="flex flex-wrap items-center justify-between gap-2 pt-1 border-t" style={{ borderColor: 'var(--border-subtle)' }}>
-      <span className="text-[10px] text-muted">{reference.permissionNote} (Verified {reference.verifiedDate})</span>
+      <span className="text-[11px] text-muted">{reference.permissionNote} (Verified {reference.verifiedDate})</span>
       <div className="flex flex-wrap gap-2">
         <Link to={reference.lessonRoute} className="btn-ghost py-1 px-2.5 text-xs">Academy Notes</Link>
         {reference.portalUrl && (

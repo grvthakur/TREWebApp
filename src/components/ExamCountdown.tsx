@@ -51,7 +51,7 @@ export const ExamCountdown: React.FC<Props> = ({ level = 'all' }) => {
           <CalendarDays className="w-4 h-4" />
           <span>{cfg.exam_name} — {cfg.exam_year}</span>
         </div>
-        <span className="badge-theme text-[10px] font-bold px-2 py-0.5 rounded-full">
+        <span className="badge-theme text-[11px] font-bold px-2 py-0.5 rounded-full">
           {statusLabel(cfg.announcement_status)}
         </span>
       </div>
@@ -67,7 +67,7 @@ export const ExamCountdown: React.FC<Props> = ({ level = 'all' }) => {
             ].map(([val, lbl]) => (
               <div key={String(lbl)} className="rounded-lg py-2 px-1" style={{ backgroundColor: 'var(--elevated)' }}>
                 <div className="text-lg font-bold font-mono tabular-nums">{String(val).padStart(2, '0')}</div>
-                <div className="text-[10px] text-muted uppercase">{lbl}</div>
+                <div className="text-[11px] text-muted uppercase">{lbl}</div>
               </div>
             ))}
           </div>

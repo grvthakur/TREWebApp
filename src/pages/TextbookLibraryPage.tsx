@@ -354,7 +354,7 @@ export const TextbookLibraryPage: React.FC = () => {
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="text-sm font-semibold">{ch.chapterTitle}</span>
                         {noteRoute && (
-                          <span className={`inline-flex items-center gap-1 text-[10px] font-bold uppercase px-1.5 py-0.5 rounded ${isRead ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' : 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300'}`}>
+                          <span className={`inline-flex items-center gap-1 text-[11px] font-bold uppercase px-1.5 py-0.5 rounded ${isRead ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' : 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300'}`}>
                             {isRead && <CheckCircle2 className="w-3 h-3" />}
                             {isRead ? 'Read' : 'Notes Ready'}
                           </span>

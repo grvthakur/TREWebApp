@@ -207,12 +207,12 @@ export const RevisionBookmarksPage: React.FC = () => {
                   <div>
                     <b>{m.questionId}</b> <span className="text-muted">({m.section} &middot; {m.subtopic})</span>
                     {m.wrongCount >= 2 && (
-                      <span className="ml-1.5 px-1.5 py-0.5 rounded bg-rose-100 text-rose-800 dark:bg-rose-900/40 dark:text-rose-300 font-semibold text-[10px]">
+                      <span className="ml-1.5 px-1.5 py-0.5 rounded bg-rose-100 text-rose-800 dark:bg-rose-900/40 dark:text-rose-300 font-semibold text-[11px]">
                         Wrong {m.wrongCount}×
                       </span>
                     )}
                     {m.mastered && (
-                      <span className="ml-1.5 px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 font-semibold text-[10px]">
+                      <span className="ml-1.5 px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 font-semibold text-[11px]">
                         Mastered
                       </span>
                     )}

@@ -618,7 +618,7 @@ export const PYQTrendsPage: React.FC = () => {
                   >
                     <div className="min-w-0">
                       <div className="font-semibold truncate">{c.name}</div>
-                      <div className="text-[10px] text-muted truncate">{c.topic}</div>
+                      <div className="text-[11px] text-muted truncate">{c.topic}</div>
                     </div>
                     <span className="font-mono font-bold text-indigo-600 dark:text-indigo-300 shrink-0">{c.count} Qs</span>
                   </div>
@@ -919,7 +919,7 @@ export const PYQTrendsPage: React.FC = () => {
                     <tr key={item.id} style={ri % 2 === 1 ? { backgroundColor: 'var(--table-row-alt)' } : undefined}>
                       <td className="p-2.5 border-t font-mono text-[11px] whitespace-nowrap" style={{ borderColor: 'var(--border-subtle)' }}>
                         <div>{item.id}</div>
-                        <div className="text-[10px] text-muted">Q#{item.qno}</div>
+                        <div className="text-[11px] text-muted">Q#{item.qno}</div>
                       </td>
                       <td className="p-2.5 border-t whitespace-nowrap" style={{ borderColor: 'var(--border-subtle)' }}>
                         <div className="font-semibold">{item.cycle}</div>

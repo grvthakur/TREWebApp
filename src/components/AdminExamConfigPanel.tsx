@@ -103,7 +103,7 @@ export const AdminExamConfigPanel: React.FC = () => {
           <div>
             <label className="block font-semibold mb-1">Exam Start Date</label>
             <input type="date" value={form.exam_date || ''} onChange={(e) => setForm({ ...form, exam_date: e.target.value || null })} className="w-full rounded-lg border px-3 py-2" />
-            {weekday && <div className="text-[10px] text-teal-700 mt-0.5 font-semibold">Auto weekday: {weekday}</div>}
+            {weekday && <div className="text-[11px] text-teal-700 mt-0.5 font-semibold">Auto weekday: {weekday}</div>}
           </div>
           <div>
             <label className="block font-semibold mb-1">Exam End Date (Window)</label>

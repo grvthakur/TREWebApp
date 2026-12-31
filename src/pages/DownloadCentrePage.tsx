@@ -157,7 +157,7 @@ export const DownloadCentrePage: React.FC = () => {
         {items.map((it) => (
           <div key={it.id} className="card p-4 flex flex-col justify-between gap-3">
             <div>
-              <span className="badge-theme text-[10px] uppercase font-bold px-2 py-0.5 rounded">{it.cat}</span>
+              <span className="badge-theme text-[11px] uppercase font-bold px-2 py-0.5 rounded">{it.cat}</span>
               <h2 className="text-sm font-bold mt-2">{it.title}</h2>
             </div>
             <div className="flex gap-2">
