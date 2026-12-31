@@ -37,7 +37,8 @@ export const MathematicsPage: React.FC = () => {
   const byTopic = useMemo(() => {
     const map = new Map<string, number>();
     for (const q of mathQs) {
-      const key = q.subtopic || q.topic || 'Elementary Mathematics';
+      // Group strictly by canonical q.topic so links ALWAYS match TopicPracticePage's topic filter!
+      const key = (q.topic || q.subtopic || 'Elementary Math').trim();
       map.set(key, (map.get(key) ?? 0) + 1);
     }
     return Array.from(map.entries())
@@ -85,7 +86,7 @@ export const MathematicsPage: React.FC = () => {
           <div className="text-2xl font-bold mt-1 text-emerald-700 dark:text-emerald-400">{loading ? '...' : withSteps}</div>
         </div>
         <div className="card p-4">
-          <div className="text-xs text-muted font-medium">Distinct Subtopics Covered</div>
+          <div className="text-xs text-muted font-medium">Distinct Topics Covered</div>
           <div className="text-2xl font-bold mt-1">{loading ? '...' : byTopic.length}</div>
         </div>
       </div>

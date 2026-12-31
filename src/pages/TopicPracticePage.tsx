@@ -100,11 +100,12 @@ export function isValidExternalHttpUrl(url: string | null | undefined): url is s
   return /^https?:\/\//i.test(url.trim());
 }
 
-/** Validates internal `/study/...` return routes and rejects external URLs, protocol-relative paths, or scripts. */
+/** Validates internal return routes and rejects external URLs, protocol-relative paths, or scripts. */
 export function isValidReturnTo(route: string | null | undefined): route is string {
   if (!route) return false;
   const trimmed = route.trim();
-  if (!trimmed.startsWith('/study/')) return false;
+  const allowedPrefixes = ['/study/', '/mathematics', '/general-studies', '/textbooks', '/practice', '/revision'];
+  if (!allowedPrefixes.some((p) => trimmed === p || trimmed.startsWith(p))) return false;
   if (trimmed.startsWith('//') || trimmed.includes('://') || /javascript:/i.test(trimmed)) return false;
   if (/[\r\n<>]/.test(trimmed)) return false;
   return true;
