@@ -295,7 +295,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/16328"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Old English / Anglo-Saxon Period",
+        "chapterId": "literature-01",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-02",
@@ -625,7 +634,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/2383"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Middle English Period & Chaucer",
+        "chapterId": "literature-02",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-03",
@@ -861,7 +879,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/100"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Renaissance & Early Tudor Period",
+        "chapterId": "literature-03",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-04",
@@ -1247,7 +1274,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/100"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Elizabethan Age & William Shakespeare",
+        "chapterId": "literature-04",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-05",
@@ -1553,7 +1589,16 @@
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/26",
         "https://www.poetryfoundation.org/poets/john-donne"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Jacobean, Caroline, Metaphysical & Cavalier Age",
+        "chapterId": "literature-05",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-06",
@@ -1832,7 +1877,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/26"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Puritan, Commonwealth & Restoration Age",
+        "chapterId": "literature-06",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-07",
@@ -2142,7 +2196,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/1342"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Neoclassical, Augustan & Age of Sensibility",
+        "chapterId": "literature-07",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-08",
@@ -2487,7 +2550,16 @@
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/9622",
         "https://www.gutenberg.org/ebooks/1934"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "The Romantic Age",
+        "chapterId": "literature-08",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-09",
@@ -2790,7 +2862,16 @@
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/98",
         "https://www.gutenberg.org/ebooks/110"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "The Victorian Age",
+        "chapterId": "literature-09",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-10",
@@ -3121,7 +3202,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/1321"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Modern Age (1901–1945)",
+        "chapterId": "literature-10",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-11",
@@ -3376,7 +3466,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/1321"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Postmodern & Contemporary British Literature",
+        "chapterId": "literature-11",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-12",
@@ -3635,7 +3734,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/1322"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "American Literature",
+        "chapterId": "literature-12",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-13",
@@ -3986,7 +4094,16 @@
       ],
       "sourceUrls": [
         "https://www.gutenberg.org/ebooks/7164"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literature",
+        "topic": "Indian English & Postcolonial Literature",
+        "chapterId": "literature-13",
+        "levels": [
+          "9-10",
+          "11-12"
+        ]
+      }
     },
     {
       "id": "literature-14",

@@ -339,7 +339,7 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Parts of Speech & Nouns",
+        "topic": "Nouns & Parts of Speech",
         "chapterId": "grammar-01",
         "levels": [
           "6-8",
@@ -1084,7 +1084,7 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Adjectives, Determiners & Degrees of Comparison",
+        "topic": "Adjectives, Determiners & Degrees",
         "chapterId": "grammar-03",
         "levels": [
           "6-8",
@@ -2075,7 +2075,7 @@
       ],
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Tenses & Conditionals",
+        "topic": "Tenses, Conditionals & Question Tags",
         "chapterId": "grammar-06",
         "levels": [
           "6-8",
@@ -3610,7 +3610,7 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Conjunctions",
+        "topic": "Conjunctions & Correlatives",
         "chapterId": "grammar-10",
         "levels": [
           "6-8",
@@ -4931,7 +4931,7 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Conditionals & Question Tags",
+        "topic": "Tenses, Conditionals & Question Tags",
         "chapterId": "grammar-16",
         "levels": [
           "6-8",
@@ -5074,7 +5074,7 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Punctuation",
+        "topic": "Punctuation & Mechanics",
         "chapterId": "grammar-17",
         "levels": [
           "6-8",
@@ -5293,7 +5293,7 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Error Detection",
+        "topic": "Error Detection & Correction",
         "chapterId": "grammar-18",
         "levels": [
           "6-8",

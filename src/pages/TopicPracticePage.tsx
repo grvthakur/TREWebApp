@@ -315,6 +315,45 @@ export function sliceSessionQuestions(questions: Question[], size: SessionSizeOp
   return questions.slice(0, limit);
 }
 
+/** Unbiased Fisher-Yates shuffle (returns a new array). */
+export function fisherYatesShuffle<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+export function getPracticeCycleStorageKey(
+  userId: string | null | undefined,
+  level: string,
+  section: string,
+  topic: string,
+  chapter: string,
+): string {
+  return `tre_tp_cycle_${userId || 'guest'}_${level}_${section || 'all'}_${topic || 'all'}_${chapter || 'all'}`;
+}
+
+/**
+ * Selects up to `size` unserved fresh questions from `pool` using Fisher-Yates randomization,
+ * without repeating any ID already inside `servedIds` until the pool is exhausted.
+ */
+export function selectFreshPracticeBatch(
+  pool: Question[],
+  size: SessionSizeOption,
+  servedIds: Set<string>,
+): { chosen: Question[]; remainingAfter: number; exhaustedBefore: boolean } {
+  const fresh = pool.filter((q) => !servedIds.has(q.id));
+  if (fresh.length === 0) {
+    return { chosen: [], remainingAfter: 0, exhaustedBefore: true };
+  }
+  const shuffled = fisherYatesShuffle(fresh);
+  const chosen = size === 'all' ? shuffled : shuffled.slice(0, Math.min(size, shuffled.length));
+  const remainingAfter = Math.max(0, fresh.length - chosen.length);
+  return { chosen, remainingAfter, exhaustedBefore: false };
+}
+
 export function computeSessionMetrics(
   session: Question[],
   answers: Record<number, OptionKey>,

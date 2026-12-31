@@ -1036,11 +1036,11 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
       <article
         onTouchStart={onTouchStartLesson}
         onTouchEnd={onTouchEndLesson}
-        className={`card overflow-hidden ${showSidebar ? 'lg:col-span-9' : 'max-w-5xl mx-auto w-full'}`}
+        className={`card ${showSidebar ? 'lg:col-span-9' : 'max-w-5xl mx-auto w-full'}`}
       >
-        {/* Sticky Compact Reading Toolbar */}
+        {/* Sticky Compact Reading Toolbar — rounded-t-xl cleanly without overflow-hidden breaking sticky */}
         <div
-          className="sticky top-14 z-20 px-4 py-2.5 border-b flex flex-wrap items-center justify-between gap-2 backdrop-blur"
+          className="sticky top-14 z-20 rounded-t-xl px-4 py-2.5 border-b flex flex-wrap items-center justify-between gap-2 backdrop-blur"
           style={{ backgroundColor: 'var(--header-bg)', borderColor: 'var(--border-subtle)' }}
         >
           <div className="flex items-center gap-2 min-w-0">
@@ -1134,25 +1134,25 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
           </div>
         </div>
 
-        <div className="p-5 lg:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b pb-4 mb-5" style={{ borderColor: 'var(--border-subtle)' }}>
-            <div>
+        <div className="p-5 pt-6 lg:p-8 lg:pt-7">
+          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 border-b pb-4 mb-5 scroll-mt-36" style={{ borderColor: 'var(--border-subtle)' }}>
+            <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2 text-xs text-muted mb-1">
                 <span className="badge-theme px-2 py-0.5 rounded-full font-bold text-[10px] uppercase">{mod.title}</span>
                 <span className="inline-flex items-center gap-1"><Clock className="w-3 h-3" /> ~{lesson.readingMinutes} min read</span>
                 <span>&middot;</span>
                 <span>Levels: {lesson.levels.join(', ')}</span>
               </div>
-              <h1 className="text-[28px] sm:text-[34px] font-bold tracking-tight leading-tight">{lesson.title}</h1>
+              <h1 className="text-[24px] sm:text-[32px] font-bold tracking-tight leading-tight break-words">{lesson.title}</h1>
             </div>
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2 shrink-0 sm:pt-1">
               {savedSection && viewMode === 'read' && (
                 <button onClick={() => jumpToSection(savedSection)} className="btn-ghost py-1.5 px-3 text-xs">
                   Continue reading
                 </button>
               )}
-              <Link to={topicPracticeUrl} className="btn-teal py-1.5 px-3.5 text-xs">
-                <Sparkles className="w-4 h-4" /> Practise Related MCQs
+              <Link to={topicPracticeUrl} className="btn-teal py-1.5 px-3.5 text-xs whitespace-nowrap">
+                <Sparkles className="w-4 h-4 shrink-0" /> Practise Related MCQs
               </Link>
             </div>
           </div>
