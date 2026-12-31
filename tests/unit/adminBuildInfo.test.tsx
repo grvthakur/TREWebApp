@@ -1,6 +1,7 @@
 import React from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import appLayoutSrc from '../../src/layouts/AppLayout.tsx?raw';
 import { AdminBuildInfoButton, formatIstDateTime } from '../../src/components/AdminBuildInfoButton';
 
 const SAMPLE_BUILD_INFO = {
@@ -69,5 +70,22 @@ describe('AdminBuildInfoButton', () => {
     expect(formatIstDateTime(null)).toBe('Unavailable');
     expect(formatIstDateTime('bad-date')).toBe('Unavailable');
     expect(formatIstDateTime('2026-12-30T16:53:00Z')).toContain('IST');
+  });
+
+  it('mounts AdminBuildInfoButton strictly under showAdminUI (userRole === admin && adminViewMode === admin)', () => {
+    expect(appLayoutSrc).toContain("const showAdminUI = isAdminVerified && adminViewMode === 'admin';");
+    expect(appLayoutSrc).toContain('{showAdminUI && <AdminBuildInfoButton isAdminVerified={showAdminUI} />}');
+    expect(appLayoutSrc).not.toContain('<AdminBuildInfoButton isAdminVerified={isAdminVerified} />');
+  });
+
+  it('immediately unmounts button and closes open popover when switching from Admin Portal to Student Portal', async () => {
+    const { rerender } = render(<AdminBuildInfoButton isAdminVerified={true} />);
+    const btn = screen.getByRole('button', { name: /deployment and application information/i });
+    fireEvent.click(btn);
+    await waitFor(() => expect(screen.getByRole('dialog')).toBeInTheDocument());
+
+    rerender(<AdminBuildInfoButton isAdminVerified={false} />);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(screen.queryByRole('button', { name: /deployment and application information/i })).toBeNull();
   });
 });

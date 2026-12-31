@@ -300,7 +300,7 @@ export const AppLayout: React.FC<Props> = ({
           </div>
           <div className="flex items-center gap-2">
             <LiveClock compact />
-            <AdminBuildInfoButton isAdminVerified={isAdminVerified} />
+            {showAdminUI && <AdminBuildInfoButton isAdminVerified={showAdminUI} />}
             <button
               onClick={cycleTheme}
               title={`Theme: ${theme} (click to switch Light / Dark / Sepia / System)`}
