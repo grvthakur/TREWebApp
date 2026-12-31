@@ -166,11 +166,13 @@ export const DashboardPage: React.FC<Props> = ({ profile }) => {
             {istDateStr && <span className="text-[11px] text-muted">{istDateStr}</span>}
           </div>
           <div className="quote-serif text-4xl leading-none select-none opacity-55 -mb-1" style={{ color: 'var(--gold)' }}>&ldquo;</div>
-          <p className="quote-serif italic text-lg sm:text-xl leading-snug font-medium">
+          <p className="text-lg sm:text-[21px] font-bold tracking-tight leading-snug" style={{ color: 'var(--text)' }}>
             {dailyQuote.en}
           </p>
           {dailyQuote.hi && (
-            <p className="text-sm text-muted hindi mt-2 leading-relaxed">{dailyQuote.hi}</p>
+            <p className="text-[15px] font-semibold hindi mt-2 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+              {dailyQuote.hi}
+            </p>
           )}
           <div
             className="mt-3 pt-2.5 border-t text-xs font-bold tracking-[0.14em] hindi"
