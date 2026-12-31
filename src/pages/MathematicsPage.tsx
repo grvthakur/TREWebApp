@@ -60,7 +60,7 @@ export const MathematicsPage: React.FC = () => {
         </div>
         <div className="flex flex-wrap gap-2">
           <Link to="/study/mathematics" className="btn-primary py-1.5 px-3 text-xs">
-            <BookOpen className="w-3.5 h-3.5" /> Full Maths Study Notes (5 Ch.)
+            <BookOpen className="w-3.5 h-3.5" /> Full Maths Study Notes (10 Ch.)
           </Link>
           <Link to="/study/general-studies" className="btn-ghost py-1.5 px-3 text-xs">
             <BookOpen className="w-3.5 h-3.5" /> GS Notes
@@ -98,10 +98,15 @@ export const MathematicsPage: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
           {[
             ['math-01', 'Ch. 1: Number System, HCF & LCM'],
-            ['math-02', 'Ch. 2: Percentage, Profit & Loss'],
+            ['math-02', 'Ch. 2: Percentage, Profit, Loss & Discount'],
             ['math-03', 'Ch. 3: Simple & Compound Interest'],
-            ['math-04', 'Ch. 4: Ratio, Average & Time–Work'],
-            ['math-05', 'Ch. 5: Algebra, Mensuration & Reasoning'],
+            ['math-04', 'Ch. 4: Ratio, Proportion, Partnership & Ages'],
+            ['math-05', 'Ch. 5: Algebra, Identities & Equations'],
+            ['math-06', 'Ch. 6: Average, Mixtures & Data Interp.'],
+            ['math-07', 'Ch. 7: Time, Work, Pipes & Cisterns'],
+            ['math-08', 'Ch. 8: Speed, Time, Distance, Trains & Boats'],
+            ['math-09', 'Ch. 9: Geometry, Mensuration & Probability'],
+            ['math-10', 'Ch. 10: Reasoning Essentials'],
           ].map(([id, title]) => (
             <Link
               key={id}

@@ -42,7 +42,7 @@ describe('Release 1 Gate Regressions', () => {
     const gs = gsData as unknown as { questions?: Array<{ topic?: string }> } | Array<{ topic?: string }>;
     const gsQs = Array.isArray(gs) ? gs : gs.questions ?? [];
 
-    expect(math.lessons.length).toBe(5);
+    expect(math.lessons.length).toBe(10);
     for (const lesson of math.lessons) {
       expect(lesson.practiceFilter?.section).toBe('general-studies');
       expect(lesson.practiceFilter?.topic).toBeTruthy();
