@@ -242,14 +242,19 @@ html.sepia {
   color: var(--text);
   border: 1px solid var(--border-subtle);
   box-shadow: var(--shadow-card);
-  transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.22s ease, border-color 0.22s ease;
   @apply rounded-xl;
 }
 
+.card:hover {
+  border-color: var(--selected-border);
+  box-shadow: var(--shadow-hover), 0 0 18px var(--glow-primary);
+}
+
 .card-interactive:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-hover), 0 0 0 1px var(--glow-primary);
-  border-color: var(--border);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover), 0 0 24px var(--glow-primary), 0 0 0 1px var(--selected-border);
+  border-color: var(--selected-border);
 }
 
 .card-elevated {
@@ -309,6 +314,8 @@ html.sepia {
 .opt-btn:hover:not(:disabled) {
   background-color: var(--hover-bg);
   border-color: var(--selected-border);
+  box-shadow: 0 0 14px var(--glow-primary);
+  transform: translateX(2px);
 }
 .opt-btn-selected {
   background-color: var(--selected-bg) !important;
@@ -347,14 +354,16 @@ html.sepia {
   @apply inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white transition active:scale-[0.98] hover:bg-indigo-600 disabled:opacity-50;
 }
 .btn-primary:hover:not(:disabled) {
-  box-shadow: 0 4px 14px var(--glow-primary);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.42), 0 0 0 1px rgba(129, 140, 248, 0.45);
 }
 
 .btn-teal {
   @apply inline-flex items-center justify-center gap-2 rounded-lg bg-teal-700 px-4 py-2 text-sm font-semibold text-white transition active:scale-[0.98] hover:bg-teal-600 disabled:opacity-50;
 }
 .btn-teal:hover:not(:disabled) {
-  box-shadow: 0 4px 14px var(--glow-teal);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(15, 118, 110, 0.42), 0 0 0 1px rgba(45, 212, 191, 0.45);
 }
 
 .btn-ghost {

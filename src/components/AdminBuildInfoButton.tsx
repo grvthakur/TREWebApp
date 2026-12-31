@@ -189,7 +189,17 @@ export const AdminBuildInfoButton: React.FC<Props> = ({ isAdminVerified }) => {
                 <span className="text-muted">Deployed</span>
                 <span>{formatIstDateTime(info.deployedAt)}</span>
                 <span className="text-muted">Status</span>
-                <span className="font-semibold">{info.deploymentStatus}{info.workflowRunNumber ? ` (#${info.workflowRunNumber})` : ''}</span>
+                <span className="font-semibold flex items-center justify-between gap-2">
+                  <span>{info.deploymentStatus}{info.workflowRunNumber ? ` (#${info.workflowRunNumber})` : ''}</span>
+                  <a
+                    href={info.workflowUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-teal-600 dark:text-teal-400 underline text-[10px] shrink-0"
+                  >
+                    Actions &rarr;
+                  </a>
+                </span>
               </div>
 
               <div className="border-t pt-2 grid grid-cols-2 gap-1.5 text-[11px]" style={{ borderColor: 'var(--border-subtle)' }}>
@@ -220,14 +230,14 @@ export const AdminBuildInfoButton: React.FC<Props> = ({ isAdminVerified }) => {
               </div>
 
               <div className="border-t pt-2 flex flex-wrap gap-1.5" style={{ borderColor: 'var(--border-subtle)' }}>
+                <a href={info.workflowUrl} target="_blank" rel="noopener noreferrer" className="btn-teal py-1 px-2 text-[11px]">
+                  Deploy Workflow <ExternalLink className="w-3 h-3" />
+                </a>
                 <a href={info.repositoryUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost py-1 px-2 text-[11px]">
                   Repo <ExternalLink className="w-3 h-3" />
                 </a>
                 <a href={info.commitUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost py-1 px-2 text-[11px]">
                   Commit <ExternalLink className="w-3 h-3" />
-                </a>
-                <a href={info.workflowUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost py-1 px-2 text-[11px]">
-                  Logs <ExternalLink className="w-3 h-3" />
                 </a>
                 <a href={info.latestChangesUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost py-1 px-2 text-[11px]">
                   Changes <ExternalLink className="w-3 h-3" />
