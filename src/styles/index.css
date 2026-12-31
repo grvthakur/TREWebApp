@@ -582,3 +582,167 @@ aside nav button:hover {
 .rule-block:hover {
   background-color: color-mix(in srgb, var(--accent-soft) 35%, transparent);
 }
+
+/* =====================================================================
+ * FUTURISTIC NEON ORBITAL COUNTDOWN WIDGET (ExamCountdown.tsx only)
+ * GPU-friendly transforms/opacity, paused in inactive tabs & reduced-motion
+ * ===================================================================== */
+.orbital-countdown {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(167, 139, 250, 0.34);
+  background: linear-gradient(145deg, #eef2ff 0%, #f5f7ff 48%, #e6f4fb 100%);
+  color: #0f172a;
+  box-shadow:
+    0 4px 20px rgba(79, 70, 229, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.orbital-countdown::before {
+  /* Subtle futuristic grid texture */
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(79, 70, 229, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(79, 70, 229, 0.055) 1px, transparent 1px);
+  background-size: 20px 20px;
+  mask-image: radial-gradient(ellipse at 50% 35%, black 35%, transparent 92%);
+}
+.orbital-aurora {
+  position: absolute;
+  inset: -40% -25%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 22% 28%, rgba(167, 139, 250, 0.22), transparent 45%),
+    radial-gradient(circle at 80% 72%, rgba(34, 211, 238, 0.18), transparent 46%);
+  opacity: 0.75;
+  animation: orbitalDrift 14s ease-in-out infinite alternate;
+  will-change: transform;
+}
+html.dark .orbital-countdown {
+  border-color: rgba(167, 139, 250, 0.32);
+  background: linear-gradient(145deg, #070b18 0%, #0d1530 52%, #081226 100%);
+  color: #f8fafc;
+  box-shadow:
+    0 10px 30px rgba(2, 6, 23, 0.62),
+    0 0 24px rgba(99, 102, 241, 0.14),
+    inset 0 1px 0 rgba(196, 181, 253, 0.18);
+}
+html.dark .orbital-countdown::before {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.065) 1px, transparent 1px);
+}
+html.dark .orbital-aurora {
+  background:
+    radial-gradient(circle at 20% 25%, rgba(139, 92, 246, 0.28), transparent 44%),
+    radial-gradient(circle at 82% 72%, rgba(34, 211, 238, 0.2), transparent 45%),
+    radial-gradient(circle at 55% 10%, rgba(45, 212, 191, 0.12), transparent 42%);
+}
+html.sepia .orbital-countdown {
+  border-color: rgba(154, 116, 41, 0.38);
+  background: linear-gradient(145deg, #fbf3e1 0%, #f5e9ce 54%, #ede0c2 100%);
+  color: #2c2418;
+  box-shadow:
+    0 6px 20px rgba(74, 58, 47, 0.14),
+    inset 0 1px 0 rgba(255, 251, 240, 0.78);
+}
+html.sepia .orbital-countdown::before {
+  background-image:
+    linear-gradient(to right, rgba(138, 101, 34, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(138, 101, 34, 0.07) 1px, transparent 1px);
+}
+html.sepia .orbital-aurora {
+  background:
+    radial-gradient(circle at 22% 28%, rgba(217, 119, 6, 0.18), transparent 46%),
+    radial-gradient(circle at 80% 70%, rgba(180, 83, 9, 0.14), transparent 48%);
+}
+
+.orbital-countdown.orbital-paused .orbital-aurora,
+.orbital-countdown.orbital-paused .orbital-pulse-dot {
+  animation-play-state: paused;
+}
+
+@keyframes orbitalDrift {
+  0% { transform: translate3d(-2%, -1%, 0) scale(1); }
+  100% { transform: translate3d(2.5%, 2%, 0) scale(1.04); }
+}
+@keyframes orbitalPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.82); }
+}
+.orbital-pulse-dot {
+  animation: orbitalPulse 2.2s ease-in-out infinite;
+}
+
+.orbital-ring-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 2px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.orbital-ring-card:hover {
+  transform: translateY(-2px);
+  filter: drop-shadow(0 0 8px var(--ring-glow, rgba(167, 139, 250, 0.45)));
+}
+.orbital-arc {
+  transition: stroke-dashoffset 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.orbital-dot-group {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.orbital-ring-card.orbital-seconds .orbital-arc,
+.orbital-ring-card.orbital-seconds .orbital-dot-group {
+  transition-duration: 0.35s;
+}
+.orbital-surface-pill {
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(79, 70, 229, 0.16);
+}
+html.dark .orbital-surface-pill {
+  background: rgba(15, 23, 42, 0.66);
+  border-color: rgba(148, 163, 184, 0.2);
+}
+html.sepia .orbital-surface-pill {
+  background: rgba(255, 250, 238, 0.72);
+  border-color: rgba(138, 101, 34, 0.26);
+}
+
+.orbital-muted {
+  color: #475569;
+}
+html.dark .orbital-muted {
+  color: #94a3b8;
+}
+html.sepia .orbital-muted {
+  color: #5c4b34;
+}
+
+.orbital-ring-track {
+  stroke: rgba(79, 70, 229, 0.14);
+}
+html.dark .orbital-ring-track {
+  stroke: rgba(148, 163, 184, 0.16);
+}
+html.sepia .orbital-ring-track {
+  stroke: rgba(138, 101, 34, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbital-aurora,
+  .orbital-pulse-dot {
+    animation: none !important;
+  }
+  .orbital-arc,
+  .orbital-dot-group,
+  .orbital-ring-card {
+    transition: none !important;
+  }
+}
