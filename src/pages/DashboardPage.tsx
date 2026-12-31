@@ -7,7 +7,6 @@ import {
 import { db } from '../storage/db';
 import { contentService } from '../services/contentService';
 import { getDailyQuote } from '../data/quotes';
-import { LiveClock } from '../components/LiveClock';
 import { ExamCountdown } from '../components/ExamCountdown';
 import type { AttemptRecord, MockAttempt, StudyDay, UserProfile } from '../types';
 
@@ -183,27 +182,45 @@ export const DashboardPage: React.FC<Props> = ({ profile }) => {
         </div>
       </section>
 
-      {/* 3. Live IST Clock + Exam Countdown + Unique Coverage Summary */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch">
-        <div className="card card-interactive p-4 flex flex-col justify-center gap-2.5 rounded-2xl">
-          <LiveClock />
-          <Link to="/focus" className="btn-ghost py-1.5 text-xs w-full justify-center">
-            <Timer className="w-3.5 h-3.5" /> Open Focus Timer (Pomodoro)
-          </Link>
+      {/* 3. Balanced 2-Card Row: Wide Orbital Exam Countdown + Compact Coverage Card */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+        <div className="lg:col-span-8 flex flex-col">
+          <ExamCountdown level={profile.levels} />
         </div>
-        <ExamCountdown level={profile.levels} />
-        <div className="card card-interactive p-4 flex flex-col justify-between gap-3 rounded-2xl">
-          <div>
-            <div className="text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--accent)' }}>Actual Question Coverage</div>
-            <div className="text-2xl font-extrabold mt-1.5 tabular-nums">
-              {uniqueAttempted.toLocaleString()} <span className="text-sm font-medium text-muted">/ {totals.mcqs.toLocaleString()}</span>
+        <div className="lg:col-span-4 card card-interactive p-4 flex flex-col justify-between gap-3 rounded-2xl">
+          <div className="space-y-2">
+            <div className="flex items-center justify-between gap-2">
+              <div className="text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--accent)' }}>
+                Actual Question Coverage
+              </div>
+              <span className="text-[11px] font-bold tabular-nums text-muted">
+                {totals.mcqs > 0 ? `${((uniqueAttempted / totals.mcqs) * 100).toFixed(uniqueAttempted > 0 && (uniqueAttempted / totals.mcqs) * 100 < 1 ? 2 : 1)}%` : '0%'}
+              </span>
             </div>
-            <p className="text-xs text-muted mt-1">
-              Unique MCQs solved (repeated attempts are tracked separately so coverage is never inflated).
-            </p>
+            <div className="text-2xl font-extrabold tabular-nums leading-none">
+              {uniqueAttempted.toLocaleString()}{' '}
+              <span className="text-sm font-medium text-muted">/ {totals.mcqs.toLocaleString()}</span>
+            </div>
+            <div className="h-2 w-full rounded-full overflow-hidden" style={{ backgroundColor: 'var(--elevated)' }}>
+              <div
+                className="h-full rounded-full transition-all duration-500"
+                style={{
+                  width: `${totals.mcqs > 0 ? Math.max(uniqueAttempted > 0 ? 1.5 : 0, Math.min(100, (uniqueAttempted / totals.mcqs) * 100)) : 0}%`,
+                  background: 'linear-gradient(90deg, #4f46e5, #0d9488)',
+                }}
+              />
+            </div>
+            <div className="text-[11px] text-muted tabular-nums">
+              <b>Attempts:</b> {attempts.length.toLocaleString()} &middot; <b>Accuracy:</b> {accuracy}% &middot; unique Qs only
+            </div>
           </div>
-          <div className="pt-2 border-t text-[11px] text-muted" style={{ borderColor: 'var(--border-subtle)' }}>
-            <b>Total Attempts:</b> {attempts.length.toLocaleString()} &middot; <b>Accuracy:</b> {accuracy}%
+          <div className="flex flex-wrap items-center gap-2 pt-2 border-t" style={{ borderColor: 'var(--border-subtle)' }}>
+            <Link to="/practice" className="btn-primary py-1.5 px-3 text-xs flex-1 justify-center">
+              <Target className="w-3.5 h-3.5" /> Start Practice
+            </Link>
+            <Link to="/focus" className="btn-ghost py-1.5 px-3 text-xs justify-center" title="Open Pomodoro Focus Timer">
+              <Timer className="w-3.5 h-3.5" /> Focus Timer
+            </Link>
           </div>
         </div>
       </div>

@@ -183,7 +183,7 @@ export const ExamCountdown: React.FC<Props> = ({ level = 'all' }) => {
   return (
     <section
       aria-label={`${cfg.exam_name} ${cfg.exam_year} Examination Countdown`}
-      className={`orbital-countdown p-3.5 sm:p-4 flex flex-col justify-between gap-2.5 ${tabHidden ? 'orbital-paused' : ''}`}
+      className={`orbital-countdown h-full p-3.5 sm:px-5 sm:py-3.5 flex flex-col justify-between gap-2 ${tabHidden ? 'orbital-paused' : ''}`}
     >
       <div className="orbital-aurora" aria-hidden="true" />
 
@@ -258,7 +258,7 @@ export const ExamCountdown: React.FC<Props> = ({ level = 'all' }) => {
           </div>
 
           {view === 'countdown' ? (
-            <div className="grid grid-cols-4 gap-1.5 sm:gap-2 items-center">
+            <div className="grid grid-cols-4 gap-2 sm:gap-4 items-center justify-items-center">
               {rings.map((ring) => {
                 const clamped = Math.min(1, Math.max(0.015, ring.progress));
                 const dashOffset = CIRCUMFERENCE * (1 - clamped);
@@ -267,11 +267,11 @@ export const ExamCountdown: React.FC<Props> = ({ level = 'all' }) => {
                 return (
                   <div
                     key={ring.id}
-                    className={`orbital-ring-card ${ring.isSeconds ? 'orbital-seconds' : ''}`}
+                    className={`orbital-ring-card w-full ${ring.isSeconds ? 'orbital-seconds' : ''}`}
                     style={{ '--ring-glow': ring.glow } as React.CSSProperties}
                     title={`${ring.label}: ${ring.value}`}
                   >
-                    <div className="relative w-full max-w-[78px] aspect-square">
+                    <div className="relative w-full max-w-[74px] sm:max-w-[82px] aspect-square">
                       <svg viewBox={`0 0 ${SIZE} ${SIZE}`} className="w-full h-full overflow-visible" aria-hidden="true">
                         <defs>
                           <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
@@ -401,9 +401,9 @@ export const ExamCountdown: React.FC<Props> = ({ level = 'all' }) => {
         </p>
       )}
 
-      {/* Compact Footer */}
-      <div className="relative z-10 pt-1.5 border-t border-indigo-500/15 dark:border-slate-500/20 flex flex-col gap-1 text-[11px]">
-        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 orbital-muted">
+      {/* Compact 1-line Footer on wide screens */}
+      <div className="relative z-10 pt-2 border-t border-indigo-500/15 dark:border-slate-500/20 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 text-[11px]">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-0.5 orbital-muted">
           <span className="inline-flex items-center gap-1 whitespace-nowrap">
             <Target className="w-3 h-3 shrink-0" />
             <b className="font-semibold">Window:</b>{' '}
@@ -426,7 +426,7 @@ export const ExamCountdown: React.FC<Props> = ({ level = 'all' }) => {
             href={cfg.official_notification_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="orbital-surface-pill inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold hover:opacity-90 transition"
+            className="orbital-surface-pill inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold hover:opacity-90 transition shrink-0"
             style={{
               color:
                 themeKind === 'dark' ? '#67e8f9' : themeKind === 'sepia' ? '#92400e' : '#0f766e',
