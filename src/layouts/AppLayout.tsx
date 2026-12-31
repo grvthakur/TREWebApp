@@ -45,7 +45,7 @@ const NAV_GROUPS = [
       { to: '/pyq-trends', label: 'PYQ Exam Trends', icon: BarChart3 },
       { to: '/current-affairs', label: 'Monthly Current Affairs', icon: CalendarDays },
       { to: '/practice', label: 'Practice Centre', icon: CheckSquare },
-      { to: '/mocks', label: 'Mock Tests (30)', icon: Timer },
+      { to: '/mocks', label: 'Mock Tests (60)', icon: Timer },
       { to: '/custom-test', label: 'Custom Test Builder', icon: CheckSquare },
       { to: '/test-history', label: 'Test History', icon: BarChart3 },
       { to: '/revision', label: 'Revision Centre', icon: Bookmark },
