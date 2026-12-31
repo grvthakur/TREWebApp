@@ -199,7 +199,7 @@ export const AppLayout: React.FC<Props> = ({
           ) : NAV_GROUPS.map((g) => (
             <div key={g.label}>
               {!collapsed && (
-                <div className="px-2.5 mb-1.5 text-[10px] font-semibold uppercase tracking-wider" style={{ color: 'var(--sidebar-muted)' }}>
+                <div className="px-2.5 mb-1.5 text-[10px] font-bold uppercase tracking-wider" style={{ color: 'var(--accent)' }}>
                   {g.label}
                 </div>
               )}
@@ -212,17 +212,17 @@ export const AppLayout: React.FC<Props> = ({
                       to={item.to}
                       end={item.to === '/'}
                       className={({ isActive }) =>
-                        `sidebar-nav-link flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-[13px] font-medium ${
-                          isActive ? 'font-semibold shadow-sm' : ''
+                        `sidebar-nav-link flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-[13px] ${
+                          isActive ? 'font-bold shadow-sm' : 'font-medium'
                         }`
                       }
                       style={({ isActive }) =>
                         isActive
-                          ? { backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }
-                          : { color: 'var(--sidebar-muted)' }
+                          ? { backgroundColor: 'var(--accent-soft)', color: 'var(--accent)', boxShadow: 'inset 3px 0 0 var(--accent)' }
+                          : { color: 'var(--sidebar-text)' }
                       }
                     >
-                      <Icon className="w-4 h-4 shrink-0" />
+                      <Icon className="w-4 h-4 shrink-0 opacity-85" />
                       {!collapsed && <span className="truncate">{item.label}</span>}
                     </NavLink>
                   );
