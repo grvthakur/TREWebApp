@@ -111,4 +111,5 @@ const buildInfo = {
 
 const outPath = path.join(root, 'public/build-info.json');
 fs.writeFileSync(outPath, JSON.stringify(buildInfo, null, 2) + '\n', 'utf-8');
+
 console.log(`Generated public/build-info.json (${environment}, ${shortSha}, ${totalUniqueMcqs} unique MCQs, ${studyLessons} lessons, ${uniqueBooks.size} books / ${realChapters.length} chapters)`);

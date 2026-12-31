@@ -7,40 +7,42 @@ import { AdminRouteGuard } from './components/AdminRouteGuard';
 import { AuthGatePage } from './pages/AuthGatePage';
 import { OnboardingModal } from './pages/OnboardingModal';
 import { DashboardPage } from './pages/DashboardPage';
-import { StudyLessonPage } from './pages/StudyLessonPage';
-import { VocabularyPage } from './pages/VocabularyPage';
-import { ComprehensionPage } from './pages/ComprehensionPage';
-import { PracticePage } from './pages/PracticePage';
-import { TopicPracticePage } from './pages/TopicPracticePage';
-import { PYQExplorerPage } from './pages/PYQExplorerPage';
-import { MockTestsPage } from './pages/MockTestsPage';
-import { MockExamPage } from './pages/MockExamPage';
-import { CustomTestPage } from './pages/CustomTestPage';
-import { TestHistoryPage } from './pages/TestHistoryPage';
-import { CurrentAffairsPage } from './pages/CurrentAffairsPage';
-import { PlannerPage } from './pages/PlannerPage';
-import { AnalyticsPage } from './pages/AnalyticsPage';
-import { SyllabusPage } from './pages/SyllabusPage';
-import { RevisionBookmarksPage } from './pages/RevisionBookmarksPage';
-import { ExamInfoPage } from './pages/ExamInfoPage';
-import { SettingsPage } from './pages/SettingsPage';
-import { AuthPage } from './pages/AuthPage';
-import { NotebookPage } from './pages/NotebookPage';
-import { ProfilePage } from './pages/ProfilePage';
-import { DownloadCentrePage } from './pages/DownloadCentrePage';
-import { FocusTimerPage } from './pages/FocusTimerPage';
-import { PYQTrendsPage } from './pages/PYQTrendsPage';
-import { MathematicsPage } from './pages/MathematicsPage';
-import { GeneralStudiesPage } from './pages/GeneralStudiesPage';
-import { TextbookLibraryPage } from './pages/TextbookLibraryPage';
-import { TutorialPage } from './pages/TutorialPage';
+import { WelcomeOverlay } from './components/WelcomeOverlay';
+import { getFreshQuote, type QuoteItem } from './data/quotes';
+
+// Route-level code splitting (AUD-03): keep initial student bundle fast on mobile!
+const StudyLessonPage = React.lazy(() => import('./pages/StudyLessonPage').then((m) => ({ default: m.StudyLessonPage })));
+const VocabularyPage = React.lazy(() => import('./pages/VocabularyPage').then((m) => ({ default: m.VocabularyPage })));
+const ComprehensionPage = React.lazy(() => import('./pages/ComprehensionPage').then((m) => ({ default: m.ComprehensionPage })));
+const PracticePage = React.lazy(() => import('./pages/PracticePage').then((m) => ({ default: m.PracticePage })));
+const TopicPracticePage = React.lazy(() => import('./pages/TopicPracticePage').then((m) => ({ default: m.TopicPracticePage })));
+const PYQExplorerPage = React.lazy(() => import('./pages/PYQExplorerPage').then((m) => ({ default: m.PYQExplorerPage })));
+const MockTestsPage = React.lazy(() => import('./pages/MockTestsPage').then((m) => ({ default: m.MockTestsPage })));
+const MockExamPage = React.lazy(() => import('./pages/MockExamPage').then((m) => ({ default: m.MockExamPage })));
+const CustomTestPage = React.lazy(() => import('./pages/CustomTestPage').then((m) => ({ default: m.CustomTestPage })));
+const TestHistoryPage = React.lazy(() => import('./pages/TestHistoryPage').then((m) => ({ default: m.TestHistoryPage })));
+const CurrentAffairsPage = React.lazy(() => import('./pages/CurrentAffairsPage').then((m) => ({ default: m.CurrentAffairsPage })));
+const PlannerPage = React.lazy(() => import('./pages/PlannerPage').then((m) => ({ default: m.PlannerPage })));
+const AnalyticsPage = React.lazy(() => import('./pages/AnalyticsPage').then((m) => ({ default: m.AnalyticsPage })));
+const SyllabusPage = React.lazy(() => import('./pages/SyllabusPage').then((m) => ({ default: m.SyllabusPage })));
+const RevisionBookmarksPage = React.lazy(() => import('./pages/RevisionBookmarksPage').then((m) => ({ default: m.RevisionBookmarksPage })));
+const ExamInfoPage = React.lazy(() => import('./pages/ExamInfoPage').then((m) => ({ default: m.ExamInfoPage })));
+const SettingsPage = React.lazy(() => import('./pages/SettingsPage').then((m) => ({ default: m.SettingsPage })));
+const AuthPage = React.lazy(() => import('./pages/AuthPage').then((m) => ({ default: m.AuthPage })));
+const NotebookPage = React.lazy(() => import('./pages/NotebookPage').then((m) => ({ default: m.NotebookPage })));
+const ProfilePage = React.lazy(() => import('./pages/ProfilePage').then((m) => ({ default: m.ProfilePage })));
+const DownloadCentrePage = React.lazy(() => import('./pages/DownloadCentrePage').then((m) => ({ default: m.DownloadCentrePage })));
+const FocusTimerPage = React.lazy(() => import('./pages/FocusTimerPage').then((m) => ({ default: m.FocusTimerPage })));
+const PYQTrendsPage = React.lazy(() => import('./pages/PYQTrendsPage').then((m) => ({ default: m.PYQTrendsPage })));
+const MathematicsPage = React.lazy(() => import('./pages/MathematicsPage').then((m) => ({ default: m.MathematicsPage })));
+const GeneralStudiesPage = React.lazy(() => import('./pages/GeneralStudiesPage').then((m) => ({ default: m.GeneralStudiesPage })));
+const TextbookLibraryPage = React.lazy(() => import('./pages/TextbookLibraryPage').then((m) => ({ default: m.TextbookLibraryPage })));
+const TutorialPage = React.lazy(() => import('./pages/TutorialPage').then((m) => ({ default: m.TutorialPage })));
 
 // Lazy-load Admin Portal so student browsers never even download the admin bundle
 const LazyAdminPage = React.lazy(() =>
   import('./pages/AdminPage').then((m) => ({ default: m.AdminPage }))
 );
-import { WelcomeOverlay } from './components/WelcomeOverlay';
-import { getFreshQuote, type QuoteItem } from './data/quotes';
 import { applyTheme, getSavedTheme } from './utils/theme';
 import { isSupabaseConfigured, supabase } from './services/supabaseClient';
 import { checkCurrentUserRole, pullCloudProgress, runCloudSync, setSyncOwner } from './services/syncEngine';
@@ -202,6 +204,7 @@ export const App: React.FC = () => {
         onSignOut={isSupabaseConfigured ? handleSignOut : undefined}
       >
         <ErrorBoundary fallbackTitle="Unable to load this page.">
+        <Suspense fallback={<div className="card p-6 text-sm text-muted">Loading page...</div>}>
         <Routes>
           <Route path="/" element={<DashboardPage profile={profile} />} />
           <Route path="/study/:moduleSlug" element={<StudyLessonPage />} />
@@ -250,6 +253,7 @@ export const App: React.FC = () => {
           <Route path="/settings" element={<SettingsPage profile={profile} onUpdateProfile={updateProfile} />} />
           <Route path="*" element={<DashboardPage profile={profile} />} />
         </Routes>
+        </Suspense>
         </ErrorBoundary>
       </AppLayout>
     </HashRouter>

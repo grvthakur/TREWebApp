@@ -139,14 +139,16 @@ describe('M1 Academic Content Schema, Service & Cache Verification', () => {
     expect(combined.map((q) => q.id)).toEqual(['Q-A', 'Q-B']);
   });
 
-  it('public/sw.js uses network-first with cache fallback for /data/*.json datasets', () => {
+  it('public/sw.js uses build-stamped cache versioning and network-first with cache fallback for shell, build-info, and /data/*.json datasets', () => {
     const { fs, path, rootDir } = getNodeTools();
     const swText = fs.readFileSync(path.join(rootDir, 'public', 'sw.js'), 'utf8');
-    expect(swText).toContain("const CACHE = 'tre-academy-v2'");
-    expect(swText).toContain('isDataJsonRequest');
-    expect(swText).toMatch(/url\.pathname\.includes\('\/data\/'\)\s*&&\s*url\.pathname\.endsWith\('\.json'\)/);
+    expect(swText).toMatch(/const CACHE = 'tre-academy-[a-zA-Z0-9_-]+'/);
+    expect(swText).toContain('isNetworkFirstRequest');
+    expect(swText).toContain("p.endsWith('/index.html')");
+    expect(swText).toContain("p.endsWith('/build-info.json')");
+    expect(swText).toMatch(/p\.includes\('\/data\/'\)\s*&&\s*p\.endsWith\('\.json'\)/);
     expect(swText).toMatch(
-      /if\s*\(isDataJsonRequest\(url\)\)\s*\{[\s\S]*fetch\(e\.request\)[\s\S]*\.catch\(\(\)\s*=>\s*caches\.match\(e\.request\)\)/,
+      /if\s*\(isNetworkFirstRequest\(url\)\s*\|\|\s*e\.request\.mode === 'navigate'\)\s*\{[\s\S]*fetch\(e\.request,\s*\{\s*cache:\s*'no-cache'\s*\}\)[\s\S]*\.catch\(\(\)\s*=>\s*caches\.match\(e\.request\)/,
     );
   });
 

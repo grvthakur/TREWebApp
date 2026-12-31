@@ -8,7 +8,7 @@ import {
   fetchPublishedExamConfigs,
   type ExamConfiguration,
 } from '../services/examConfigService';
-import { db } from '../storage/db';
+import { db, getActiveDbUserId } from '../storage/db';
 import { computeExamCountdown } from '../utils/timers';
 import type { StudyDay } from '../types';
 
@@ -16,9 +16,10 @@ export const PlannerPage: React.FC = () => {
   const [days, setDays] = useState<StudyDay[]>([]);
   const [doneIds, setDoneIds] = useState<Set<string>>(new Set());
   const [activeDay, setActiveDay] = useState(1);
+  const plannerHoursKey = `tre_planner_daily_hours_${getActiveDbUserId() || 'guest'}`;
   const [dailyHours, setDailyHours] = useState<number>(() => {
     try {
-      const saved = Number(localStorage.getItem('tre_planner_daily_hours'));
+      const saved = Number(localStorage.getItem(`tre_planner_daily_hours_${getActiveDbUserId() || 'guest'}`));
       return saved >= 1 && saved <= 16 ? saved : 8;
     } catch {
       return 8;
@@ -53,7 +54,7 @@ export const PlannerPage: React.FC = () => {
     const clamped = Math.max(1, Math.min(16, val));
     setDailyHours(clamped);
     try {
-      localStorage.setItem('tre_planner_daily_hours', String(clamped));
+      localStorage.setItem(plannerHoursKey, String(clamped));
     } catch {
       // ignore storage errors
     }

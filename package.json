@@ -8,6 +8,7 @@
     "dev": "vite",
     "prebuild": "node scripts/generate_build_info.mjs",
     "build": "tsc -b && vite build",
+    "postbuild": "node scripts/stamp_sw.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",

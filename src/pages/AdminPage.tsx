@@ -171,29 +171,77 @@ export const AdminPage: React.FC = () => {
   const handleFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
-    setImportFilename(file.name);
-    const buf = await file.arrayBuffer();
-    let rows: Record<string, unknown>[] = [];
-    if (file.name.endsWith('.json')) {
-      const parsed = JSON.parse(new TextDecoder().decode(buf));
-      rows = Array.isArray(parsed) ? parsed : [parsed];
-    } else {
-      const wb = XLSX.read(buf, { type: 'array' });
-      const sheet = wb.Sheets[wb.SheetNames[0]];
-      rows = XLSX.utils.sheet_to_json(sheet);
+    const MAX_FILE_BYTES = 5 * 1024 * 1024;
+    const MAX_SHEETS = 5;
+    const MAX_ROWS = 5000;
+    const lowerName = file.name.toLowerCase();
+    const allowedExt = lowerName.endsWith('.json') || lowerName.endsWith('.csv') || lowerName.endsWith('.xlsx') || lowerName.endsWith('.xls');
+
+    if (!allowedExt) {
+      setImportPreview([]);
+      setImportErrors([]);
+      setMsg('Unsupported file type. Please upload a .xlsx, .xls, .csv, or .json file.');
+      e.target.value = '';
+      return;
     }
-    const errs: ImportErrorRow[] = [];
-    const seen = new Set<string>();
-    rows.forEach((r, idx) => {
-      const reason = validateQuestionRow(r);
-      const stemKey = String(r.Question ?? r.stem ?? '').trim().toLowerCase();
-      if (reason) errs.push({ row: idx + 2, reason });
-      else if (seen.has(stemKey)) errs.push({ row: idx + 2, reason: 'Duplicate question stem in file' });
-      seen.add(stemKey);
-    });
-    setImportPreview(rows);
-    setImportErrors(errs);
-    setMsg(`Parsed ${rows.length} rows (${rows.length - errs.length} valid, ${errs.length} errors).`);
+    if (file.size > MAX_FILE_BYTES) {
+      setImportPreview([]);
+      setImportErrors([]);
+      setMsg(`File too large (${(file.size / (1024 * 1024)).toFixed(2)} MB). Maximum allowed size is 5 MB.`);
+      e.target.value = '';
+      return;
+    }
+
+    setImportFilename(file.name);
+    try {
+      const buf = await file.arrayBuffer();
+      let rows: Record<string, unknown>[] = [];
+      let sheetWarning = '';
+      if (lowerName.endsWith('.json')) {
+        const parsed = JSON.parse(new TextDecoder().decode(buf));
+        rows = Array.isArray(parsed) ? parsed : [parsed];
+        if (!rows.every((item) => item && typeof item === 'object' && !Array.isArray(item))) {
+          throw new Error('JSON import must be an object or array of question objects.');
+        }
+      } else {
+        const wb = XLSX.read(buf, { type: 'array', sheetRows: MAX_ROWS + 2 });
+        if (!wb.SheetNames.length) {
+          throw new Error('The uploaded spreadsheet contains no sheets.');
+        }
+        if (wb.SheetNames.length > MAX_SHEETS) {
+          throw new Error(`Too many sheets (${wb.SheetNames.length}). Maximum allowed is ${MAX_SHEETS} sheets.`);
+        }
+        if (wb.SheetNames.length > 1) {
+          sheetWarning = ` (using first sheet "${wb.SheetNames[0]}" of ${wb.SheetNames.length})`;
+        }
+        const sheet = wb.Sheets[wb.SheetNames[0]];
+        rows = XLSX.utils.sheet_to_json(sheet);
+      }
+      if (rows.length > MAX_ROWS) {
+        setImportPreview([]);
+        setImportErrors([]);
+        setMsg(`Too many rows (${rows.length}). Maximum allowed per import is ${MAX_ROWS} rows.`);
+        e.target.value = '';
+        return;
+      }
+      const errs: ImportErrorRow[] = [];
+      const seen = new Set<string>();
+      rows.forEach((r, idx) => {
+        const reason = validateQuestionRow(r);
+        const stemKey = String(r.Question ?? r.stem ?? '').trim().toLowerCase();
+        if (reason) errs.push({ row: idx + 2, reason });
+        else if (seen.has(stemKey)) errs.push({ row: idx + 2, reason: 'Duplicate question stem in file' });
+        seen.add(stemKey);
+      });
+      setImportPreview(rows);
+      setImportErrors(errs);
+      setMsg(`Parsed ${rows.length} rows${sheetWarning} (${rows.length - errs.length} valid, ${errs.length} errors).`);
+    } catch (err) {
+      setImportPreview([]);
+      setImportErrors([]);
+      setMsg(`Import failed: ${err instanceof Error ? err.message : 'Unable to parse file.'}`);
+      e.target.value = '';
+    }
   };
 
   const confirmImport = async () => {
