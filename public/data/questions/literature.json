@@ -25767,5 +25767,3265 @@
     "verificationStatus": "academic-verified",
     "chapterId": "literature-09",
     "chapterTitle": "Chapter 9: The Victorian Age (1837–1901)"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0001",
+    "subtopic": "Hamlet",
+    "stem": "In Hamlet, which courtier dies behind the arras?",
+    "options": {
+      "A": "Polonius",
+      "B": "Marcellus",
+      "C": "Osric",
+      "D": "Horatio",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Hamlet stabs through the hanging without identifying the hidden listener.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Hamlet",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0002",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A performance is arranged to test a king's conscience.",
+    "options": {
+      "A": "The Merchant of Venice",
+      "B": "Othello",
+      "C": "Hamlet",
+      "D": "Julius Caesar",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Hamlet fits this clue. Hamlet stabs through the hanging without identifying the hidden listener.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Hamlet",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0003",
+    "subtopic": "Macbeth",
+    "stem": "In Macbeth, who orders soldiers to carry branches as camouflage?",
+    "options": {
+      "A": "Banquo",
+      "B": "Duncan",
+      "C": "Macbeth",
+      "D": "Malcolm",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Malcolm uses branches from Birnam Wood to conceal the size of his army.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Macbeth",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0004",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A moving wood seems to fulfil an impossible prediction.",
+    "options": {
+      "A": "The Merchant of Venice",
+      "B": "Macbeth",
+      "C": "Othello",
+      "D": "As You Like It",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Macbeth fits this clue. Malcolm uses branches from Birnam Wood to conceal the size of his army.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Macbeth",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0005",
+    "subtopic": "Othello",
+    "stem": "In Othello, who first picks up the dropped handkerchief?",
+    "options": {
+      "A": "Emilia",
+      "B": "Cassio",
+      "C": "Bianca",
+      "D": "Iago",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Emilia finds it and gives it to Iago, who plants it in Cassio's lodging.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Othello",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0006",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A handkerchief becomes supposed proof of infidelity.",
+    "options": {
+      "A": "As You Like It",
+      "B": "Macbeth",
+      "C": "Othello",
+      "D": "A Midsummer Night’s Dream",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Othello fits this clue. Emilia finds it and gives it to Iago, who plants it in Cassio's lodging.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Othello",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0007",
+    "subtopic": "King Lear",
+    "stem": "In King Lear, which father is deceived by a forged letter about his son?",
+    "options": {
+      "A": "Albany",
+      "B": "Kent",
+      "C": "Cornwall",
+      "D": "Gloucester",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Edmund uses a letter attributed to Edgar to mislead Gloucester.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · King Lear",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0008",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A public test of filial affection initiates a political collapse.",
+    "options": {
+      "A": "As You Like It",
+      "B": "King Lear",
+      "C": "The Merchant of Venice",
+      "D": "The Tempest",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "King Lear fits this clue. Edmund uses a letter attributed to Edgar to mislead Gloucester.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · King Lear",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0009",
+    "subtopic": "The Tempest",
+    "stem": "In The Tempest, who undertakes to drown his book?",
+    "options": {
+      "A": "Alonso",
+      "B": "Prospero",
+      "C": "Antonio",
+      "D": "Ariel",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Prospero's promise forms part of his renunciation of magic.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Tempest",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0010",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A staged storm brings former enemies under a magician's control.",
+    "options": {
+      "A": "Hamlet",
+      "B": "Twelfth Night",
+      "C": "Macbeth",
+      "D": "The Tempest",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Tempest fits this clue. Prospero's promise forms part of his renunciation of magic.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Tempest",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0011",
+    "subtopic": "Twelfth Night",
+    "stem": "In Twelfth Night, what name does Viola adopt in service?",
+    "options": {
+      "A": "Cesario",
+      "B": "Feste",
+      "C": "Sebastian",
+      "D": "Fabian",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "As Cesario she carries Orsino's messages to Olivia.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Twelfth Night",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0012",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Twins separated by shipwreck complicate a courtship in Illyria.",
+    "options": {
+      "A": "The Tempest",
+      "B": "Macbeth",
+      "C": "Twelfth Night",
+      "D": "A Midsummer Night’s Dream",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Twelfth Night fits this clue. As Cesario she carries Orsino's messages to Olivia.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Twelfth Night",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0013",
+    "subtopic": "As You Like It",
+    "stem": "In As You Like It, who delivers the speech dividing life into seven ages?",
+    "options": {
+      "A": "Touchstone",
+      "B": "Silvius",
+      "C": "Orlando",
+      "D": "Jaques",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Jaques develops the theatrical analogy in the Forest of Arden.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · As You Like It",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0014",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An exile uses the name Ganymede in a forest.",
+    "options": {
+      "A": "As You Like It",
+      "B": "The Merchant of Venice",
+      "C": "Hamlet",
+      "D": "Julius Caesar",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "As You Like It fits this clue. Jaques develops the theatrical analogy in the Forest of Arden.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · As You Like It",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0015",
+    "subtopic": "The Merchant of Venice",
+    "stem": "In The Merchant of Venice, under what name does Portia appear as a legal expert?",
+    "options": {
+      "A": "Gratiano",
+      "B": "Lorenzo",
+      "C": "Balthazar",
+      "D": "Bassanio",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The disguised Portia interprets the precise wording of the bond.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Merchant of Venice",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0016",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A loan is secured by a bond involving human flesh.",
+    "options": {
+      "A": "Hamlet",
+      "B": "The Merchant of Venice",
+      "C": "The Tempest",
+      "D": "Macbeth",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Merchant of Venice fits this clue. The disguised Portia interprets the precise wording of the bond.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Merchant of Venice",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0017",
+    "subtopic": "Julius Caesar",
+    "stem": "In Julius Caesar, who offers Caesar a crown three times according to Casca?",
+    "options": {
+      "A": "Antony",
+      "B": "Cassius",
+      "C": "Brutus",
+      "D": "Decius",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Casca recounts Antony's repeated offer at the festival.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Julius Caesar",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0018",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A funeral oration repeatedly invokes the honour of conspirators.",
+    "options": {
+      "A": "The Tempest",
+      "B": "Julius Caesar",
+      "C": "A Midsummer Night’s Dream",
+      "D": "Othello",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Julius Caesar fits this clue. Casca recounts Antony's repeated offer at the festival.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Julius Caesar",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0019",
+    "subtopic": "A Midsummer Night’s Dream",
+    "stem": "In A Midsummer Night’s Dream, which craftsman is given an ass's head?",
+    "options": {
+      "A": "Quince",
+      "B": "Snug",
+      "C": "Bottom",
+      "D": "Flute",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Puck transforms Bottom during the rehearsal.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · A Midsummer Night’s Dream",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Elizabethan Age & William Shakespeare",
+    "chapterId": "literature-14",
+    "chapterTitle": "Subchapter A: William Shakespeare — Deep Author & Play Analysis",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0020",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Amateur actors rehearse a tragedy while fairies disrupt human love.",
+    "options": {
+      "A": "As You Like It",
+      "B": "The Merchant of Venice",
+      "C": "Julius Caesar",
+      "D": "A Midsummer Night’s Dream",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A Midsummer Night’s Dream fits this clue. Puck transforms Bottom during the rehearsal.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · A Midsummer Night’s Dream",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0021",
+    "subtopic": "Tintern Abbey",
+    "stem": "In Tintern Abbey, which companion is addressed near the close?",
+    "options": {
+      "A": "Dorothy Wordsworth",
+      "B": "Fanny Brawne",
+      "C": "Sara Hutchinson",
+      "D": "Mary Shelley",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The speaker addresses his sister Dorothy and imagines her future memories.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Tintern Abbey",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0022",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A return after five years prompts reflection on memory and perception.",
+    "options": {
+      "A": "Ode to the West Wind",
+      "B": "Tintern Abbey",
+      "C": "The Rime of the Ancient Mariner",
+      "D": "Ozymandias",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Tintern Abbey fits this clue. The speaker addresses his sister Dorothy and imagines her future memories.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Tintern Abbey",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0023",
+    "subtopic": "The Rime of the Ancient Mariner",
+    "stem": "In The Rime of the Ancient Mariner, which creatures does the mariner bless before the burden falls?",
+    "options": {
+      "A": "Sea gulls",
+      "B": "Dolphins",
+      "C": "Water snakes",
+      "D": "Flying fish",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "An involuntary blessing of the water snakes precedes the fall of the albatross.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Rime of the Ancient Mariner",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0024",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A wedding guest is detained by a compulsive storyteller.",
+    "options": {
+      "A": "Ode to a Nightingale",
+      "B": "Ode on a Grecian Urn",
+      "C": "Ozymandias",
+      "D": "The Rime of the Ancient Mariner",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Rime of the Ancient Mariner fits this clue. An involuntary blessing of the water snakes precedes the fall of the albatross.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Rime of the Ancient Mariner",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0025",
+    "subtopic": "Kubla Khan",
+    "stem": "In Kubla Khan, which instrument accompanies the remembered Abyssinian maid?",
+    "options": {
+      "A": "Harp",
+      "B": "Dulcimer",
+      "C": "Lute",
+      "D": "Violin",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The maid's song and dulcimer represent the music the speaker wishes to recover.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Kubla Khan",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0026",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A visionary palace is associated with the sacred river Alph.",
+    "options": {
+      "A": "Kubla Khan",
+      "B": "Tintern Abbey",
+      "C": "Ode to the West Wind",
+      "D": "Ozymandias",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Kubla Khan fits this clue. The maid's song and dulcimer represent the music the speaker wishes to recover.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Kubla Khan",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0027",
+    "subtopic": "Ode to a Nightingale",
+    "stem": "In Ode to a Nightingale, what finally serves as the imagined means of flight after wine is considered?",
+    "options": {
+      "A": "A ship",
+      "B": "A chariot of gold",
+      "C": "Poetry",
+      "D": "A ladder",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The speaker chooses imaginative poetic flight in place of intoxication.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ode to a Nightingale",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0028",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A listener imagines escaping mortality through a bird's song.",
+    "options": {
+      "A": "The Rime of the Ancient Mariner",
+      "B": "Kubla Khan",
+      "C": "Ode on a Grecian Urn",
+      "D": "Ode to a Nightingale",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Ode to a Nightingale fits this clue. The speaker chooses imaginative poetic flight in place of intoxication.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ode to a Nightingale",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0029",
+    "subtopic": "Ode on a Grecian Urn",
+    "stem": "In Ode on a Grecian Urn, why can the depicted lover never complete his kiss?",
+    "options": {
+      "A": "A priest interrupts him",
+      "B": "The urn breaks",
+      "C": "The beloved dies in the poem",
+      "D": "The image fixes the moment",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Visual art preserves desire by suspending the action that would fulfil it.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ode on a Grecian Urn",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0030",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Figures approach a sacrifice while their town remains forever empty.",
+    "options": {
+      "A": "Tintern Abbey",
+      "B": "Ode on a Grecian Urn",
+      "C": "Ode to the West Wind",
+      "D": "To Autumn",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Ode on a Grecian Urn fits this clue. Visual art preserves desire by suspending the action that would fulfil it.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ode on a Grecian Urn",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0031",
+    "subtopic": "To Autumn",
+    "stem": "In To Autumn, which birds gather and twitter at the close?",
+    "options": {
+      "A": "Swallows",
+      "B": "Nightingales",
+      "C": "Skylarks",
+      "D": "Cuckoos",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Gathering swallows hint at migration and seasonal change.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · To Autumn",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0032",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Ripeness gives way to an evening soundscape.",
+    "options": {
+      "A": "Ode to a Nightingale",
+      "B": "Ozymandias",
+      "C": "To Autumn",
+      "D": "The Tyger",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "To Autumn fits this clue. Gathering swallows hint at migration and seasonal change.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · To Autumn",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0033",
+    "subtopic": "Ode to the West Wind",
+    "stem": "In Ode to the West Wind, which stanza pattern links the main tercets?",
+    "options": {
+      "A": "Heroic couplets",
+      "B": "Ottava rima",
+      "C": "Terza rima",
+      "D": "Rhyme royal",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Interlocking rhymes connect successive tercets before each section closes with a couplet.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ode to the West Wind",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0034",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Dead leaves and winged seeds are carried by the same force.",
+    "options": {
+      "A": "Ozymandias",
+      "B": "Ode to the West Wind",
+      "C": "The Tyger",
+      "D": "Kubla Khan",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Ode to the West Wind fits this clue. Interlocking rhymes connect successive tercets before each section closes with a couplet.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ode to the West Wind",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0035",
+    "subtopic": "Ozymandias",
+    "stem": "In Ozymandias, what most directly undermines the ruler's boast?",
+    "options": {
+      "A": "The empty landscape",
+      "B": "A victorious rival's speech",
+      "C": "A surviving palace",
+      "D": "A cheering crowd",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The surrounding emptiness contradicts the implied permanence of imperial achievement.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ozymandias",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0036",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A traveller reports the remains of a colossal statue.",
+    "options": {
+      "A": "Don Juan",
+      "B": "Ode on a Grecian Urn",
+      "C": "Tintern Abbey",
+      "D": "Ozymandias",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Ozymandias fits this clue. The surrounding emptiness contradicts the implied permanence of imperial achievement.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ozymandias",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0037",
+    "subtopic": "The Tyger",
+    "stem": "In The Tyger, which other creature is explicitly recalled in the question about the maker?",
+    "options": {
+      "A": "Lamb",
+      "B": "Albatross",
+      "C": "Raven",
+      "D": "Skylark",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Blake links the fierce creature to its gentler counterpart through the shared creator question.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Tyger",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0038",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A series of questions imagines creation through forge imagery.",
+    "options": {
+      "A": "Don Juan",
+      "B": "Tintern Abbey",
+      "C": "Kubla Khan",
+      "D": "The Tyger",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Tyger fits this clue. Blake links the fierce creature to its gentler counterpart through the shared creator question.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Tyger",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0039",
+    "subtopic": "Don Juan",
+    "stem": "In Don Juan, which stanza supports Byron's recurring comic closing couplets?",
+    "options": {
+      "A": "Ballad quatrain",
+      "B": "Ottava rima",
+      "C": "Spenserian stanza",
+      "D": "Rhyme royal",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The eight-line ABABABCC stanza permits an abrupt satirical turn in the final pair.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Don Juan",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Romantic Age",
+    "chapterId": "literature-15",
+    "chapterTitle": "Subchapter B: Major Romantic Poets — Deep Author & Ode Analysis",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0040",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A narrator searches for a hero before selecting a notorious seducer.",
+    "options": {
+      "A": "The Tyger",
+      "B": "The Rime of the Ancient Mariner",
+      "C": "Don Juan",
+      "D": "Tintern Abbey",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Don Juan fits this clue. The eight-line ABABABCC stanza permits an abrupt satirical turn in the final pair.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Don Juan",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0041",
+    "subtopic": "My Last Duchess",
+    "stem": "In My Last Duchess, who controls access to the portrait?",
+    "options": {
+      "A": "The Duchess's brother",
+      "B": "The Duke",
+      "C": "The envoy",
+      "D": "The Count",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Duke alone draws the curtain, extending his control to the painted image.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · My Last Duchess",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0042",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A portrait is displayed during negotiations for another marriage.",
+    "options": {
+      "A": "Wuthering Heights",
+      "B": "Middlemarch",
+      "C": "In Memoriam A.H.H.",
+      "D": "My Last Duchess",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "My Last Duchess fits this clue. The Duke alone draws the curtain, extending his control to the painted image.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · My Last Duchess",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0043",
+    "subtopic": "Dover Beach",
+    "stem": "In Dover Beach, which Greek dramatist is associated with hearing sadness by the sea?",
+    "options": {
+      "A": "Sophocles",
+      "B": "Euripides",
+      "C": "Aeschylus",
+      "D": "Aristophanes",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Arnold imagines Sophocles hearing a related sound by the Aegean.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Dover Beach",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0044",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A receding tide becomes an image of declining certainty.",
+    "options": {
+      "A": "Wuthering Heights",
+      "B": "My Last Duchess",
+      "C": "Dover Beach",
+      "D": "Great Expectations",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Dover Beach fits this clue. Arnold imagines Sophocles hearing a related sound by the Aegean.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Dover Beach",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0045",
+    "subtopic": "In Memoriam A.H.H.",
+    "stem": "In In Memoriam A.H.H., which rhyme pattern defines its characteristic quatrain?",
+    "options": {
+      "A": "ABCB",
+      "B": "ABBA",
+      "C": "ABAB",
+      "D": "AABB",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The outer lines enclose the middle pair in the In Memoriam stanza.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · In Memoriam A.H.H.",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0046",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A long elegy repeatedly returns to Christmas after bereavement.",
+    "options": {
+      "A": "Goblin Market",
+      "B": "My Last Duchess",
+      "C": "Wuthering Heights",
+      "D": "In Memoriam A.H.H.",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "In Memoriam A.H.H. fits this clue. The outer lines enclose the middle pair in the In Memoriam stanza.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · In Memoriam A.H.H.",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0047",
+    "subtopic": "Ulysses",
+    "stem": "In Ulysses, who is entrusted with civil government?",
+    "options": {
+      "A": "Telemachus",
+      "B": "Hector",
+      "C": "Achilles",
+      "D": "Menelaus",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The speaker contrasts his son's patient administrative work with his own urge to travel.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ulysses",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0048",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An ageing ruler addresses mariners after describing domestic duties.",
+    "options": {
+      "A": "Jane Eyre",
+      "B": "In Memoriam A.H.H.",
+      "C": "Ulysses",
+      "D": "Goblin Market",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Ulysses fits this clue. The speaker contrasts his son's patient administrative work with his own urge to travel.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ulysses",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0049",
+    "subtopic": "Goblin Market",
+    "stem": "In Goblin Market, who resists eating fruit and brings its juice to her sister?",
+    "options": {
+      "A": "Maud",
+      "B": "Laura",
+      "C": "Jeanie",
+      "D": "Lizzie",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Lizzie endures the goblins' attack and returns with juice that helps Laura.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Goblin Market",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0050",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Sisters face the temptation of supernatural fruit sellers.",
+    "options": {
+      "A": "My Last Duchess",
+      "B": "Jane Eyre",
+      "C": "Goblin Market",
+      "D": "Tess of the d’Urbervilles",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Goblin Market fits this clue. Lizzie endures the goblins' attack and returns with juice that helps Laura.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Goblin Market",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0051",
+    "subtopic": "Jane Eyre",
+    "stem": "In Jane Eyre, who proposes a missionary marriage to Jane?",
+    "options": {
+      "A": "St John Rivers",
+      "B": "Edward Rochester",
+      "C": "Mr Brocklehurst",
+      "D": "John Reed",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "St John offers marriage as part of a religious mission to India.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Jane Eyre",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0052",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A governess flees after a marriage ceremony is interrupted.",
+    "options": {
+      "A": "My Last Duchess",
+      "B": "Jane Eyre",
+      "C": "Dover Beach",
+      "D": "In Memoriam A.H.H.",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Jane Eyre fits this clue. St John offers marriage as part of a religious mission to India.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Jane Eyre",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0053",
+    "subtopic": "Wuthering Heights",
+    "stem": "In Wuthering Heights, who supplies much of the inner narrative to Lockwood?",
+    "options": {
+      "A": "Joseph",
+      "B": "Hareton",
+      "C": "Linton Heathcliff",
+      "D": "Nelly Dean",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Nelly's recollections are framed by Lockwood's written account.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Wuthering Heights",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0054",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A visitor rents Thrushcross Grange and hears a family history.",
+    "options": {
+      "A": "Ulysses",
+      "B": "Wuthering Heights",
+      "C": "Dover Beach",
+      "D": "In Memoriam A.H.H.",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Wuthering Heights fits this clue. Nelly's recollections are framed by Lockwood's written account.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Wuthering Heights",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0055",
+    "subtopic": "Great Expectations",
+    "stem": "In Great Expectations, who secretly funds Pip's rise?",
+    "options": {
+      "A": "Magwitch",
+      "B": "Mr Pumblechook",
+      "C": "Miss Havisham",
+      "D": "Joe Gargery",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The transported convict repays the kindness Pip showed him as a child.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Great Expectations",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0056",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An apprentice mistakes the source of his financial advancement.",
+    "options": {
+      "A": "Middlemarch",
+      "B": "Dover Beach",
+      "C": "Great Expectations",
+      "D": "Wuthering Heights",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Great Expectations fits this clue. The transported convict repays the kindness Pip showed him as a child.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Great Expectations",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0057",
+    "subtopic": "Middlemarch",
+    "stem": "In Middlemarch, which physician pursues medical reform?",
+    "options": {
+      "A": "Lydgate",
+      "B": "Ladislaw",
+      "C": "Casaubon",
+      "D": "Bulstrode",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Lydgate's medical ambitions are tested by financial pressure and provincial expectations.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Middlemarch",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0058",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A young idealist marries a scholar devoted to an unfinished mythological project.",
+    "options": {
+      "A": "In Memoriam A.H.H.",
+      "B": "Great Expectations",
+      "C": "Middlemarch",
+      "D": "Wuthering Heights",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Middlemarch fits this clue. Lydgate's medical ambitions are tested by financial pressure and provincial expectations.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Middlemarch",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0059",
+    "subtopic": "Tess of the d’Urbervilles",
+    "stem": "In Tess of the d’Urbervilles, where does Tess meet Angel again while working as a milkmaid?",
+    "options": {
+      "A": "Lowood",
+      "B": "Talbothays",
+      "C": "Gateshead",
+      "D": "Thornfield",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The dairy offers a temporary pastoral setting for the growth of their relationship.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Tess of the d’Urbervilles",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "The Victorian Age",
+    "chapterId": "literature-16",
+    "chapterTitle": "Subchapter C: Victorian Poets & Novelists — Author-Wise Deep Dive",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0060",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A family claim to aristocratic ancestry sets a rural tragedy in motion.",
+    "options": {
+      "A": "Dover Beach",
+      "B": "Goblin Market",
+      "C": "My Last Duchess",
+      "D": "Tess of the d’Urbervilles",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Tess of the d’Urbervilles fits this clue. The dairy offers a temporary pastoral setting for the growth of their relationship.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Tess of the d’Urbervilles",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0061",
+    "subtopic": "The Waste Land",
+    "stem": "In The Waste Land, which section follows The Burial of the Dead?",
+    "options": {
+      "A": "A Game of Chess",
+      "B": "The Fire Sermon",
+      "C": "Death by Water",
+      "D": "What the Thunder Said",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A Game of Chess is the second of the poem's five sections.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Waste Land",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0062",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A fragmented poem opens by unsettling conventional praise of spring.",
+    "options": {
+      "A": "Animal Farm",
+      "B": "A Portrait of the Artist as a Young Man",
+      "C": "To the Lighthouse",
+      "D": "The Waste Land",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Waste Land fits this clue. A Game of Chess is the second of the poem's five sections.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Waste Land",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0063",
+    "subtopic": "The Love Song of J. Alfred Prufrock",
+    "stem": "In The Love Song of J. Alfred Prufrock, which figure does the speaker explicitly deny being?",
+    "options": {
+      "A": "Macbeth",
+      "B": "King Lear",
+      "C": "Prince Hamlet",
+      "D": "Prospero",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "He assigns himself a supporting role instead of the central tragic part.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Love Song of J. Alfred Prufrock",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0064",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A hesitant speaker measures life through small domestic rituals.",
+    "options": {
+      "A": "The Waste Land",
+      "B": "The Love Song of J. Alfred Prufrock",
+      "C": "Sailing to Byzantium",
+      "D": "To the Lighthouse",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Love Song of J. Alfred Prufrock fits this clue. He assigns himself a supporting role instead of the central tragic part.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Love Song of J. Alfred Prufrock",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0065",
+    "subtopic": "The Second Coming",
+    "stem": "In The Second Coming, towards which place does the final creature move?",
+    "options": {
+      "A": "Athens",
+      "B": "Troy",
+      "C": "Bethlehem",
+      "D": "Dublin",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The destination reverses expectations surrounding the Nativity.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Second Coming",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0066",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A falcon loses contact with its handler in an expanding spiral.",
+    "options": {
+      "A": "The Waste Land",
+      "B": "Animal Farm",
+      "C": "Mrs Dalloway",
+      "D": "The Second Coming",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Second Coming fits this clue. The destination reverses expectations surrounding the Nativity.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Second Coming",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0067",
+    "subtopic": "Sailing to Byzantium",
+    "stem": "In Sailing to Byzantium, what crafted shape does the speaker imagine taking?",
+    "options": {
+      "A": "A marble lion",
+      "B": "A golden bird",
+      "C": "A bronze horse",
+      "D": "A silver fish",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The mechanical bird offers an artistic existence outside biological decay.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Sailing to Byzantium",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0068",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An ageing speaker imagines exchanging natural life for artifice.",
+    "options": {
+      "A": "Sailing to Byzantium",
+      "B": "A Portrait of the Artist as a Young Man",
+      "C": "To the Lighthouse",
+      "D": "Mrs Dalloway",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Sailing to Byzantium fits this clue. The mechanical bird offers an artistic existence outside biological decay.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Sailing to Byzantium",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0069",
+    "subtopic": "Mrs Dalloway",
+    "stem": "In Mrs Dalloway, which public sound repeatedly marks clock time?",
+    "options": {
+      "A": "A ship's horn",
+      "B": "A school bell",
+      "C": "A factory whistle",
+      "D": "Big Ben striking",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The clock connects private streams of thought to shared public time.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Mrs Dalloway",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0070",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Preparations for a London party intersect with a war veteran's suffering.",
+    "options": {
+      "A": "Mrs Dalloway",
+      "B": "The Waste Land",
+      "C": "A Portrait of the Artist as a Young Man",
+      "D": "Animal Farm",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Mrs Dalloway fits this clue. The clock connects private streams of thought to shared public time.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Mrs Dalloway",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0071",
+    "subtopic": "To the Lighthouse",
+    "stem": "In To the Lighthouse, who completes the painting?",
+    "options": {
+      "A": "Prue",
+      "B": "Cam",
+      "C": "Lily Briscoe",
+      "D": "Mrs Ramsay",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Lily's final stroke completes a visual project begun years earlier.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · To the Lighthouse",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0072",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A delayed family voyage is paired with the completion of a painting.",
+    "options": {
+      "A": "The Second Coming",
+      "B": "To the Lighthouse",
+      "C": "Nineteen Eighty-Four",
+      "D": "Ulysses (Joyce)",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "To the Lighthouse fits this clue. Lily's final stroke completes a visual project begun years earlier.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · To the Lighthouse",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0073",
+    "subtopic": "Ulysses (Joyce)",
+    "stem": "In Ulysses (Joyce), whose interior monologue closes the novel?",
+    "options": {
+      "A": "Leopold Bloom",
+      "B": "Molly Bloom",
+      "C": "Stephen Dedalus",
+      "D": "Buck Mulligan",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The final Penelope episode gives the narrative to Molly.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ulysses (Joyce)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0074",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An ordinary Dublin day is structured by parallels with Homer.",
+    "options": {
+      "A": "Ulysses (Joyce)",
+      "B": "A Portrait of the Artist as a Young Man",
+      "C": "The Love Song of J. Alfred Prufrock",
+      "D": "The Waste Land",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Ulysses (Joyce) fits this clue. The final Penelope episode gives the narrative to Molly.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Ulysses (Joyce)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0075",
+    "subtopic": "A Portrait of the Artist as a Young Man",
+    "stem": "In A Portrait of the Artist as a Young Man, which form dominates the final pages?",
+    "options": {
+      "A": "Newspaper reports",
+      "B": "A courtroom transcript",
+      "C": "A verse epilogue",
+      "D": "Diary entries",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Dated first-person entries mark Stephen's movement towards a voice of his own.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · A Portrait of the Artist as a Young Man",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0076",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A young Dubliner moves from religious discipline towards artistic exile.",
+    "options": {
+      "A": "Nineteen Eighty-Four",
+      "B": "The Love Song of J. Alfred Prufrock",
+      "C": "A Portrait of the Artist as a Young Man",
+      "D": "To the Lighthouse",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A Portrait of the Artist as a Young Man fits this clue. Dated first-person entries mark Stephen's movement towards a voice of his own.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · A Portrait of the Artist as a Young Man",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0077",
+    "subtopic": "Animal Farm",
+    "stem": "In Animal Farm, which animal repeatedly revises the official account for Napoleon?",
+    "options": {
+      "A": "Squealer",
+      "B": "Clover",
+      "C": "Benjamin",
+      "D": "Boxer",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Squealer uses rhetoric and selective information to defend the pigs.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Animal Farm",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0078",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A revolution against a farmer ends in a merger of ruling interests.",
+    "options": {
+      "A": "Nineteen Eighty-Four",
+      "B": "Sailing to Byzantium",
+      "C": "Animal Farm",
+      "D": "To the Lighthouse",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Animal Farm fits this clue. Squealer uses rhetoric and selective information to defend the pigs.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Animal Farm",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0079",
+    "subtopic": "Nineteen Eighty-Four",
+    "stem": "In Nineteen Eighty-Four, which institution employs Winston in the alteration of records?",
+    "options": {
+      "A": "Ministry of Peace",
+      "B": "Ministry of Truth",
+      "C": "Ministry of Plenty",
+      "D": "Ministry of Love",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The institution's ironic name conceals its manipulation of the past.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Nineteen Eighty-Four",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Modern Age (1901–1945)",
+    "chapterId": "literature-17",
+    "chapterTitle": "Subchapter D: Modernist Masters — Eliot, Yeats, Woolf, Joyce & Orwell",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0080",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. The state systematically rewrites archived news.",
+    "options": {
+      "A": "Ulysses (Joyce)",
+      "B": "Mrs Dalloway",
+      "C": "A Portrait of the Artist as a Young Man",
+      "D": "Nineteen Eighty-Four",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Nineteen Eighty-Four fits this clue. The institution's ironic name conceals its manipulation of the past.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Nineteen Eighty-Four",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0081",
+    "subtopic": "The Guide",
+    "stem": "In The Guide, what art does Rosie pursue professionally?",
+    "options": {
+      "A": "Dance",
+      "B": "Sculpture",
+      "C": "Fiction",
+      "D": "Painting",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Her public career as a dancer under the name Nalini transforms Raju's role.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Guide",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0082",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A tourist guide is gradually treated as a holy man.",
+    "options": {
+      "A": "Untouchable",
+      "B": "The Guide",
+      "C": "Gitanjali (English collection)",
+      "D": "The White Tiger",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Guide fits this clue. Her public career as a dancer under the name Nalini transforms Raju's role.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Guide",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0083",
+    "subtopic": "Kanthapura",
+    "stem": "In Kanthapura, who provides the retrospective village voice?",
+    "options": {
+      "A": "Moorthy",
+      "B": "Ratna",
+      "C": "Achakka",
+      "D": "Rangamma",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The elderly narrator Achakka blends local legend with political memory.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Kanthapura",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0084",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A village recounts its encounter with Gandhian mobilisation.",
+    "options": {
+      "A": "Gitanjali (English collection)",
+      "B": "The Shadow Lines",
+      "C": "Midnight’s Children",
+      "D": "Kanthapura",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Kanthapura fits this clue. The elderly narrator Achakka blends local legend with political memory.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Kanthapura",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0085",
+    "subtopic": "Untouchable",
+    "stem": "In Untouchable, which innovation is discussed as an alternative to manual cleaning of latrines?",
+    "options": {
+      "A": "Rail transport",
+      "B": "Flush sanitation",
+      "C": "Electric lighting",
+      "D": "Textile machinery",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The closing discussion considers technology alongside moral and political responses.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Untouchable",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0086",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A single day exposes caste oppression through a sanitation worker's experience.",
+    "options": {
+      "A": "Train to Pakistan",
+      "B": "Midnight’s Children",
+      "C": "The White Tiger",
+      "D": "Untouchable",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Untouchable fits this clue. The closing discussion considers technology alongside moral and political responses.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Untouchable",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0087",
+    "subtopic": "Midnight’s Children",
+    "stem": "In Midnight’s Children, who listens to Saleem's unfolding account?",
+    "options": {
+      "A": "Mary Pereira",
+      "B": "Jamila",
+      "C": "Padma",
+      "D": "Amina",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Padma interrupts the narration and presses the storyteller to continue.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Midnight’s Children",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0088",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Children born around independence share extraordinary powers.",
+    "options": {
+      "A": "Midnight’s Children",
+      "B": "Gitanjali (English collection)",
+      "C": "The God of Small Things",
+      "D": "The White Tiger",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Midnight’s Children fits this clue. Padma interrupts the narration and presses the storyteller to continue.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Midnight’s Children",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0089",
+    "subtopic": "The God of Small Things",
+    "stem": "In The God of Small Things, which town anchors much of the family history?",
+    "options": {
+      "A": "Mayapore",
+      "B": "Kanthapura",
+      "C": "Ayemenem",
+      "D": "Malgudi",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Roy locates the family house and its memories in Ayemenem.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The God of Small Things",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0090",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Twins revisit the consequences of a family tragedy in Kerala.",
+    "options": {
+      "A": "The God of Small Things",
+      "B": "Midnight’s Children",
+      "C": "Untouchable",
+      "D": "Train to Pakistan",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The God of Small Things fits this clue. Roy locates the family house and its memories in Ayemenem.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The God of Small Things",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0091",
+    "subtopic": "The Shadow Lines",
+    "stem": "In The Shadow Lines, whose death in Dhaka is gradually reconstructed?",
+    "options": {
+      "A": "Nick's",
+      "B": "Ila's",
+      "C": "Robi's",
+      "D": "Tridib's",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The narrator assembles accounts of the communal violence that killed Tridib.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Shadow Lines",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0092",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. Family memories connect Calcutta Dhaka and London across national boundaries.",
+    "options": {
+      "A": "Kanthapura",
+      "B": "The Shadow Lines",
+      "C": "The White Tiger",
+      "D": "Train to Pakistan",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Shadow Lines fits this clue. The narrator assembles accounts of the communal violence that killed Tridib.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Shadow Lines",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0093",
+    "subtopic": "Train to Pakistan",
+    "stem": "In Train to Pakistan, which village is central to the action?",
+    "options": {
+      "A": "Malgudi",
+      "B": "Sundarpur",
+      "C": "Mano Majra",
+      "D": "Mayapore",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Mano Majra's railway routines are disrupted by trains bearing the dead.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Train to Pakistan",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0094",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A border village is transformed by Partition violence.",
+    "options": {
+      "A": "Train to Pakistan",
+      "B": "The Shadow Lines",
+      "C": "Gitanjali (English collection)",
+      "D": "Kanthapura",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Train to Pakistan fits this clue. Mano Majra's railway routines are disrupted by trains bearing the dead.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Train to Pakistan",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0095",
+    "subtopic": "Tughlaq",
+    "stem": "In Tughlaq, where does the ruler attempt to move the capital from Delhi?",
+    "options": {
+      "A": "Agra",
+      "B": "Daulatabad",
+      "C": "Lucknow",
+      "D": "Patna",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The enforced movement to Daulatabad dramatises the cost of abstract political plans.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Tughlaq",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0096",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An idealistic ruler's policies deteriorate into disorder.",
+    "options": {
+      "A": "Gitanjali (English collection)",
+      "B": "The God of Small Things",
+      "C": "Train to Pakistan",
+      "D": "Tughlaq",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Tughlaq fits this clue. The enforced movement to Daulatabad dramatises the cost of abstract political plans.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Tughlaq",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0097",
+    "subtopic": "The White Tiger",
+    "stem": "In The White Tiger, which occupation gives Balram close access to his employer's private world?",
+    "options": {
+      "A": "Doctor",
+      "B": "Teacher",
+      "C": "Driver",
+      "D": "Accountant",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Working as a chauffeur lets Balram observe class privilege from inside the household.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The White Tiger",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0098",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An entrepreneur addresses a visiting Chinese premier in letters.",
+    "options": {
+      "A": "The White Tiger",
+      "B": "Train to Pakistan",
+      "C": "The Guide",
+      "D": "Untouchable",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The White Tiger fits this clue. Working as a chauffeur lets Balram observe class privilege from inside the household.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The White Tiger",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0099",
+    "subtopic": "Gitanjali (English collection)",
+    "stem": "In Gitanjali (English collection), who wrote the famous introduction to the English collection?",
+    "options": {
+      "A": "W H Auden",
+      "B": "Ezra Pound",
+      "C": "T S Eliot",
+      "D": "W B Yeats",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Yeats introduced Tagore's English devotional collection to readers.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Gitanjali (English collection)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "Indian English & Postcolonial Literature",
+    "chapterId": "literature-18",
+    "chapterTitle": "Subchapter E: Indian English Masters & Sahitya Akademi / Booker Landmarks",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0100",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A sequence of devotional offerings addresses a divine presence.",
+    "options": {
+      "A": "The White Tiger",
+      "B": "Gitanjali (English collection)",
+      "C": "The Shadow Lines",
+      "D": "Train to Pakistan",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Gitanjali (English collection) fits this clue. Yeats introduced Tagore's English devotional collection to readers.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Gitanjali (English collection)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0101",
+    "subtopic": "The Scarlet Letter",
+    "stem": "In The Scarlet Letter, what is the name of Hester's daughter?",
+    "options": {
+      "A": "Faith",
+      "B": "Phoebe",
+      "C": "Pearl",
+      "D": "Esther",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Pearl embodies the living consequences of the relationship the community condemns.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Scarlet Letter",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0102",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A public emblem of shame acquires changing meanings in a Puritan community.",
+    "options": {
+      "A": "The Scarlet Letter",
+      "B": "The Grapes of Wrath",
+      "C": "The Great Gatsby",
+      "D": "Adventures of Huckleberry Finn",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Scarlet Letter fits this clue. Pearl embodies the living consequences of the relationship the community condemns.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Scarlet Letter",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0103",
+    "subtopic": "Moby-Dick",
+    "stem": "In Moby-Dick, which vessel carries Ishmael on the central voyage?",
+    "options": {
+      "A": "Delight",
+      "B": "Pequod",
+      "C": "Jeroboam",
+      "D": "Rachel",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Ahab commands the Pequod in pursuit of the white whale.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Moby-Dick",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0104",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A commercial whaling voyage becomes a captain's private quest.",
+    "options": {
+      "A": "Death of a Salesman",
+      "B": "The Scarlet Letter",
+      "C": "The Great Gatsby",
+      "D": "Moby-Dick",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Moby-Dick fits this clue. Ahab commands the Pequod in pursuit of the white whale.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Moby-Dick",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0105",
+    "subtopic": "Adventures of Huckleberry Finn",
+    "stem": "In Adventures of Huckleberry Finn, which companion seeks freedom on the river?",
+    "options": {
+      "A": "Tom Sawyer",
+      "B": "Pap Finn",
+      "C": "The Duke",
+      "D": "Jim",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Huck's friendship with Jim challenges the morality taught by slaveholding society.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Adventures of Huckleberry Finn",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0106",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A raft journey tests a boy's inherited ideas about slavery.",
+    "options": {
+      "A": "Moby-Dick",
+      "B": "The Grapes of Wrath",
+      "C": "Adventures of Huckleberry Finn",
+      "D": "Beloved",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Adventures of Huckleberry Finn fits this clue. Huck's friendship with Jim challenges the morality taught by slaveholding society.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Adventures of Huckleberry Finn",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0107",
+    "subtopic": "The Great Gatsby",
+    "stem": "In The Great Gatsby, who narrates the summer's events retrospectively?",
+    "options": {
+      "A": "Jay Gatsby",
+      "B": "Nick Carraway",
+      "C": "Tom Buchanan",
+      "D": "George Wilson",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Nick is both neighbour and retrospective observer of Gatsby.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Great Gatsby",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0108",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A distant green light condenses a millionaire's hopes.",
+    "options": {
+      "A": "The Great Gatsby",
+      "B": "A Streetcar Named Desire",
+      "C": "Death of a Salesman",
+      "D": "Moby-Dick",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Great Gatsby fits this clue. Nick is both neighbour and retrospective observer of Gatsby.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Great Gatsby",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0109",
+    "subtopic": "The Grapes of Wrath",
+    "stem": "In The Grapes of Wrath, which state is the Joads' destination?",
+    "options": {
+      "A": "California",
+      "B": "Vermont",
+      "C": "Maine",
+      "D": "Florida",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The promise of agricultural work draws the family west from Oklahoma.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Grapes of Wrath",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0110",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A displaced farming family heads west during the Depression.",
+    "options": {
+      "A": "Moby-Dick",
+      "B": "The Great Gatsby",
+      "C": "Death of a Salesman",
+      "D": "The Grapes of Wrath",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Grapes of Wrath fits this clue. The promise of agricultural work draws the family west from Oklahoma.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Grapes of Wrath",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0111",
+    "subtopic": "Death of a Salesman",
+    "stem": "In Death of a Salesman, which son confronts the family's inflated picture of success after a failed business meeting?",
+    "options": {
+      "A": "Howard",
+      "B": "Happy",
+      "C": "Biff",
+      "D": "Bernard",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Biff's failed visit to Oliver forces him to confront illusions about his past.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Death of a Salesman",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0112",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A travelling worker's memories keep interrupting his final day.",
+    "options": {
+      "A": "Beloved",
+      "B": "Death of a Salesman",
+      "C": "Adventures of Huckleberry Finn",
+      "D": "Moby-Dick",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Death of a Salesman fits this clue. Biff's failed visit to Oliver forces him to confront illusions about his past.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Death of a Salesman",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0113",
+    "subtopic": "A Streetcar Named Desire",
+    "stem": "In A Streetcar Named Desire, who is married to Stella?",
+    "options": {
+      "A": "Stanley Kowalski",
+      "B": "Steve Hubbell",
+      "C": "Allan Grey",
+      "D": "Mitch",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Stanley's conflict with Blanche takes place in the home he shares with Stella.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · A Streetcar Named Desire",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0114",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A fading Southern belle arrives at her sister's New Orleans apartment.",
+    "options": {
+      "A": "The Old Man and the Sea",
+      "B": "A Streetcar Named Desire",
+      "C": "Moby-Dick",
+      "D": "Adventures of Huckleberry Finn",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A Streetcar Named Desire fits this clue. Stanley's conflict with Blanche takes place in the home he shares with Stella.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · A Streetcar Named Desire",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0115",
+    "subtopic": "Beloved",
+    "stem": "In Beloved, what is the number of Sethe's house on Bluestone Road?",
+    "options": {
+      "A": "451",
+      "B": "106",
+      "C": "124",
+      "D": "221",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The numbered house is introduced as a presence shaped by the family's past.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Beloved",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0116",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A haunting brings the suppressed memory of slavery into a household.",
+    "options": {
+      "A": "Adventures of Huckleberry Finn",
+      "B": "The Scarlet Letter",
+      "C": "The Grapes of Wrath",
+      "D": "Beloved",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Beloved fits this clue. The numbered house is introduced as a presence shaped by the family's past.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · Beloved",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0117",
+    "subtopic": "The Old Man and the Sea",
+    "stem": "In The Old Man and the Sea, which fish does Santiago hook far offshore?",
+    "options": {
+      "A": "Sardine",
+      "B": "Tuna",
+      "C": "Swordfish",
+      "D": "Marlin",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The long struggle is with a marlin whose flesh is later stripped by sharks.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Old Man and the Sea",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0118",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. An ageing fisherman returns with the skeleton of a great catch.",
+    "options": {
+      "A": "The Grapes of Wrath",
+      "B": "The Old Man and the Sea",
+      "C": "Beloved",
+      "D": "Moby-Dick",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Old Man and the Sea fits this clue. The long struggle is with a marlin whose flesh is later stripped by sharks.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Old Man and the Sea",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0119",
+    "subtopic": "The Glass Menagerie",
+    "stem": "In The Glass Menagerie, which ornament loses its horn during a dance?",
+    "options": {
+      "A": "A porcelain bull",
+      "B": "A glass stag",
+      "C": "A glass unicorn",
+      "D": "A wooden goat",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The damaged unicorn temporarily resembles ordinary horses, echoing Laura's brief connection with Jim.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Glass Menagerie",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "literature",
+    "topic": "American Literature",
+    "chapterId": "literature-19",
+    "chapterTitle": "Subchapter F: American Literature — Deep Author & Movement Study",
+    "levels": [
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "sectionLabel": "English Literature",
+    "id": "TRE-X31-LITERATURE-0120",
+    "subtopic": "Work identification",
+    "stem": "Identify the work from this narrative or poetic clue. A narrator presents his family history as a memory play.",
+    "options": {
+      "A": "The Glass Menagerie",
+      "B": "The Great Gatsby",
+      "C": "Adventures of Huckleberry Finn",
+      "D": "Beloved",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Glass Menagerie fits this clue. The damaged unicorn temporarily resembles ordinary horses, echoing Laura's brief connection with Jim.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original close-reading exercise · The Glass Menagerie",
+    "verificationStatus": "needs-review"
   }
 ]

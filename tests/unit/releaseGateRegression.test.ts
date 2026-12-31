@@ -71,7 +71,7 @@ describe('Release 1 Gate Regressions', () => {
     };
     const r2 = matrix.chapters.filter((c) => !c.isSeriesOverview && c.textbook === 'Rainbow II');
     expect(r2.length).toBe(21);
-    expect(matrix.realChapterCount).toBe(188);
+    expect(matrix.realChapterCount).toBe(187);
     for (const ch of r2) {
       expect(ch.existingMcqCount, `${ch.chapterId} has < 50 MCQs`).toBeGreaterThanOrEqual(50);
     }

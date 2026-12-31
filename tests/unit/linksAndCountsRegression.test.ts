@@ -38,7 +38,10 @@ describe('Findings 03 & 04 — Lesson Practice Links, Exact Matrix Counts & Zero
       'all',
       lesson!.practiceFilter!.chapterId!,
     );
-    expect(res.matchingQuestions.map((q) => q.id)).toEqual(['V4-TXT-0138']);
+    const ids = res.matchingQuestions.map((q) => q.id);
+    expect(ids).toContain('V4-TXT-0138');
+    expect(ids.length).toBe(10);
+    expect(res.matchingQuestions.every((q) => q.chapterId === lesson!.practiceFilter!.chapterId)).toBe(true);
   });
 
   it('never silently broadens an explicit missing chapter filter to the entire bank', () => {

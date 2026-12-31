@@ -7439,5 +7439,4175 @@
     "board": "Bihar SCERT",
     "schoolClass": "Class 6-8",
     "textbook": "Radiance"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-environment-trees",
+    "chapterTitle": "Environment & Trees",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0001",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Environment & Trees”, consider this observation. Roots bind loose soil on a slope. Which reading best explains its significance?",
+    "options": {
+      "A": "Learning can connect cultures across frontiers",
+      "B": "Emotional pain can persist after dismissal",
+      "C": "Bodily exhaustion exposes the human cost of transport",
+      "D": "Vegetation can reduce erosion",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Roots bind loose soil on a slope. A leafy canopy intercepts falling rain. These details support the following reading — vegetation can reduce erosion.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Environment & Trees (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-environment-trees",
+    "chapterTitle": "Environment & Trees",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0002",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A leafy canopy intercepts falling rain.",
+    "options": {
+      "A": "Indian English Drama/Novel",
+      "B": "Environment & Trees",
+      "C": "What Is Wrong with Indian Films",
+      "D": "The Pace for Living",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Environment & Trees fits the clue. Roots bind loose soil on a slope.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Environment & Trees (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-environment-trees",
+    "chapterTitle": "Environment & Trees",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0003",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Environment & Trees”, what does “intercepts” mean? “A leafy canopy intercepts falling rain.”",
+    "options": {
+      "A": "limitation",
+      "B": "devises",
+      "C": "catches on its way",
+      "D": "young animal",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “intercepts” means “catches on its way”. The context is the following idea — a leafy canopy intercepts falling rain.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Environment & Trees (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0004",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Harvesting Rain”, consider this observation. A rooftop channel leads to a storage tank. Which reading best explains its significance?",
+    "options": {
+      "A": "Seasonal rainfall can support later water needs",
+      "B": "Editorial consistency can motivate a spelling change",
+      "C": "Vegetation can reduce erosion",
+      "D": "English changed substantially between literary periods",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A rooftop channel leads to a storage tank. A recharge pit allows runoff to soak into the ground. These details support the following reading — seasonal rainfall can support later water needs.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Harvesting Rain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0005",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A recharge pit allows runoff to soak into the ground.",
+    "options": {
+      "A": "Nalanda & Bihar Heritage",
+      "B": "Harvesting Rain",
+      "C": "What Is Wrong with Indian Films",
+      "D": "Environment & Trees",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Harvesting Rain fits the clue. A rooftop channel leads to a storage tank.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Harvesting Rain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0006",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Harvesting Rain”, what does “runoff” mean? “A recharge pit allows runoff to soak into the ground.”",
+    "options": {
+      "A": "artificial",
+      "B": "dependence on circumstances",
+      "C": "water flowing over land",
+      "D": "brings to life",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “runoff” means “water flowing over land”. The context is the following idea — a recharge pit allows runoff to soak into the ground.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Harvesting Rain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-nalanda-bihar-heritage",
+    "chapterTitle": "Nalanda & Bihar Heritage",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0007",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Nalanda & Bihar Heritage”, consider this observation. Scholars travel from distant regions to study in Bihar. Which reading best explains its significance?",
+    "options": {
+      "A": "Self-deprecation softens a critique of haste",
+      "B": "Cultural authenticity matters more than imitation",
+      "C": "Genre shapes how actions reach an audience",
+      "D": "Learning can connect cultures across frontiers",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Scholars travel from distant regions to study in Bihar. An ancient monastic university attracts foreign students. These details support the following reading — learning can connect cultures across frontiers.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Nalanda & Bihar Heritage (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-nalanda-bihar-heritage",
+    "chapterTitle": "Nalanda & Bihar Heritage",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0008",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? An ancient monastic university attracts foreign students.",
+    "options": {
+      "A": "What Is Wrong with Indian Films",
+      "B": "Nalanda & Bihar Heritage",
+      "C": "The Pace for Living",
+      "D": "Old, Middle & Modern English",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Nalanda & Bihar Heritage fits the clue. Scholars travel from distant regions to study in Bihar.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Nalanda & Bihar Heritage (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-nalanda-bihar-heritage",
+    "chapterTitle": "Nalanda & Bihar Heritage",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0009",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Nalanda & Bihar Heritage”, what does “frontiers” mean? “Learning can connect cultures across frontiers.”",
+    "options": {
+      "A": "testable proposals",
+      "B": "flourish",
+      "C": "borders",
+      "D": "challenges",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “frontiers” means “borders”. The context is the following idea — learning can connect cultures across frontiers.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Radiance · Nalanda & Bihar Heritage (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-tansen",
+    "chapterTitle": "Tansen",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0010",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Tansen”, consider this observation. A singer prepares others to perform Raga Megh. Which reading best explains its significance?",
+    "options": {
+      "A": "Conversation challenges internalised social exclusion",
+      "B": "Personal testimony connects distinct forms of discrimination",
+      "C": "Hasty judgment destroys a loyal protector",
+      "D": "Foresight helps counter the danger of a performance",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A singer prepares others to perform Raga Megh. A royal musician faces a hazardous demand to sing Deepak. These details support the following reading — foresight helps counter the danger of a performance.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · Tansen (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-tansen",
+    "chapterTitle": "Tansen",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0011",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A royal musician faces a hazardous demand to sing Deepak.",
+    "options": {
+      "A": "Tansen",
+      "B": "A Game of Chance",
+      "C": "The Third Level",
+      "D": "A House, A Home",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Tansen fits the clue. A singer prepares others to perform Raga Megh.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · Tansen (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-tansen",
+    "chapterTitle": "Tansen",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0012",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Tansen”, what does “hazardous” mean? “A royal musician faces a hazardous demand to sing Deepak.”",
+    "options": {
+      "A": "dangerous",
+      "B": "being alone",
+      "C": "extreme fatigue",
+      "D": "undertakes",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “hazardous” means “dangerous”. The context is the following idea — a royal musician faces a hazardous demand to sing Deepak.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · Tansen (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-friendly-mongoose",
+    "chapterTitle": "The Friendly Mongoose",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0013",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Friendly Mongoose”, consider this observation. A mother acts on seeing a bloodstained animal. Which reading best explains its significance?",
+    "options": {
+      "A": "Staged success can lure observers into a dishonest game",
+      "B": "Relationships transform shelter into a home",
+      "C": "Hasty judgment destroys a loyal protector",
+      "D": "Attempts to control fate bring about ironic defeat",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A mother acts on seeing a bloodstained animal. A dead snake reveals how a baby was saved. These details support the following reading — hasty judgment destroys a loyal protector.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · The Friendly Mongoose (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-friendly-mongoose",
+    "chapterTitle": "The Friendly Mongoose",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0014",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A dead snake reveals how a baby was saved.",
+    "options": {
+      "A": "An Indian-American Woman in Space: Kalpana Chawla",
+      "B": "The Tiger King",
+      "C": "The Shepherd’s Treasure",
+      "D": "The Friendly Mongoose",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Friendly Mongoose fits the clue. A mother acts on seeing a bloodstained animal.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · The Friendly Mongoose (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-friendly-mongoose",
+    "chapterTitle": "The Friendly Mongoose",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0015",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Friendly Mongoose”, what does “hasty” mean? “Hasty judgment destroys a loyal protector.”",
+    "options": {
+      "A": "devises",
+      "B": "premature",
+      "C": "unfortunate events",
+      "D": "undertakes",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “hasty” means “premature”. The context is the following idea — hasty judgment destroys a loyal protector.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · The Friendly Mongoose (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-shepherd",
+    "chapterTitle": "The Shepherd’s Treasure",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0016",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Shepherd’s Treasure”, consider this observation. A governor keeps an old blanket in a chest. Which reading best explains its significance?",
+    "options": {
+      "A": "A humble possession guards against pride",
+      "B": "Relationships transform shelter into a home",
+      "C": "Staged success can lure observers into a dishonest game",
+      "D": "Professional duty conflicts with wartime allegiance",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A governor keeps an old blanket in a chest. Suspicious officials discover no treasure in a shepherd's box. These details support the following reading — a humble possession guards against pride.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · The Shepherd’s Treasure (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-shepherd",
+    "chapterTitle": "The Shepherd’s Treasure",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0017",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Suspicious officials discover no treasure in a shepherd's box.",
+    "options": {
+      "A": "The Friendly Mongoose",
+      "B": "A House, A Home",
+      "C": "An Indian-American Woman in Space: Kalpana Chawla",
+      "D": "The Shepherd’s Treasure",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Shepherd’s Treasure fits the clue. A governor keeps an old blanket in a chest.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · The Shepherd’s Treasure (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-shepherd",
+    "chapterTitle": "The Shepherd’s Treasure",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0018",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Shepherd’s Treasure”, what does “humble” mean? “A humble possession guards against pride.”",
+    "options": {
+      "A": "overstate",
+      "B": "modest",
+      "C": "capacity to act",
+      "D": "captivity",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “humble” means “modest”. The context is the following idea — a humble possession guards against pride.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · A Pact with the Sun · The Shepherd’s Treasure (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-a-house-a-home",
+    "chapterTitle": "A House, A Home",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0019",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “A House, A Home”, consider this observation. Building materials give way to acts of care. Which reading best explains its significance?",
+    "options": {
+      "A": "Filial care earns an exceptional reward",
+      "B": "A small gesture can repair a disproportionate conflict",
+      "C": "Relationships transform shelter into a home",
+      "D": "Responsibility can override personal loyalty",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Building materials give way to acts of care. Bricks and roofs are contrasted with unselfish acts. These details support the following reading — relationships transform shelter into a home.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · A House, A Home (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-a-house-a-home",
+    "chapterTitle": "A House, A Home",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0020",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Bricks and roofs are contrasted with unselfish acts.",
+    "options": {
+      "A": "Fair Play",
+      "B": "A Game of Chance",
+      "C": "Beauty",
+      "D": "A House, A Home",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A House, A Home fits the clue. Building materials give way to acts of care.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · A House, A Home (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-a-house-a-home",
+    "chapterTitle": "A House, A Home",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0021",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “A House, A Home”, what does “shelter” mean? “Relationships transform shelter into a home.”",
+    "options": {
+      "A": "narrow shelf of rock",
+      "B": "a protective dwelling",
+      "C": "military",
+      "D": "jealous",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “shelter” means “a protective dwelling”. The context is the following idea — relationships transform shelter into a home.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · A House, A Home (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-an-indian-american-woman-in-space-kalpana-chawla",
+    "chapterTitle": "An Indian-American Woman in Space: Kalpana Chawla",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0022",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “An Indian-American Woman in Space: Kalpana Chawla”, consider this observation. A girl from Karnal pursues aeronautical engineering. Which reading best explains its significance?",
+    "options": {
+      "A": "Freedom looks attractive when seen from outside a job",
+      "B": "Aesthetic experience includes ethical conduct",
+      "C": "Ambition can cross geographical boundaries",
+      "D": "Staged success can lure observers into a dishonest game",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A girl from Karnal pursues aeronautical engineering. An astronaut of Indian origin flies aboard Columbia. These details support the following reading — ambition can cross geographical boundaries.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · An Indian-American Woman in Space: Kalpana Chawla (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-an-indian-american-woman-in-space-kalpana-chawla",
+    "chapterTitle": "An Indian-American Woman in Space: Kalpana Chawla",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0023",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? An astronaut of Indian origin flies aboard Columbia.",
+    "options": {
+      "A": "An Indian-American Woman in Space: Kalpana Chawla",
+      "B": "Fair Play",
+      "C": "The Kite",
+      "D": "The Banyan Tree",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "An Indian-American Woman in Space: Kalpana Chawla fits the clue. A girl from Karnal pursues aeronautical engineering.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · An Indian-American Woman in Space: Kalpana Chawla (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-an-indian-american-woman-in-space-kalpana-chawla",
+    "chapterTitle": "An Indian-American Woman in Space: Kalpana Chawla",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0024",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “An Indian-American Woman in Space: Kalpana Chawla”, what does “pursues” mean? “A girl from Karnal pursues aeronautical engineering.”",
+    "options": {
+      "A": "restore value to",
+      "B": "literary form",
+      "C": "extreme fatigue",
+      "D": "undertakes",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “pursues” means “undertakes”. The context is the following idea — a girl from Karnal pursues aeronautical engineering.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · An Indian-American Woman in Space: Kalpana Chawla (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-fair-play",
+    "chapterTitle": "Fair Play",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0025",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Fair Play”, consider this observation. A friend gives a verdict against his companion. Which reading best explains its significance?",
+    "options": {
+      "A": "Responsibility can override personal loyalty",
+      "B": "Ambition can cross geographical boundaries",
+      "C": "Staged success can lure observers into a dishonest game",
+      "D": "Filial care earns an exceptional reward",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A friend gives a verdict against his companion. Jumman and Algu exchange roles in village arbitration. These details support the following reading — responsibility can override personal loyalty.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Fair Play (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-fair-play",
+    "chapterTitle": "Fair Play",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0026",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Jumman and Algu exchange roles in village arbitration.",
+    "options": {
+      "A": "A House, A Home",
+      "B": "Fair Play",
+      "C": "How the Dog Found Himself a New Master!",
+      "D": "The Banyan Tree",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Fair Play fits the clue. A friend gives a verdict against his companion.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Fair Play (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-fair-play",
+    "chapterTitle": "Fair Play",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0027",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Fair Play”, what does “verdict” mean? “A friend gives a verdict against his companion.”",
+    "options": {
+      "A": "decision",
+      "B": "prevents",
+      "C": "used",
+      "D": "the ancient past",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “verdict” means “decision”. The context is the following idea — a friend gives a verdict against his companion.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Fair Play (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-how-the-dog-found-himself-a-new-master",
+    "chapterTitle": "How the Dog Found Himself a New Master!",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0028",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “How the Dog Found Himself a New Master!”, consider this observation. An animal repeatedly changes masters. Which reading best explains its significance?",
+    "options": {
+      "A": "Freedom looks attractive when seen from outside a job",
+      "B": "A sheltered viewpoint turns nature into a live spectacle",
+      "C": "The search for security depends on perceived strength",
+      "D": "Staged success can lure observers into a dishonest game",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "An animal repeatedly changes masters. A dog moves from a wolf to increasingly powerful protectors. These details support the following reading — the search for security depends on perceived strength.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · How the Dog Found Himself a New Master! (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-how-the-dog-found-himself-a-new-master",
+    "chapterTitle": "How the Dog Found Himself a New Master!",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0029",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A dog moves from a wolf to increasingly powerful protectors.",
+    "options": {
+      "A": "An Indian-American Woman in Space: Kalpana Chawla",
+      "B": "The Kite",
+      "C": "Taro’s Reward",
+      "D": "How the Dog Found Himself a New Master!",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "How the Dog Found Himself a New Master! fits the clue. An animal repeatedly changes masters.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · How the Dog Found Himself a New Master! (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-how-the-dog-found-himself-a-new-master",
+    "chapterTitle": "How the Dog Found Himself a New Master!",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0030",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “How the Dog Found Himself a New Master!”, what does “perceived” mean? “The search for security depends on perceived strength.”",
+    "options": {
+      "A": "believed to exist",
+      "B": "varying with the time of year",
+      "C": "distrust",
+      "D": "first-hand account",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “perceived” means “believed to exist”. The context is the following idea — the search for security depends on perceived strength.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · How the Dog Found Himself a New Master! (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-taro",
+    "chapterTitle": "Taro’s Reward",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0031",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Taro’s Reward”, consider this observation. A waterfall yields a special drink to a devoted son. Which reading best explains its significance?",
+    "options": {
+      "A": "Aesthetic experience includes ethical conduct",
+      "B": "Filial care earns an exceptional reward",
+      "C": "Responsibility can override personal loyalty",
+      "D": "Relationships transform shelter into a home",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A waterfall yields a special drink to a devoted son. Greedy neighbours find ordinary water instead of sake. These details support the following reading — filial care earns an exceptional reward.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Taro’s Reward (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-taro",
+    "chapterTitle": "Taro’s Reward",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0032",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Greedy neighbours find ordinary water instead of sake.",
+    "options": {
+      "A": "The Kite",
+      "B": "Vocation",
+      "C": "Taro’s Reward",
+      "D": "The Banyan Tree",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Taro’s Reward fits the clue. A waterfall yields a special drink to a devoted son.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Taro’s Reward (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-taro",
+    "chapterTitle": "Taro’s Reward",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0033",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Taro’s Reward”, what does “filial” mean? “Filial care earns an exceptional reward.”",
+    "options": {
+      "A": "discussion to reach agreement",
+      "B": "excessively proud of appearance",
+      "C": "quick at finding solutions",
+      "D": "relating to a child’s duty to parents",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “filial” means “relating to a child’s duty to parents”. The context is the following idea — filial care earns an exceptional reward.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Taro’s Reward (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-banyan-tree",
+    "chapterTitle": "The Banyan Tree",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0034",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Banyan Tree”, consider this observation. A child watches a struggle from a leafy perch. Which reading best explains its significance?",
+    "options": {
+      "A": "A sheltered viewpoint turns nature into a live spectacle",
+      "B": "Filial care earns an exceptional reward",
+      "C": "Ambition can cross geographical boundaries",
+      "D": "A small gesture can repair a disproportionate conflict",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A child watches a struggle from a leafy perch. A mongoose confronts a cobra as birds intervene. These details support the following reading — a sheltered viewpoint turns nature into a live spectacle.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Banyan Tree (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-banyan-tree",
+    "chapterTitle": "The Banyan Tree",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0035",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A mongoose confronts a cobra as birds intervene.",
+    "options": {
+      "A": "Vocation",
+      "B": "The Banyan Tree",
+      "C": "Fair Play",
+      "D": "The Quarrel",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Banyan Tree fits the clue. A child watches a struggle from a leafy perch.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Banyan Tree (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-banyan-tree",
+    "chapterTitle": "The Banyan Tree",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0036",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Banyan Tree”, what does “perch” mean? “A child watches a struggle from a leafy perch.”",
+    "options": {
+      "A": "military",
+      "B": "one who disagrees",
+      "C": "public estimation",
+      "D": "elevated resting place",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “perch” means “elevated resting place”. The context is the following idea — a child watches a struggle from a leafy perch.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Banyan Tree (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-kite",
+    "chapterTitle": "The Kite",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0037",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Kite”, consider this observation. A flying toy is likened to a sailing vessel. Which reading best explains its significance?",
+    "options": {
+      "A": "A sheltered viewpoint turns nature into a live spectacle",
+      "B": "Delegating work ironically creates independent study habits",
+      "C": "Comparison makes invisible air currents imaginable",
+      "D": "Aesthetic experience includes ethical conduct",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A flying toy is likened to a sailing vessel. A once graceful flyer becomes ragged in a tree. These details support the following reading — comparison makes invisible air currents imaginable.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Kite (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-kite",
+    "chapterTitle": "The Kite",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0038",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A once graceful flyer becomes ragged in a tree.",
+    "options": {
+      "A": "The Kite",
+      "B": "Taro’s Reward",
+      "C": "Whatif",
+      "D": "The Banyan Tree",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Kite fits the clue. A flying toy is likened to a sailing vessel.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Kite (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-kite",
+    "chapterTitle": "The Kite",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0039",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Kite”, what does “ragged” mean? “A once graceful flyer becomes ragged in a tree.”",
+    "options": {
+      "A": "sympathetic concern",
+      "B": "lack of concern",
+      "C": "torn and frayed",
+      "D": "young animal",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “ragged” means “torn and frayed”. The context is the following idea — a once graceful flyer becomes ragged in a tree.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Kite (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-quarrel",
+    "chapterTitle": "The Quarrel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0040",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Quarrel”, consider this observation. A sibling reaches out before bedtime. Which reading best explains its significance?",
+    "options": {
+      "A": "The search for security depends on perceived strength",
+      "B": "Responsibility can override personal loyalty",
+      "C": "Curiosity challenges an idealised picture of adults",
+      "D": "A small gesture can repair a disproportionate conflict",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A sibling reaches out before bedtime. An argument grows until an afternoon feels spoiled. These details support the following reading — a small gesture can repair a disproportionate conflict.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Quarrel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-quarrel",
+    "chapterTitle": "The Quarrel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0041",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? An argument grows until an afternoon feels spoiled.",
+    "options": {
+      "A": "Taro’s Reward",
+      "B": "The Quarrel",
+      "C": "Where Do All the Teachers Go?",
+      "D": "Whatif",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Quarrel fits the clue. A sibling reaches out before bedtime.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Quarrel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-the-quarrel",
+    "chapterTitle": "The Quarrel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0042",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Quarrel”, what does “conflict” mean? “A small gesture can repair a disproportionate conflict.”",
+    "options": {
+      "A": "brothers or sisters",
+      "B": "duties",
+      "C": "disagreement",
+      "D": "makes up",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “conflict” means “disagreement”. The context is the following idea — a small gesture can repair a disproportionate conflict.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · The Quarrel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-vocation",
+    "chapterTitle": "Vocation",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0043",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Vocation”, consider this observation. A schoolchild envies a hawker and a watchman. Which reading best explains its significance?",
+    "options": {
+      "A": "Freedom looks attractive when seen from outside a job",
+      "B": "Multiple voices resist a single model of ability",
+      "C": "A sheltered viewpoint turns nature into a live spectacle",
+      "D": "A small gesture can repair a disproportionate conflict",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A schoolchild envies a hawker and a watchman. A gardener appears free to dig without reprimand. These details support the following reading — freedom looks attractive when seen from outside a job.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Vocation (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-vocation",
+    "chapterTitle": "Vocation",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0044",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A gardener appears free to dig without reprimand.",
+    "options": {
+      "A": "Where Do All the Teachers Go?",
+      "B": "Vocation",
+      "C": "Who Did Patrick’s Homework?",
+      "D": "Who I Am",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Vocation fits the clue. A schoolchild envies a hawker and a watchman.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Vocation (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-vocation",
+    "chapterTitle": "Vocation",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0045",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Vocation”, what does “reprimand” mean? “A gardener appears free to dig without reprimand.”",
+    "options": {
+      "A": "false impression",
+      "B": "being shut out",
+      "C": "appeal",
+      "D": "scolding",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “reprimand” means “scolding”. The context is the following idea — a gardener appears free to dig without reprimand.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Vocation (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-who-did-patrick",
+    "chapterTitle": "Who Did Patrick’s Homework?",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0046",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Who Did Patrick’s Homework?”, consider this observation. An elf constantly requests help with assignments. Which reading best explains its significance?",
+    "options": {
+      "A": "Repeated speculation gives anxiety a rhythm",
+      "B": "The search for security depends on perceived strength",
+      "C": "Filial care earns an exceptional reward",
+      "D": "Delegating work ironically creates independent study habits",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "An elf constantly requests help with assignments. A boy earns better grades while believing magic did the work. These details support the following reading — delegating work ironically creates independent study habits.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Who Did Patrick’s Homework? (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-who-did-patrick",
+    "chapterTitle": "Who Did Patrick’s Homework?",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0047",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A boy earns better grades while believing magic did the work.",
+    "options": {
+      "A": "The Kite",
+      "B": "Taro’s Reward",
+      "C": "Who Did Patrick’s Homework?",
+      "D": "The Banyan Tree",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Who Did Patrick’s Homework? fits the clue. An elf constantly requests help with assignments.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Who Did Patrick’s Homework? (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Honeysuckle",
+    "chapterId": "ncert-class-6-honeysuckle-who-did-patrick",
+    "chapterTitle": "Who Did Patrick’s Homework?",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "Honeysuckle",
+    "id": "TRE-X31-TEXTBOOKS-68-0048",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Who Did Patrick’s Homework?”, what does “delegating” mean? “Delegating work ironically creates independent study habits.”",
+    "options": {
+      "A": "corresponding partner",
+      "B": "the ancient past",
+      "C": "playfully troublesome",
+      "D": "assigning to someone else",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “delegating” means “assigning to someone else”. The context is the following idea — delegating work ironically creates independent study habits.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeysuckle · Who Did Patrick’s Homework? (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-bringing-up-kari",
+    "chapterTitle": "Bringing Up Kari",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0049",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Bringing Up Kari”, consider this observation. A young elephant steals bananas unnoticed. Which reading best explains its significance?",
+    "options": {
+      "A": "Personal captivity can deepen sympathy for confined creatures",
+      "B": "Coordination enables a small community to thrive",
+      "C": "Innocent appearances can misdirect suspicion",
+      "D": "Multiple voices resist a single model of ability",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A young elephant steals bananas unnoticed. Kari learns commands and helps rescue a drowning boy. These details support the following reading — innocent appearances can misdirect suspicion.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Bringing Up Kari (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-bringing-up-kari",
+    "chapterTitle": "Bringing Up Kari",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0050",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Kari learns commands and helps rescue a drowning boy.",
+    "options": {
+      "A": "Bringing Up Kari",
+      "B": "I Want Something in a Cage",
+      "C": "Who Did Patrick’s Homework?",
+      "D": "Who I Am",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Bringing Up Kari fits the clue. A young elephant steals bananas unnoticed.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Bringing Up Kari (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-bringing-up-kari",
+    "chapterTitle": "Bringing Up Kari",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0051",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Bringing Up Kari”, what does “suspicion” mean? “Innocent appearances can misdirect suspicion.”",
+    "options": {
+      "A": "keeps intact",
+      "B": "distrust",
+      "C": "disagreement",
+      "D": "restore value to",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “suspicion” means “distrust”. The context is the following idea — innocent appearances can misdirect suspicion.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Bringing Up Kari (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-chandni",
+    "chapterTitle": "Chandni",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0052",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Chandni”, consider this observation. A goat chooses the hills despite a wolf. Which reading best explains its significance?",
+    "options": {
+      "A": "Personal captivity can deepen sympathy for confined creatures",
+      "B": "Curiosity challenges an idealised picture of adults",
+      "C": "Delegating work ironically creates independent study habits",
+      "D": "Freedom can outweigh the promise of safety",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A goat chooses the hills despite a wolf. An old bird disputes the apparent result of a fight. These details support the following reading — freedom can outweigh the promise of safety.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Chandni (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-chandni",
+    "chapterTitle": "Chandni",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0053",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? An old bird disputes the apparent result of a fight.",
+    "options": {
+      "A": "Golu Grows a Nose",
+      "B": "Chandni",
+      "C": "Who Did Patrick’s Homework?",
+      "D": "I Want Something in a Cage",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Chandni fits the clue. A goat chooses the hills despite a wolf.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Chandni (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-chandni",
+    "chapterTitle": "Chandni",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0054",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Chandni”, what does “disputes” mean? “An old bird disputes the apparent result of a fight.”",
+    "options": {
+      "A": "challenges",
+      "B": "disagreement",
+      "C": "leads",
+      "D": "drink",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “disputes” means “challenges”. The context is the following idea — an old bird disputes the apparent result of a fight.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Chandni (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-golu-grows-a-nose",
+    "chapterTitle": "Golu Grows a Nose",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0055",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Golu Grows a Nose”, consider this observation. A curious animal asks what a crocodile eats. Which reading best explains its significance?",
+    "options": {
+      "A": "Compassion collides with the rules of ownership",
+      "B": "Coordination enables a small community to thrive",
+      "C": "Freedom can outweigh the promise of safety",
+      "D": "An unexpected danger produces a useful adaptation",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A curious animal asks what a crocodile eats. A python helps during a tug that stretches a nose. These details support the following reading — an unexpected danger produces a useful adaptation.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Golu Grows a Nose (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-golu-grows-a-nose",
+    "chapterTitle": "Golu Grows a Nose",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0056",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A python helps during a tug that stretches a nose.",
+    "options": {
+      "A": "Who I Am",
+      "B": "A Gift of Chappals",
+      "C": "Golu Grows a Nose",
+      "D": "Chivvy",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Golu Grows a Nose fits the clue. A curious animal asks what a crocodile eats.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Golu Grows a Nose (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-golu-grows-a-nose",
+    "chapterTitle": "Golu Grows a Nose",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0057",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Golu Grows a Nose”, what does “adaptation” mean? “An unexpected danger produces a useful adaptation.”",
+    "options": {
+      "A": "distrust",
+      "B": "energy and life",
+      "C": "generous welcome",
+      "D": "useful change",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “adaptation” means “useful change”. The context is the following idea — an unexpected danger produces a useful adaptation.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · Golu Grows a Nose (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-the-tiny-teacher",
+    "chapterTitle": "The Tiny Teacher",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0058",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Tiny Teacher”, consider this observation. Different ants perform specialised duties. Which reading best explains its significance?",
+    "options": {
+      "A": "Coordination enables a small community to thrive",
+      "B": "Compassion collides with the rules of ownership",
+      "C": "Personal captivity can deepen sympathy for confined creatures",
+      "D": "An unexpected danger produces a useful adaptation",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Different ants perform specialised duties. An insect colony offers humans lessons in discipline. These details support the following reading — coordination enables a small community to thrive.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · The Tiny Teacher (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-the-tiny-teacher",
+    "chapterTitle": "The Tiny Teacher",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0059",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? An insect colony offers humans lessons in discipline.",
+    "options": {
+      "A": "Dad and the Cat and the Tree",
+      "B": "Chandni",
+      "C": "Expert Detectives",
+      "D": "The Tiny Teacher",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Tiny Teacher fits the clue. Different ants perform specialised duties.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · The Tiny Teacher (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Alien Hand",
+    "chapterId": "ncert-class-7-an-alien-hand-the-tiny-teacher",
+    "chapterTitle": "The Tiny Teacher",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "An Alien Hand",
+    "id": "TRE-X31-TEXTBOOKS-68-0060",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Tiny Teacher”, what does “thrive” mean? “Coordination enables a small community to thrive.”",
+    "options": {
+      "A": "young animal",
+      "B": "flourish",
+      "C": "unfortunate events",
+      "D": "loyalty",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “thrive” means “flourish”. The context is the following idea — coordination enables a small community to thrive.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · An Alien Hand · The Tiny Teacher (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-a-gift-of-chappals",
+    "chapterTitle": "A Gift of Chappals",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0061",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “A Gift of Chappals”, consider this observation. Children give away a music teacher's footwear. Which reading best explains its significance?",
+    "options": {
+      "A": "Habitual opposition depends on the very majority it resists",
+      "B": "Boastful assurance makes failure funnier",
+      "C": "Compassion collides with the rules of ownership",
+      "D": "Mass advertising can overwhelm individual skill",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Children give away a music teacher's footwear. A hidden kitten and a barefoot beggar complicate a visit. These details support the following reading — compassion collides with the rules of ownership.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · A Gift of Chappals (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-a-gift-of-chappals",
+    "chapterTitle": "A Gift of Chappals",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0062",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A hidden kitten and a barefoot beggar complicate a visit.",
+    "options": {
+      "A": "Chivvy",
+      "B": "A Gift of Chappals",
+      "C": "Mystery of the Talking Fan",
+      "D": "Expert Detectives",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A Gift of Chappals fits the clue. Children give away a music teacher's footwear.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · A Gift of Chappals (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-a-gift-of-chappals",
+    "chapterTitle": "A Gift of Chappals",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0063",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “A Gift of Chappals”, what does “compassion” mean? “Compassion collides with the rules of ownership.”",
+    "options": {
+      "A": "uneasiness",
+      "B": "rapid repeated sound",
+      "C": "directed at the wrong target",
+      "D": "sympathetic concern",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “compassion” means “sympathetic concern”. The context is the following idea — compassion collides with the rules of ownership.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · A Gift of Chappals (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-gopal-and-the-hilsa-fish",
+    "chapterTitle": "Gopal and the Hilsa-Fish",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0064",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Gopal and the Hilsa-Fish”, consider this observation. A man adopts a bizarre appearance to carry a fish. Which reading best explains its significance?",
+    "options": {
+      "A": "A distraction can defeat a predictable conversation",
+      "B": "Mass advertising can overwhelm individual skill",
+      "C": "Habitual opposition depends on the very majority it resists",
+      "D": "Generosity continues to bear fruit beyond death",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A man adopts a bizarre appearance to carry a fish. A courtier meets a king's challenge during hilsa season. These details support the following reading — a distraction can defeat a predictable conversation.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Gopal and the Hilsa-Fish (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-gopal-and-the-hilsa-fish",
+    "chapterTitle": "Gopal and the Hilsa-Fish",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0065",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A courtier meets a king's challenge during hilsa season.",
+    "options": {
+      "A": "Mystery of the Talking Fan",
+      "B": "Chivvy",
+      "C": "Gopal and the Hilsa-Fish",
+      "D": "Garden Snake",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Gopal and the Hilsa-Fish fits the clue. A man adopts a bizarre appearance to carry a fish.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Gopal and the Hilsa-Fish (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-gopal-and-the-hilsa-fish",
+    "chapterTitle": "Gopal and the Hilsa-Fish",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0066",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Gopal and the Hilsa-Fish”, what does “bizarre” mean? “A man adopts a bizarre appearance to carry a fish.”",
+    "options": {
+      "A": "imprisonment",
+      "B": "firm expression",
+      "C": "very strange",
+      "D": "dangerous",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “bizarre” means “very strange”. The context is the following idea — a man adopts a bizarre appearance to carry a fish.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Gopal and the Hilsa-Fish (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-mystery-of-the-talking-fan",
+    "chapterTitle": "Mystery of the Talking Fan",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0067",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Mystery of the Talking Fan”, consider this observation. A motor falls silent after being oiled. Which reading best explains its significance?",
+    "options": {
+      "A": "A practical solution dissolves an imaginative puzzle",
+      "B": "Boastful assurance makes failure funnier",
+      "C": "A distraction can defeat a predictable conversation",
+      "D": "A familiar written shape captures a living outline",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A motor falls silent after being oiled. Mechanical chatter is treated as a secret language. These details support the following reading — a practical solution dissolves an imaginative puzzle.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Mystery of the Talking Fan (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-mystery-of-the-talking-fan",
+    "chapterTitle": "Mystery of the Talking Fan",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0068",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Mechanical chatter is treated as a secret language.",
+    "options": {
+      "A": "The Ashes That Made Trees Bloom",
+      "B": "Mystery of the Talking Fan",
+      "C": "Gopal and the Hilsa-Fish",
+      "D": "The Rebel",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Mystery of the Talking Fan fits the clue. A motor falls silent after being oiled.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Mystery of the Talking Fan (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-mystery-of-the-talking-fan",
+    "chapterTitle": "Mystery of the Talking Fan",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0069",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Mystery of the Talking Fan”, what does “chatter” mean? “Mechanical chatter is treated as a secret language.”",
+    "options": {
+      "A": "hinder",
+      "B": "first-hand account",
+      "C": "rapid repeated sound",
+      "D": "torn and frayed",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “chatter” means “rapid repeated sound”. The context is the following idea — mechanical chatter is treated as a secret language.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Mystery of the Talking Fan (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-quality",
+    "chapterTitle": "Quality",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0070",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Quality”, consider this observation. A craftsman sacrifices comfort to maintain standards. Which reading best explains its significance?",
+    "options": {
+      "A": "Habitual opposition depends on the very majority it resists",
+      "B": "Knowledge replaces an instinctive fear",
+      "C": "Patient observation uncovers a miniature world",
+      "D": "Mass advertising can overwhelm individual skill",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A craftsman sacrifices comfort to maintain standards. Mr Gessler devotes his life to making boots. These details support the following reading — mass advertising can overwhelm individual skill.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Quality (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-quality",
+    "chapterTitle": "Quality",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0071",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Mr Gessler devotes his life to making boots.",
+    "options": {
+      "A": "Gopal and the Hilsa-Fish",
+      "B": "The Shed",
+      "C": "Quality",
+      "D": "The Rebel",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Quality fits the clue. A craftsman sacrifices comfort to maintain standards.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Quality (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-quality",
+    "chapterTitle": "Quality",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0072",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Quality”, what does “devotes” mean? “Mr Gessler devotes his life to making boots.”",
+    "options": {
+      "A": "rapid oscillations",
+      "B": "artificial",
+      "C": "flourish",
+      "D": "dedicates",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “devotes” means “dedicates”. The context is the following idea — mr Gessler devotes his life to making boots.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Quality (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-ashes-that-made-trees-bloom",
+    "chapterTitle": "The Ashes That Made Trees Bloom",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0073",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Ashes That Made Trees Bloom”, consider this observation. A faithful dog's ashes make bare trees flower. Which reading best explains its significance?",
+    "options": {
+      "A": "Habitual opposition depends on the very majority it resists",
+      "B": "Generosity continues to bear fruit beyond death",
+      "C": "The same tree offers pleasure and creates chores",
+      "D": "Patient observation uncovers a miniature world",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A faithful dog's ashes make bare trees flower. Envious neighbours fail to imitate a miraculous success. These details support the following reading — generosity continues to bear fruit beyond death.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Ashes That Made Trees Bloom (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-ashes-that-made-trees-bloom",
+    "chapterTitle": "The Ashes That Made Trees Bloom",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0074",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Envious neighbours fail to imitate a miraculous success.",
+    "options": {
+      "A": "The Ashes That Made Trees Bloom",
+      "B": "Three Questions",
+      "C": "Gopal and the Hilsa-Fish",
+      "D": "The Rebel",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Ashes That Made Trees Bloom fits the clue. A faithful dog's ashes make bare trees flower.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Ashes That Made Trees Bloom (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-ashes-that-made-trees-bloom",
+    "chapterTitle": "The Ashes That Made Trees Bloom",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0075",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Ashes That Made Trees Bloom”, what does “envious” mean? “Envious neighbours fail to imitate a miraculous success.”",
+    "options": {
+      "A": "overstate",
+      "B": "going with",
+      "C": "jealous",
+      "D": "future possibility",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “envious” means “jealous”. The context is the following idea — envious neighbours fail to imitate a miraculous success.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Ashes That Made Trees Bloom (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-rebel",
+    "chapterTitle": "The Rebel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0076",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Rebel”, consider this observation. A dissenter changes behaviour whenever the group changes. Which reading best explains its significance?",
+    "options": {
+      "A": "Patient observation uncovers a miniature world",
+      "B": "Habitual opposition depends on the very majority it resists",
+      "C": "Curiosity and apprehension coexist",
+      "D": "A familiar written shape captures a living outline",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A dissenter changes behaviour whenever the group changes. A preference for cats appears among dog lovers. These details support the following reading — habitual opposition depends on the very majority it resists.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Rebel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-rebel",
+    "chapterTitle": "The Rebel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0077",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A preference for cats appears among dog lovers.",
+    "options": {
+      "A": "The Rebel",
+      "B": "The Squirrel",
+      "C": "Quality",
+      "D": "Three Questions",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Rebel fits the clue. A dissenter changes behaviour whenever the group changes.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Rebel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-rebel",
+    "chapterTitle": "The Rebel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0078",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Rebel”, what does “dissenter” mean? “A dissenter changes behaviour whenever the group changes.”",
+    "options": {
+      "A": "first-hand account",
+      "B": "elevated resting place",
+      "C": "restore value to",
+      "D": "one who disagrees",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “dissenter” means “one who disagrees”. The context is the following idea — a dissenter changes behaviour whenever the group changes.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Rebel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-squirrel",
+    "chapterTitle": "The Squirrel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0079",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Squirrel”, consider this observation. A tail resembles a punctuation mark. Which reading best explains its significance?",
+    "options": {
+      "A": "A familiar written shape captures a living outline",
+      "B": "Knowledge replaces an instinctive fear",
+      "C": "Immediate service supplies an answer to an abstract problem",
+      "D": "Habitual opposition depends on the very majority it resists",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A tail resembles a punctuation mark. A striped creature eats while sitting upright. These details support the following reading — a familiar written shape captures a living outline.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Squirrel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-squirrel",
+    "chapterTitle": "The Squirrel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0080",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A striped creature eats while sitting upright.",
+    "options": {
+      "A": "The Squirrel",
+      "B": "Meadow Surprises",
+      "C": "The Shed",
+      "D": "The Ashes That Made Trees Bloom",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Squirrel fits the clue. A tail resembles a punctuation mark.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Squirrel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-the-squirrel",
+    "chapterTitle": "The Squirrel",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0081",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Squirrel”, what does “resembles” mean? “A tail resembles a punctuation mark.”",
+    "options": {
+      "A": "preconceived bias",
+      "B": "looks like",
+      "C": "playfully troublesome",
+      "D": "mutual reliance",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “resembles” means “looks like”. The context is the following idea — a tail resembles a punctuation mark.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · The Squirrel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-three-questions",
+    "chapterTitle": "Three Questions",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0082",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Three Questions”, consider this observation. A king tends a wounded enemy. Which reading best explains its significance?",
+    "options": {
+      "A": "The same tree offers pleasure and creates chores",
+      "B": "Knowledge replaces an instinctive fear",
+      "C": "Immediate service supplies an answer to an abstract problem",
+      "D": "Mass advertising can overwhelm individual skill",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A king tends a wounded enemy. A hermit teaches through digging and an unexpected visitor. These details support the following reading — immediate service supplies an answer to an abstract problem.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Three Questions (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-three-questions",
+    "chapterTitle": "Three Questions",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0083",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A hermit teaches through digging and an unexpected visitor.",
+    "options": {
+      "A": "The Rebel",
+      "B": "Mystery of the Talking Fan",
+      "C": "The Ashes That Made Trees Bloom",
+      "D": "Three Questions",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Three Questions fits the clue. A king tends a wounded enemy.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Three Questions (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 7 Honeycomb",
+    "chapterId": "ncert-class-7-honeycomb-three-questions",
+    "chapterTitle": "Three Questions",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 7",
+    "textbook": "Honeycomb",
+    "id": "TRE-X31-TEXTBOOKS-68-0084",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Three Questions”, what does “tends” mean? “A king tends a wounded enemy.”",
+    "options": {
+      "A": "very strange",
+      "B": "turns down",
+      "C": "concrete and perceptible",
+      "D": "cares for",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “tends” means “cares for”. The context is the following idea — a king tends a wounded enemy.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeycomb · Three Questions (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-a-visit-to-cambridge",
+    "chapterTitle": "A Visit to Cambridge",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0085",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “A Visit to Cambridge”, consider this observation. A writer interviews a physicist who uses a computer to speak. Which reading best explains its significance?",
+    "options": {
+      "A": "A shared experience of disability complicates conventional admiration",
+      "B": "An apparently empty bargain can secure freedom",
+      "C": "Receiving help can create a duty of care",
+      "D": "Rigid schooling can inhibit natural growth",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A writer interviews a physicist who uses a computer to speak. Firdaus Kanga visits Stephen Hawking. These details support the following reading — a shared experience of disability complicates conventional admiration.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · A Visit to Cambridge (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-a-visit-to-cambridge",
+    "chapterTitle": "A Visit to Cambridge",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0086",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Firdaus Kanga visits Stephen Hawking.",
+    "options": {
+      "A": "A Visit to Cambridge",
+      "B": "Macavity: The Mystery Cat",
+      "C": "The Ant and the Cricket",
+      "D": "The Duck and the Kangaroo",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A Visit to Cambridge fits the clue. A writer interviews a physicist who uses a computer to speak.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · A Visit to Cambridge (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-a-visit-to-cambridge",
+    "chapterTitle": "A Visit to Cambridge",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0087",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “A Visit to Cambridge”, what does “admiration” mean? “A shared experience of disability complicates conventional admiration.”",
+    "options": {
+      "A": "one who asks",
+      "B": "high regard",
+      "C": "send out new shoots",
+      "D": "loyalty",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “admiration” means “high regard”. The context is the following idea — a shared experience of disability complicates conventional admiration.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · A Visit to Cambridge (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-geography-lesson",
+    "chapterTitle": "Geography Lesson",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0088",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Geography Lesson”, consider this observation. A plane rises above cities and valleys. Which reading best explains its significance?",
+    "options": {
+      "A": "Present enjoyment can carry a future cost",
+      "B": "An apparently empty bargain can secure freedom",
+      "C": "A wider perspective explains settlement but questions hostility",
+      "D": "Natural creativity survives seasonal extremes",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A plane rises above cities and valleys. Natural features seem understandable while human divisions puzzle the observer. These details support the following reading — a wider perspective explains settlement but questions hostility.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · Geography Lesson (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-geography-lesson",
+    "chapterTitle": "Geography Lesson",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0089",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Natural features seem understandable while human divisions puzzle the observer.",
+    "options": {
+      "A": "The Last Bargain",
+      "B": "A Visit to Cambridge",
+      "C": "The Ant and the Cricket",
+      "D": "Geography Lesson",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Geography Lesson fits the clue. A plane rises above cities and valleys.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · Geography Lesson (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-geography-lesson",
+    "chapterTitle": "Geography Lesson",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0090",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Geography Lesson”, what does “hostility” mean? “A wider perspective explains settlement but questions hostility.”",
+    "options": {
+      "A": "enmity",
+      "B": "dedicates",
+      "C": "low spirits",
+      "D": "dangerous",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “hostility” means “enmity”. The context is the following idea — a wider perspective explains settlement but questions hostility.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · Geography Lesson (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-macavity-the-mystery-cat",
+    "chapterTitle": "Macavity: The Mystery Cat",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0091",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Macavity: The Mystery Cat”, consider this observation. A suspect is invariably absent when investigators arrive. Which reading best explains its significance?",
+    "options": {
+      "A": "Rigid schooling can inhibit natural growth",
+      "B": "A private document recovers a moment of wartime humanity",
+      "C": "Repetition builds a legend of criminal elusiveness",
+      "D": "A diary records seasonal change through sensory detail",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A suspect is invariably absent when investigators arrive. An extraordinary feline defies the laws of gravity. These details support the following reading — repetition builds a legend of criminal elusiveness.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · Macavity: The Mystery Cat (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-macavity-the-mystery-cat",
+    "chapterTitle": "Macavity: The Mystery Cat",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0092",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? An extraordinary feline defies the laws of gravity.",
+    "options": {
+      "A": "Geography Lesson",
+      "B": "Macavity: The Mystery Cat",
+      "C": "A Visit to Cambridge",
+      "D": "The Duck and the Kangaroo",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Macavity: The Mystery Cat fits the clue. A suspect is invariably absent when investigators arrive.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · Macavity: The Mystery Cat (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-macavity-the-mystery-cat",
+    "chapterTitle": "Macavity: The Mystery Cat",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0093",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Macavity: The Mystery Cat”, what does “invariably” mean? “A suspect is invariably absent when investigators arrive.”",
+    "options": {
+      "A": "glow",
+      "B": "low spirits",
+      "C": "firm expression",
+      "D": "always",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “invariably” means “always”. The context is the following idea — a suspect is invariably absent when investigators arrive.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · Macavity: The Mystery Cat (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-on-the-grasshopper-and-cricket",
+    "chapterTitle": "On the Grasshopper and Cricket",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0094",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “On the Grasshopper and Cricket”, consider this observation. Two insects sustain music through different seasons. Which reading best explains its significance?",
+    "options": {
+      "A": "Present enjoyment can carry a future cost",
+      "B": "Natural creativity survives seasonal extremes",
+      "C": "Repetition builds a legend of criminal elusiveness",
+      "D": "A diary records seasonal change through sensory detail",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Two insects sustain music through different seasons. A summer voice finds its winter counterpart beside a stove. These details support the following reading — natural creativity survives seasonal extremes.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · On the Grasshopper and Cricket (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-on-the-grasshopper-and-cricket",
+    "chapterTitle": "On the Grasshopper and Cricket",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0095",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A summer voice finds its winter counterpart beside a stove.",
+    "options": {
+      "A": "The Last Bargain",
+      "B": "Macavity: The Mystery Cat",
+      "C": "A Visit to Cambridge",
+      "D": "On the Grasshopper and Cricket",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "On the Grasshopper and Cricket fits the clue. Two insects sustain music through different seasons.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · On the Grasshopper and Cricket (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-on-the-grasshopper-and-cricket",
+    "chapterTitle": "On the Grasshopper and Cricket",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0096",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “On the Grasshopper and Cricket”, what does “counterpart” mean? “A summer voice finds its winter counterpart beside a stove.”",
+    "options": {
+      "A": "corresponding partner",
+      "B": "competitors",
+      "C": "brothers or sisters",
+      "D": "bring about improvement",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “counterpart” means “corresponding partner”. The context is the following idea — a summer voice finds its winter counterpart beside a stove.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · On the Grasshopper and Cricket (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-ant-and-the-cricket",
+    "chapterTitle": "The Ant and the Cricket",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0097",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Ant and the Cricket”, consider this observation. A hungry singer appeals to a thrifty neighbour. Which reading best explains its significance?",
+    "options": {
+      "A": "Receiving help can create a duty of care",
+      "B": "Repetition builds a legend of criminal elusiveness",
+      "C": "Present enjoyment can carry a future cost",
+      "D": "Negotiation turns an unlikely journey into a partnership",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A hungry singer appeals to a thrifty neighbour. A winter request for food prompts a question about summer habits. These details support the following reading — present enjoyment can carry a future cost.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Ant and the Cricket (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-ant-and-the-cricket",
+    "chapterTitle": "The Ant and the Cricket",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0098",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A winter request for food prompts a question about summer habits.",
+    "options": {
+      "A": "A Visit to Cambridge",
+      "B": "Macavity: The Mystery Cat",
+      "C": "The Ant and the Cricket",
+      "D": "The Last Bargain",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The Ant and the Cricket fits the clue. A hungry singer appeals to a thrifty neighbour.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Ant and the Cricket (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-ant-and-the-cricket",
+    "chapterTitle": "The Ant and the Cricket",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0099",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Ant and the Cricket”, what does “thrifty” mean? “A hungry singer appeals to a thrifty neighbour.”",
+    "options": {
+      "A": "careful with resources",
+      "B": "torn and frayed",
+      "C": "flourish",
+      "D": "preconceived bias",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “thrifty” means “careful with resources”. The context is the following idea — a hungry singer appeals to a thrifty neighbour.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Ant and the Cricket (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-best-christmas-present-in-the-world",
+    "chapterTitle": "The Best Christmas Present in the World",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0100",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Best Christmas Present in the World”, consider this observation. A letter is found in a damaged desk. Which reading best explains its significance?",
+    "options": {
+      "A": "Negotiation turns an unlikely journey into a partnership",
+      "B": "A private document recovers a moment of wartime humanity",
+      "C": "A shared experience of disability complicates conventional admiration",
+      "D": "Rigid schooling can inhibit natural growth",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A letter is found in a damaged desk. Connie mistakes a visitor for the husband she awaits. These details support the following reading — a private document recovers a moment of wartime humanity.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Best Christmas Present in the World (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-best-christmas-present-in-the-world",
+    "chapterTitle": "The Best Christmas Present in the World",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0101",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Connie mistakes a visitor for the husband she awaits.",
+    "options": {
+      "A": "The School Boy",
+      "B": "The Last Bargain",
+      "C": "The Duck and the Kangaroo",
+      "D": "The Best Christmas Present in the World",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Best Christmas Present in the World fits the clue. A letter is found in a damaged desk.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Best Christmas Present in the World (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-best-christmas-present-in-the-world",
+    "chapterTitle": "The Best Christmas Present in the World",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0102",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Best Christmas Present in the World”, what does “recovers” mean? “A private document recovers a moment of wartime humanity.”",
+    "options": {
+      "A": "keeps intact",
+      "B": "dedicates",
+      "C": "brings back",
+      "D": "unpleasant",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “recovers” means “brings back”. The context is the following idea — a private document recovers a moment of wartime humanity.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Best Christmas Present in the World (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-last-bargain",
+    "chapterTitle": "The Last Bargain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0103",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Last Bargain”, consider this observation. A speaker rejects offers of power and money. Which reading best explains its significance?",
+    "options": {
+      "A": "An unexplained experience becomes visible through its effects",
+      "B": "A shared experience of disability complicates conventional admiration",
+      "C": "An apparently empty bargain can secure freedom",
+      "D": "Receiving help can create a duty of care",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A speaker rejects offers of power and money. A child playing with shells becomes an employer. These details support the following reading — an apparently empty bargain can secure freedom.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Last Bargain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-last-bargain",
+    "chapterTitle": "The Last Bargain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0104",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A child playing with shells becomes an employer.",
+    "options": {
+      "A": "When I set out for Lyonnesse",
+      "B": "The Ant and the Cricket",
+      "C": "Macavity: The Mystery Cat",
+      "D": "The Last Bargain",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Last Bargain fits the clue. A speaker rejects offers of power and money.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Last Bargain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-last-bargain",
+    "chapterTitle": "The Last Bargain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0105",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Last Bargain”, what does “rejects” mean? “A speaker rejects offers of power and money.”",
+    "options": {
+      "A": "follower",
+      "B": "turns down",
+      "C": "looks like",
+      "D": "dangerous",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “rejects” means “turns down”. The context is the following idea — a speaker rejects offers of power and money.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The Last Bargain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-school-boy",
+    "chapterTitle": "The School Boy",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0106",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The School Boy”, consider this observation. A caged bird mirrors a child's distress. Which reading best explains its significance?",
+    "options": {
+      "A": "Rigid schooling can inhibit natural growth",
+      "B": "An unexplained experience becomes visible through its effects",
+      "C": "Receiving help can create a duty of care",
+      "D": "Negotiation turns an unlikely journey into a partnership",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A caged bird mirrors a child's distress. Summer joy fades under a watchful classroom eye. These details support the following reading — rigid schooling can inhibit natural growth.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The School Boy (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-school-boy",
+    "chapterTitle": "The School Boy",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0107",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Summer joy fades under a watchful classroom eye.",
+    "options": {
+      "A": "The Last Bargain",
+      "B": "The Duck and the Kangaroo",
+      "C": "The School Boy",
+      "D": "When I set out for Lyonnesse",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The School Boy fits the clue. A caged bird mirrors a child's distress.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The School Boy (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-the-school-boy",
+    "chapterTitle": "The School Boy",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0108",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The School Boy”, what does “inhibit” mean? “Rigid schooling can inhibit natural growth.”",
+    "options": {
+      "A": "coming late",
+      "B": "hinder",
+      "C": "captivity",
+      "D": "short trip",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “inhibit” means “hinder”. The context is the following idea — rigid schooling can inhibit natural growth.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · The School Boy (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-this-is-jody",
+    "chapterTitle": "This is Jody’s Fawn",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0109",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “This is Jody’s Fawn”, consider this observation. A boy seeks the orphaned offspring of a doe. Which reading best explains its significance?",
+    "options": {
+      "A": "Receiving help can create a duty of care",
+      "B": "Present enjoyment can carry a future cost",
+      "C": "Natural creativity survives seasonal extremes",
+      "D": "An apparently empty bargain can secure freedom",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A boy seeks the orphaned offspring of a doe. Penny's recovery prompts a search for a fawn. These details support the following reading — receiving help can create a duty of care.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Honeydew · This is Jody’s Fawn (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-this-is-jody",
+    "chapterTitle": "This is Jody’s Fawn",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0110",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Penny's recovery prompts a search for a fawn.",
+    "options": {
+      "A": "The Best Christmas Present in the World",
+      "B": "Macavity: The Mystery Cat",
+      "C": "When I set out for Lyonnesse",
+      "D": "This is Jody’s Fawn",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "This is Jody’s Fawn fits the clue. A boy seeks the orphaned offspring of a doe.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · This is Jody’s Fawn (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 Honeydew",
+    "chapterId": "ncert-class-8-honeydew-this-is-jody",
+    "chapterTitle": "This is Jody’s Fawn",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "Honeydew",
+    "id": "TRE-X31-TEXTBOOKS-68-0111",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “This is Jody’s Fawn”, what does “offspring” mean? “A boy seeks the orphaned offspring of a doe.”",
+    "options": {
+      "A": "opposition or hostility",
+      "B": "unwelcome entrant",
+      "C": "young animal",
+      "D": "who or what one is",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “offspring” means “young animal”. The context is the following idea — a boy seeks the orphaned offspring of a doe.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Honeydew · This is Jody’s Fawn (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+    "chapterTitle": "How the Camel Got His Hump",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0112",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “How the Camel Got His Hump”, consider this observation. An idle animal repeatedly utters a dismissive sound. Which reading best explains its significance?",
+    "options": {
+      "A": "Rigid schooling can inhibit natural growth",
+      "B": "A refusal becomes the basis of a physical punishment",
+      "C": "Mutual respect replaces a contest for possession",
+      "D": "An unexplained experience becomes visible through its effects",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "An idle animal repeatedly utters a dismissive sound. A Djinn intervenes when three workers complain. These details support the following reading — a refusal becomes the basis of a physical punishment.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · It So Happened · How the Camel Got His Hump (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+    "chapterTitle": "How the Camel Got His Hump",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0113",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A Djinn intervenes when three workers complain.",
+    "options": {
+      "A": "When I set out for Lyonnesse",
+      "B": "The Open Window",
+      "C": "The Treasure Within",
+      "D": "How the Camel Got His Hump",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "How the Camel Got His Hump fits the clue. An idle animal repeatedly utters a dismissive sound.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · How the Camel Got His Hump (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+    "chapterTitle": "How the Camel Got His Hump",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0114",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “How the Camel Got His Hump”, what does “idle” mean? “An idle animal repeatedly utters a dismissive sound.”",
+    "options": {
+      "A": "unwilling to work",
+      "B": "catches on its way",
+      "C": "lack of concern",
+      "D": "confused",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “idle” means “unwilling to work”. The context is the following idea — an idle animal repeatedly utters a dismissive sound.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · How the Camel Got His Hump (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+    "chapterTitle": "How the Camel got his Hump",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0115",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “How the Camel got his Hump”, consider this observation. A desert animal stores enough to work without eating. Which reading best explains its significance?",
+    "options": {
+      "A": "Mutual respect replaces a contest for possession",
+      "B": "A penalty also provides a practical advantage",
+      "C": "An unexplained experience becomes visible through its effects",
+      "D": "Personification dramatises a struggle with temptation",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A desert animal stores enough to work without eating. A hump compensates for three missed working days. These details support the following reading — a penalty also provides a practical advantage.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · It So Happened · How the Camel got his Hump (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+    "chapterTitle": "How the Camel got his Hump",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0116",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A hump compensates for three missed working days.",
+    "options": {
+      "A": "The Open Window",
+      "B": "The Treasure Within",
+      "C": "How the Camel got his Hump",
+      "D": "The Fight",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "How the Camel got his Hump fits the clue. A desert animal stores enough to work without eating.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · How the Camel got his Hump (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-how-the-camel-got-his-hump",
+    "chapterTitle": "How the Camel got his Hump",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0117",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “How the Camel got his Hump”, what does “compensates” mean? “A hump compensates for three missed working days.”",
+    "options": {
+      "A": "uneasiness",
+      "B": "makes up",
+      "C": "firm expression",
+      "D": "capacity to act",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “compensates” means “makes up”. The context is the following idea — a hump compensates for three missed working days.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · How the Camel got his Hump (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-princess-september",
+    "chapterTitle": "Princess September",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0118",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Princess September”, consider this observation. A caged singer gradually loses its vitality. Which reading best explains its significance?",
+    "options": {
+      "A": "Spatial intelligence may escape school assessment",
+      "B": "Possessive affection can destroy what it treasures",
+      "C": "Survival depends on quickly learning informal urban work",
+      "D": "Repeated withholding exposes the force of greed",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A caged singer gradually loses its vitality. A princess opens a window for her visiting bird. These details support the following reading — possessive affection can destroy what it treasures.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · It So Happened · Princess September (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-princess-september",
+    "chapterTitle": "Princess September",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0119",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A princess opens a window for her visiting bird.",
+    "options": {
+      "A": "Children at Work",
+      "B": "When I set out for Lyonnesse",
+      "C": "Princess September",
+      "D": "The Open Window",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Princess September fits the clue. A caged singer gradually loses its vitality.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · Princess September (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-princess-september",
+    "chapterTitle": "Princess September",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0120",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Princess September”, what does “vitality” mean? “A caged singer gradually loses its vitality.”",
+    "options": {
+      "A": "modest",
+      "B": "mutual support",
+      "C": "restore value to",
+      "D": "vigour",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “vitality” means “vigour”. The context is the following idea — a caged singer gradually loses its vitality.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · Princess September (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-the-open-window",
+    "chapterTitle": "The Open Window",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0121",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Open Window”, consider this observation. A hostess's niece invents a family tragedy. Which reading best explains its significance?",
+    "options": {
+      "A": "Intellectual achievement carries ethical responsibilities",
+      "B": "A plausible story controls a visitor's interpretation",
+      "C": "Personification dramatises a struggle with temptation",
+      "D": "Repeated withholding exposes the force of greed",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A hostess's niece invents a family tragedy. Framton flees when ordinary hunters return. These details support the following reading — a plausible story controls a visitor's interpretation.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · It So Happened · The Open Window (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-the-open-window",
+    "chapterTitle": "The Open Window",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0122",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Framton flees when ordinary hunters return.",
+    "options": {
+      "A": "The Open Window",
+      "B": "Princess September",
+      "C": "How the Camel Got His Hump",
+      "D": "Children at Work",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Open Window fits the clue. A hostess's niece invents a family tragedy.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · The Open Window (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-the-open-window",
+    "chapterTitle": "The Open Window",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0123",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Open Window”, what does “plausible” mean? “A plausible story controls a visitor's interpretation.”",
+    "options": {
+      "A": "running away",
+      "B": "seemingly believable",
+      "C": "anxious anticipation",
+      "D": "high regard",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “plausible” means “seemingly believable”. The context is the following idea — a plausible story controls a visitor's interpretation.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · The Open Window (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-the-selfish-giant",
+    "chapterTitle": "The Selfish Giant",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0124",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Selfish Giant”, consider this observation. Winter lingers behind a garden wall. Which reading best explains its significance?",
+    "options": {
+      "A": "Mutual respect replaces a contest for possession",
+      "B": "A plausible story controls a visitor's interpretation",
+      "C": "Survival depends on quickly learning informal urban work",
+      "D": "Exclusion prevents renewal and joy",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Winter lingers behind a garden wall. A giant helps a small child reach a branch. These details support the following reading — exclusion prevents renewal and joy.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · It So Happened · The Selfish Giant (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-the-selfish-giant",
+    "chapterTitle": "The Selfish Giant",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0125",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A giant helps a small child reach a branch.",
+    "options": {
+      "A": "A Legend of the Northland",
+      "B": "How the Camel Got His Hump",
+      "C": "The Selfish Giant",
+      "D": "The Open Window",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The Selfish Giant fits the clue. Winter lingers behind a garden wall.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · The Selfish Giant (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 8 It So Happened",
+    "chapterId": "ncert-class-8-it-so-happened-the-selfish-giant",
+    "chapterTitle": "The Selfish Giant",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 8",
+    "textbook": "It So Happened",
+    "id": "TRE-X31-TEXTBOOKS-68-0126",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Selfish Giant”, what does “lingers” mean? “Winter lingers behind a garden wall.”",
+    "options": {
+      "A": "stays on",
+      "B": "disagreement",
+      "C": "undertakes",
+      "D": "trusted listener",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “lingers” means “stays on”. The context is the following idea — winter lingers behind a garden wall.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · It So Happened · The Selfish Giant (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-environment-trees",
+    "chapterTitle": "Environment & Trees",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0127",
+    "subtopic": "Applied reading",
+    "stem": "“Environment & Trees” — The gardener planted a row of trees to shelter the field from strong winds. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "inventive play",
+      "B": "impulsive choice",
+      "C": "restraint in care",
+      "D": "a windbreak",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A line of trees can reduce wind speed near crops.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Environment & Trees",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-environment-trees",
+    "chapterTitle": "Environment & Trees",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0128",
+    "subtopic": "Context completion",
+    "stem": "Which completion best fits the context of “Environment & Trees”? The gardener planted a row of trees …",
+    "options": {
+      "A": "diving lessons",
+      "B": "the monastery ruins",
+      "C": "to shelter the field from strong winds",
+      "D": "the intruder",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The gardener planted a row of trees to shelter the field from strong winds. A line of trees can reduce wind speed near crops.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Environment & Trees",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0129",
+    "subtopic": "Applied reading",
+    "stem": "“Harvesting Rain” — The household collected rainwater through a rooftop gutter. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "an attempt to reconnect",
+      "B": "water conservation",
+      "C": "moral change",
+      "D": "a premature conclusion",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A gutter directs rainfall into storage before it runs off.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Harvesting Rain",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0130",
+    "subtopic": "Context completion",
+    "stem": "Which completion best fits the context of “Harvesting Rain”? The household collected rainwater …",
+    "options": {
+      "A": "through a rooftop gutter",
+      "B": "seawater",
+      "C": "the award",
+      "D": "a paying customer",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The household collected rainwater through a rooftop gutter. A gutter directs rainfall into storage before it runs off.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Harvesting Rain",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0131",
+    "subtopic": "Language application · passive voice",
+    "stem": "“Harvesting Rain” — keep the simple past and choose the passive verb phrase for “The household collected rainwater.” → “Rainwater ___ by the household.”",
+    "options": {
+      "A": "was collected",
+      "B": "were collected",
+      "C": "will be collected",
+      "D": "had been collected",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The new subject is rainwater. Simple past passive requires was followed by the past participle collected.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Harvesting Rain",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0132",
+    "subtopic": "Language application · interrogative",
+    "stem": "Form the simple past yes/no question for this study note on “Harvesting Rain”. The household collected rainwater through a rooftop gutter. Choose the opening before “rainwater”.",
+    "options": {
+      "A": "Does the household collect",
+      "B": "Will the household collect",
+      "C": "Did the household collect",
+      "D": "Did the household collected",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Did carries past tense. The lexical verb returns to its base form, collect.",
+    "difficulty": "Easy",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Harvesting Rain",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0133",
+    "subtopic": "Language application · present perfect",
+    "stem": "For “Harvesting Rain”, complete the active present perfect using American English agreement. The household ___ rainwater.",
+    "options": {
+      "A": "will have collected",
+      "B": "had collected",
+      "C": "will collect",
+      "D": "has collected",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The subject The household takes has. The present perfect uses has + collected.",
+    "difficulty": "Easy",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Harvesting Rain",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-harvesting-rain",
+    "chapterTitle": "Harvesting Rain",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0134",
+    "subtopic": "Close reading",
+    "stem": "“Harvesting Rain” — Why fit a screen at the entrance to a rainwater pipe?",
+    "options": {
+      "A": "To turn water into vapour",
+      "B": "To intercept leaves",
+      "C": "To remove all dissolved salts",
+      "D": "To increase rainfall",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A screen traps coarse material before it enters storage.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Harvesting Rain",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-nalanda-bihar-heritage",
+    "chapterTitle": "Nalanda & Bihar Heritage",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0135",
+    "subtopic": "Applied reading",
+    "stem": "“Nalanda & Bihar Heritage” — The visitor studied the monastery ruins to understand ancient learning. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "archaeological evidence",
+      "B": "experimental inquiry",
+      "C": "sympathetic concern",
+      "D": "a need for earned income",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The physical layout can reveal how a residential centre worked.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Nalanda & Bihar Heritage",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "SCERT 6-8 Radiance",
+    "chapterId": "bihar-scert-class-6-8-radiance-nalanda-bihar-heritage",
+    "chapterTitle": "Nalanda & Bihar Heritage",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 6–8",
+    "textbook": "Radiance",
+    "id": "TRE-X31-TEXTBOOKS-68-0136",
+    "subtopic": "Context completion",
+    "stem": "Which completion best fits the context of “Nalanda & Bihar Heritage”? The visitor studied the monastery ruins …",
+    "options": {
+      "A": "medical help",
+      "B": "a balcony",
+      "C": "to understand ancient learning",
+      "D": "a change of hair colour",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The visitor studied the monastery ruins to understand ancient learning. The physical layout can reveal how a residential centre worked.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Radiance · Nalanda & Bihar Heritage",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-tansen",
+    "chapterTitle": "Tansen",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0137",
+    "subtopic": "Applied reading",
+    "stem": "“Tansen” — Tansen taught a protective melody before the dangerous performance. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "anticipation of danger",
+      "B": "a reversal of expectations",
+      "C": "a longing for recognition",
+      "D": "childlike curiosity",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Preparing a countermeasure shows that he recognises the risk early.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · NCERT · A Pact with the Sun · Tansen",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-friendly-mongoose",
+    "chapterTitle": "The Friendly Mongoose",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0138",
+    "subtopic": "Applied reading",
+    "stem": "“The Friendly Mongoose” — The mother struck the mongoose before checking the cradle. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "empathy born of confinement",
+      "B": "coordinated survival",
+      "C": "a premature conclusion",
+      "D": "growing social awareness",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The blood has more than one possible explanation.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · NCERT · A Pact with the Sun · The Friendly Mongoose",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-68",
+    "sectionLabel": "NCERT & SCERT (Classes 6–8)",
+    "subject": "NCERT & SCERT (Classes 6–8)",
+    "topic": "NCERT 6 Pact with Sun",
+    "chapterId": "ncert-class-6-a-pact-with-the-sun-the-shepherd",
+    "chapterTitle": "The Shepherd’s Treasure",
+    "levels": [
+      "6-8"
+    ],
+    "primaryLevel": "6-8",
+    "board": "NCERT",
+    "schoolClass": "Class 6",
+    "textbook": "A Pact with the Sun",
+    "id": "TRE-X31-TEXTBOOKS-68-0139",
+    "subtopic": "Applied reading",
+    "stem": "“The Shepherd’s Treasure” — The shepherd kept a blanket as a reminder of earlier poverty. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "humility",
+      "B": "a windbreak",
+      "C": "insatiability",
+      "D": "informal labour",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The object connects a public official with his modest beginnings.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · NCERT · A Pact with the Sun · The Shepherd’s Treasure",
+    "verificationStatus": "needs-review"
   }
 ]

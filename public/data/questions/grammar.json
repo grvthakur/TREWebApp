@@ -34252,5 +34252,933 @@
     "verificationStatus": "academic-verified",
     "chapterId": "grammar-17",
     "chapterTitle": "Chapter 17: Punctuation & Writing Mechanics"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0001",
+    "subtopic": "Conditionals and inversion",
+    "stem": "If the clerk had posted the form yesterday, it ___ here now. Choose the mixed conditional expressing a present result.",
+    "options": {
+      "A": "would be",
+      "B": "would have been",
+      "C": "will have been",
+      "D": "had been",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "An unreal past cause takes had posted. Its present consequence takes would plus the base form.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0002",
+    "subtopic": "Conditionals and inversion",
+    "stem": "Choose the inverted equivalent of “If you should need a receipt, call us.”",
+    "options": {
+      "A": "Should you needed a receipt, call us.",
+      "B": "Had you need a receipt, call us.",
+      "C": "Should you need a receipt, call us.",
+      "D": "Were you need a receipt, call us.",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Inverting should and the subject removes if. Need stays in the base form.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0003",
+    "subtopic": "Conditionals and inversion",
+    "stem": "___ I known the bridge was shut, I would have taken the ferry.",
+    "options": {
+      "A": "Did",
+      "B": "Were",
+      "C": "Should",
+      "D": "Had",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Had I known is the inverted form of if I had known.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0004",
+    "subtopic": "Conditionals and inversion",
+    "stem": "Complete the formal hypothetical “Were the river ___ further, the village would flood.”",
+    "options": {
+      "A": "risen",
+      "B": "to rise",
+      "C": "rose",
+      "D": "rises",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Were plus subject plus to-infinitive expresses a remote future possibility.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0005",
+    "subtopic": "Conditionals and inversion",
+    "stem": "Which preserves “Unless the seal is intact, reject the parcel”?",
+    "options": {
+      "A": "Accept it only if the seal is broken.",
+      "B": "Reject it if the seal is broken.",
+      "C": "Always accept it.",
+      "D": "Reject it if the seal is intact.",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Unless introduces the condition under which the instruction does not apply. A broken seal triggers rejection.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0006",
+    "subtopic": "Conditionals and inversion",
+    "stem": "In “If you heat pure ice sufficiently at ordinary pressure, it melts”, why are both verbs present simple?",
+    "options": {
+      "A": "The condition is impossible.",
+      "B": "The result is a command.",
+      "C": "The speaker is regretting a past action.",
+      "D": "The sentence expresses a general relationship.",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A zero conditional uses present forms for a regular consequence.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0007",
+    "subtopic": "Conditionals and inversion",
+    "stem": "If I ___ in your position, I would request a recount. Choose the formal irrealis form.",
+    "options": {
+      "A": "were",
+      "B": "am",
+      "C": "will be",
+      "D": "have been",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Irrealis were is available with a first-person singular subject in this remote condition.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0008",
+    "subtopic": "Conditionals and inversion",
+    "stem": "The passengers would have caught the train if the bus ___ on time.",
+    "options": {
+      "A": "has arrived",
+      "B": "would arrive",
+      "C": "had arrived",
+      "D": "will arrive",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A counterfactual past condition takes the past perfect before a would-have result.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0009",
+    "subtopic": "Conditionals and inversion",
+    "stem": "In “Take a torch in case the power fails”, when should the torch be taken?",
+    "options": {
+      "A": "Once power returns",
+      "B": "Before a possible failure",
+      "C": "Only if failure is certain",
+      "D": "Only after a failure",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "In case introduces a precaution taken in advance.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0010",
+    "subtopic": "Conditionals and inversion",
+    "stem": "Which expression makes permission conditional in “You may borrow it provided that you return it today”?",
+    "options": {
+      "A": "return it",
+      "B": "may borrow",
+      "C": "it today",
+      "D": "provided that",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Provided that introduces the condition restricting permission.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0011",
+    "subtopic": "Conditionals and inversion",
+    "stem": "Without your warning, I would have missed the turn. Which opening preserves the past meaning?",
+    "options": {
+      "A": "Had you not warned me",
+      "B": "Were you not warning me now",
+      "C": "If you warn me",
+      "D": "Should you warn me tomorrow",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A past warning prevented a past outcome. The inverted past perfect expresses that alternative.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0012",
+    "subtopic": "Conditionals and inversion",
+    "stem": "If she were more careful by nature, she ___ the key yesterday. Choose the unreal past result.",
+    "options": {
+      "A": "will not lose",
+      "B": "would not lose tomorrow",
+      "C": "would not have lost",
+      "D": "has not lost",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The condition describes a lasting trait, while yesterday requires would have plus a participle.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Conditionals and inversion",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0013",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "The panel recommends that each candidate ___ a sample. Use the base-form mandative subjunctive.",
+    "options": {
+      "A": "submit",
+      "B": "submitting",
+      "C": "submits",
+      "D": "submitted",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The mandative base form does not take third-person singular s.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0014",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "It is essential that every exit ___ clearly marked. Choose the passive subjunctive.",
+    "options": {
+      "A": "is being",
+      "B": "was",
+      "C": "be",
+      "D": "has been",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The passive subjunctive uses be followed by the past participle marked.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0015",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "The judge ordered that the witness ___ interrupted. Choose the negative subjunctive.",
+    "options": {
+      "A": "was not being",
+      "B": "not is",
+      "C": "does not be",
+      "D": "not be",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Mandative negation places not directly before the base form be.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0016",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "I wish I ___ the receipt before throwing away the box last week.",
+    "options": {
+      "A": "would keep tomorrow",
+      "B": "had kept",
+      "C": "will keep",
+      "D": "keep",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A wish expressing regret about a completed past action takes the past perfect.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0017",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "It is high time the committee ___ a decision. Choose the conventional finite past form.",
+    "options": {
+      "A": "makes",
+      "B": "making",
+      "C": "will make",
+      "D": "made",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "After it is high time a past form can express an overdue present action.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0018",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "I would rather you ___ my name at tomorrow's meeting. Choose the remote past form.",
+    "options": {
+      "A": "did not mention",
+      "B": "will not mentioned",
+      "C": "not mentioning",
+      "D": "do not mentioning",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "With a different subject, would rather can take a past form for a present or future preference.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0019",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "Which sentence uses optative may to express a blessing?",
+    "options": {
+      "A": "Was your journey safe?",
+      "B": "May your journey be safe!",
+      "C": "Your journey was safe.",
+      "D": "You must travel safely.",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "May followed by the subject and a base verb expresses an optative wish.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0020",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "Which sentence reports a factual claim instead of a demand?",
+    "options": {
+      "A": "He insisted that she leave.",
+      "B": "He demanded that she leave.",
+      "C": "He insisted that he was innocent.",
+      "D": "He proposed that she leave.",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Was reports an assertion about a state. The other clauses express desired actions.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0021",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "Complete the fixed expression “Be that as it ___, the evidence remains.”",
+    "options": {
+      "A": "does",
+      "B": "may",
+      "C": "has",
+      "D": "is being",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Be that as it may is a concessive formula meaning even so.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0022",
+    "subtopic": "Subjunctive and unreal time",
+    "stem": "She speaks as if she ___ the meeting yesterday, but she was abroad and had no connection. Choose the past counterfactual.",
+    "options": {
+      "A": "attends",
+      "B": "has to attend",
+      "C": "will attend",
+      "D": "had attended",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The supposed attendance predates the present act of speaking, so had attended marks anterior unreality.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Subjunctive and unreal time",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0023",
+    "subtopic": "Question tags",
+    "stem": "I am next on the list, ___?",
+    "options": {
+      "A": "am I",
+      "B": "isn’t I",
+      "C": "aren’t I",
+      "D": "don’t I",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Standard conversational English normally uses aren’t I after affirmative I am.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0024",
+    "subtopic": "Question tags",
+    "stem": "Nobody objected to the motion, ___?",
+    "options": {
+      "A": "did they",
+      "B": "do they",
+      "C": "didn’t they",
+      "D": "was he",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Nobody is negative in meaning. A positive past tag uses did and singular they.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0025",
+    "subtopic": "Question tags",
+    "stem": "Let’s postpone the vote, ___?",
+    "options": {
+      "A": "are we",
+      "B": "shall we",
+      "C": "do we",
+      "D": "will they",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "An inclusive suggestion with let’s conventionally takes shall we.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0026",
+    "subtopic": "Question tags",
+    "stem": "There were hardly any seats left, ___?",
+    "options": {
+      "A": "was it",
+      "B": "did they",
+      "C": "were there",
+      "D": "weren’t there",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Hardly gives negative force. Existential there is retained in the positive tag.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0027",
+    "subtopic": "Question tags",
+    "stem": "She used to cycle to school, ___? Choose the ordinary modern did-tag.",
+    "options": {
+      "A": "didn’t she",
+      "B": "had she",
+      "C": "doesn’t she",
+      "D": "did she",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Used to describes a past habit, so the normal negative did-tag is didn’t she.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0028",
+    "subtopic": "Question tags",
+    "stem": "Nothing has changed since April, ___?",
+    "options": {
+      "A": "have they",
+      "B": "did it",
+      "C": "hasn’t it",
+      "D": "has it",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Nothing is negative and takes it in the tag. The perfect auxiliary is has.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0029",
+    "subtopic": "Question tags",
+    "stem": "You’d better check the lock, ___?",
+    "options": {
+      "A": "didn’t you",
+      "B": "wouldn’t you",
+      "C": "hadn’t you",
+      "D": "aren’t you",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The contraction in had better represents had.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0030",
+    "subtopic": "Question tags",
+    "stem": "You’d prefer the aisle seat, ___?",
+    "options": {
+      "A": "wouldn’t you",
+      "B": "won’t you",
+      "C": "hadn’t you",
+      "D": "don’t you",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Before the bare verb prefer, the contraction stands for would.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0031",
+    "subtopic": "Question tags",
+    "stem": "These are the revised figures, ___?",
+    "options": {
+      "A": "isn’t it",
+      "B": "aren’t these",
+      "C": "don’t they",
+      "D": "aren’t they",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Plural demonstratives these and those are replaced by they in a tag.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "grammar",
+    "sectionLabel": "English Grammar",
+    "subject": "English Grammar",
+    "topic": "Tenses, Conditionals & Question Tags",
+    "chapterId": "grammar-16",
+    "chapterTitle": "Chapter 16: Conditionals, Subjunctive & Question Tags",
+    "levels": [
+      "6-8",
+      "9-10",
+      "11-12"
+    ],
+    "primaryLevel": "6-8",
+    "id": "TRE-X31-GRAMMAR-0032",
+    "subtopic": "Question tags",
+    "stem": "Few members voted against the plan, ___?",
+    "options": {
+      "A": "didn’t they",
+      "B": "did they",
+      "C": "do they",
+      "D": "were they",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Few has a negative orientation, unlike a few. The matching tag is positive.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original exercise · Chapter 16: Conditionals, Subjunctive & Question Tags · Question tags",
+    "verificationStatus": "needs-review"
   }
 ]

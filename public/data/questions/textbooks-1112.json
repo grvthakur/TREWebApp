@@ -36330,5 +36330,2255 @@
     "board": "Bihar SCERT",
     "schoolClass": "Class 12",
     "textbook": "Rainbow II"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-british-vs-american-spelling",
+    "chapterTitle": "British vs American Spelling",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0001",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “British vs American Spelling”, consider this observation. An editor changes colour to color throughout a manuscript. Which reading best explains its significance?",
+    "options": {
+      "A": "Bodily exhaustion exposes the human cost of transport",
+      "B": "Vegetation can reduce erosion",
+      "C": "Desire turns abundance into deprivation",
+      "D": "Editorial consistency can motivate a spelling change",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "An editor changes colour to color throughout a manuscript. The pair centre and center illustrates regional orthography. These details support the following reading — editorial consistency can motivate a spelling change.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · British vs American Spelling (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-british-vs-american-spelling",
+    "chapterTitle": "British vs American Spelling",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0002",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? The pair centre and center illustrates regional orthography.",
+    "options": {
+      "A": "Harvesting Rain",
+      "B": "Old, Middle & Modern English",
+      "C": "British vs American Spelling",
+      "D": "Indian English Drama/Novel",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "British vs American Spelling fits the clue. An editor changes colour to color throughout a manuscript.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · British vs American Spelling (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-british-vs-american-spelling",
+    "chapterTitle": "British vs American Spelling",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0003",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “British vs American Spelling”, what does “orthography” mean? “The pair centre and center illustrates regional orthography.”",
+    "options": {
+      "A": "shakes",
+      "B": "spelling conventions",
+      "C": "rapid repeated sound",
+      "D": "slightly wet",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “orthography” means “spelling conventions”. The context is the following idea — the pair centre and center illustrates regional orthography.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · British vs American Spelling (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-indian-english-drama-novel",
+    "chapterTitle": "Indian English Drama/Novel",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0004",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Indian English Drama/Novel”, consider this observation. A playwright relies on stage directions where a novelist uses narration. Which reading best explains its significance?",
+    "options": {
+      "A": "Genre shapes how actions reach an audience",
+      "B": "Self-deprecation softens a critique of haste",
+      "C": "Learning can connect cultures across frontiers",
+      "D": "Bodily exhaustion exposes the human cost of transport",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A playwright relies on stage directions where a novelist uses narration. Indian writers in English use both stage dialogue and narrative prose. These details support the following reading — genre shapes how actions reach an audience.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · Indian English Drama/Novel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-indian-english-drama-novel",
+    "chapterTitle": "Indian English Drama/Novel",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0005",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Indian writers in English use both stage dialogue and narrative prose.",
+    "options": {
+      "A": "The Sleeping Porter",
+      "B": "Indian English Drama/Novel",
+      "C": "The Pace for Living",
+      "D": "Harvesting Rain",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Indian English Drama/Novel fits the clue. A playwright relies on stage directions where a novelist uses narration.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · Indian English Drama/Novel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-indian-english-drama-novel",
+    "chapterTitle": "Indian English Drama/Novel",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0006",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Indian English Drama/Novel”, what does “genre” mean? “Genre shapes how actions reach an audience.”",
+    "options": {
+      "A": "literary form",
+      "B": "brothers or sisters",
+      "C": "rapid repeated sound",
+      "D": "opposition or hostility",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “genre” means “literary form”. The context is the following idea — genre shapes how actions reach an audience.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · Indian English Drama/Novel (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-old-middle-modern-english",
+    "chapterTitle": "Old, Middle & Modern English",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0007",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Old, Middle & Modern English”, consider this observation. A historian compares the language of Beowulf with Chaucer's. Which reading best explains its significance?",
+    "options": {
+      "A": "Learning can connect cultures across frontiers",
+      "B": "Cultural authenticity matters more than imitation",
+      "C": "Bodily exhaustion exposes the human cost of transport",
+      "D": "English changed substantially between literary periods",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A historian compares the language of Beowulf with Chaucer's. The Norman Conquest is a landmark in the history of English. These details support the following reading — english changed substantially between literary periods.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · Old, Middle & Modern English (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-old-middle-modern-english",
+    "chapterTitle": "Old, Middle & Modern English",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0008",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? The Norman Conquest is a landmark in the history of English.",
+    "options": {
+      "A": "The Sleeping Porter",
+      "B": "Indian English Drama/Novel",
+      "C": "Old, Middle & Modern English",
+      "D": "What Is Wrong with Indian Films",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Old, Middle & Modern English fits the clue. A historian compares the language of Beowulf with Chaucer's.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · Old, Middle & Modern English (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-old-middle-modern-english",
+    "chapterTitle": "Old, Middle & Modern English",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0009",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Old, Middle & Modern English”, what does “landmark” mean? “The Norman Conquest is a landmark in the history of English.”",
+    "options": {
+      "A": "significant event",
+      "B": "challenges",
+      "C": "goes against",
+      "D": "catches on its way",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “landmark” means “significant event”. The context is the following idea — the Norman Conquest is a landmark in the history of English.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on Bihar SCERT · Story of English · Old, Middle & Modern English (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-a-photograph",
+    "chapterTitle": "A Photograph",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0010",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “A Photograph”, consider this observation. A photograph preserves a mother's childhood holiday. Which reading best explains its significance?",
+    "options": {
+      "A": "A fixed image intensifies awareness of passing time",
+      "B": "Family solidarity sustains survival at sea",
+      "C": "Physical vulnerability qualifies the romance of pilgrimage",
+      "D": "Changing education alters an intimate relationship",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A photograph preserves a mother's childhood holiday. A daughter recalls laughter over an old seaside snapshot. These details support the following reading — a fixed image intensifies awareness of passing time.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Hornbill · A Photograph (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-a-photograph",
+    "chapterTitle": "A Photograph",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0011",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A daughter recalls laughter over an old seaside snapshot.",
+    "options": {
+      "A": "Childhood",
+      "B": "A Photograph",
+      "C": "The Portrait of a Lady",
+      "D": "Father to Son",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A Photograph fits the clue. A photograph preserves a mother's childhood holiday.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · A Photograph (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-a-photograph",
+    "chapterTitle": "A Photograph",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0012",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “A Photograph”, what does “preserves” mean? “A photograph preserves a mother's childhood holiday.”",
+    "options": {
+      "A": "being shut out",
+      "B": "confused",
+      "C": "narrow shelf of rock",
+      "D": "keeps intact",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “preserves” means “keeps intact”. The context is the following idea — a photograph preserves a mother's childhood holiday.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · A Photograph (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-childhood",
+    "chapterTitle": "Childhood",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0013",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Childhood”, consider this observation. A speaker tests different moments at which innocence vanished. Which reading best explains its significance?",
+    "options": {
+      "A": "Self-questioning marks intellectual maturity",
+      "B": "New techniques reopen questions about antiquity",
+      "C": "Changing education alters an intimate relationship",
+      "D": "Physical vulnerability qualifies the romance of pilgrimage",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "A speaker tests different moments at which innocence vanished. Adults preach love while behaving inconsistently. These details support the following reading — self-questioning marks intellectual maturity.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Hornbill · Childhood (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-childhood",
+    "chapterTitle": "Childhood",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0014",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Adults preach love while behaving inconsistently.",
+    "options": {
+      "A": "Father to Son",
+      "B": "Silk Road",
+      "C": "Childhood",
+      "D": "The Adventure",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Childhood fits the clue. A speaker tests different moments at which innocence vanished.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · Childhood (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-childhood",
+    "chapterTitle": "Childhood",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0015",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Childhood”, what does “vanished” mean? “A speaker tests different moments at which innocence vanished.”",
+    "options": {
+      "A": "genuineness",
+      "B": "chooses not",
+      "C": "disappeared",
+      "D": "anxious anticipation",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “vanished” means “disappeared”. The context is the following idea — a speaker tests different moments at which innocence vanished.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · Childhood (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-laburnum-top",
+    "chapterTitle": "The Laburnum Top",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0016",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Laburnum Top”, consider this observation. A goldfinch briefly animates a silent tree. Which reading best explains its significance?",
+    "options": {
+      "A": "Personification gives a natural cycle a speaking voice",
+      "B": "A returning parent transforms stillness into activity",
+      "C": "Family solidarity sustains survival at sea",
+      "D": "An alternative past exposes historical contingency",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A goldfinch briefly animates a silent tree. A tree falls quiet once its small visitor leaves. These details support the following reading — a returning parent transforms stillness into activity.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Laburnum Top (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-laburnum-top",
+    "chapterTitle": "The Laburnum Top",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0017",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A tree falls quiet once its small visitor leaves.",
+    "options": {
+      "A": "Childhood",
+      "B": "Discovering Tut",
+      "C": "The Portrait of a Lady",
+      "D": "The Laburnum Top",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Laburnum Top fits the clue. A goldfinch briefly animates a silent tree.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Laburnum Top (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-laburnum-top",
+    "chapterTitle": "The Laburnum Top",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0018",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Laburnum Top”, what does “animates” mean? “A goldfinch briefly animates a silent tree.”",
+    "options": {
+      "A": "seemingly believable",
+      "B": "hides",
+      "C": "brings to life",
+      "D": "prediction",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “animates” means “brings to life”. The context is the following idea — a goldfinch briefly animates a silent tree.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Laburnum Top (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-portrait-of-a-lady",
+    "chapterTitle": "The Portrait of a Lady",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0019",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Portrait of a Lady”, consider this observation. A grandmother stops accompanying a boy to school. Which reading best explains its significance?",
+    "options": {
+      "A": "A fixed image intensifies awareness of passing time",
+      "B": "Changing education alters an intimate relationship",
+      "C": "Physical proximity cannot guarantee understanding",
+      "D": "Physical vulnerability qualifies the romance of pilgrimage",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "A grandmother stops accompanying a boy to school. Sparrows refuse crumbs beside a dead woman. These details support the following reading — changing education alters an intimate relationship.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Portrait of a Lady (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-portrait-of-a-lady",
+    "chapterTitle": "The Portrait of a Lady",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0020",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Sparrows refuse crumbs beside a dead woman.",
+    "options": {
+      "A": "The Portrait of a Lady",
+      "B": "Father to Son",
+      "C": "Childhood",
+      "D": "The Voice of the Rain",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Portrait of a Lady fits the clue. A grandmother stops accompanying a boy to school.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Portrait of a Lady (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-portrait-of-a-lady",
+    "chapterTitle": "The Portrait of a Lady",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0021",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Portrait of a Lady”, what does “accompanying” mean? “A grandmother stops accompanying a boy to school.”",
+    "options": {
+      "A": "vigour",
+      "B": "high regard",
+      "C": "useful change",
+      "D": "going with",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “accompanying” means “going with”. The context is the following idea — a grandmother stops accompanying a boy to school.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Portrait of a Lady (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-voice-of-the-rain",
+    "chapterTitle": "The Voice of the Rain",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0022",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Voice of the Rain”, consider this observation. Rain answers a question about its identity. Which reading best explains its significance?",
+    "options": {
+      "A": "Physical proximity cannot guarantee understanding",
+      "B": "A returning parent transforms stillness into activity",
+      "C": "Personification gives a natural cycle a speaking voice",
+      "D": "Family solidarity sustains survival at sea",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Rain answers a question about its identity. Water returning to earth is compared to a returning song. These details support the following reading — personification gives a natural cycle a speaking voice.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Voice of the Rain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-voice-of-the-rain",
+    "chapterTitle": "The Voice of the Rain",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0023",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Water returning to earth is compared to a returning song.",
+    "options": {
+      "A": "The Portrait of a Lady",
+      "B": "We’re Not Afraid to Die…",
+      "C": "Father to Son",
+      "D": "The Voice of the Rain",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Voice of the Rain fits the clue. Rain answers a question about its identity.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Voice of the Rain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Hornbill",
+    "chapterId": "ncert-class-11-hornbill-the-voice-of-the-rain",
+    "chapterTitle": "The Voice of the Rain",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Hornbill",
+    "id": "TRE-X31-TEXTBOOKS-1112-0024",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Voice of the Rain”, what does “identity” mean? “Rain answers a question about its identity.”",
+    "options": {
+      "A": "catches on its way",
+      "B": "strange",
+      "C": "who or what one is",
+      "D": "appeal",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “identity” means “who or what one is”. The context is the following idea — rain answers a question about its identity.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Hornbill · The Voice of the Rain (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-mother",
+    "chapterTitle": "Mother’s Day",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0025",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Mother’s Day”, consider this observation. Two women exchange personalities. Which reading best explains its significance?",
+    "options": {
+      "A": "Lasting delight can counter human suffering",
+      "B": "A returning parent transforms stillness into activity",
+      "C": "Changing education alters an intimate relationship",
+      "D": "A comic reversal exposes domestic exploitation",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Two women exchange personalities. Mrs Pearson's family encounters an unexpectedly assertive mother. These details support the following reading — a comic reversal exposes domestic exploitation.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Snapshots · Mother’s Day (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-mother",
+    "chapterTitle": "Mother’s Day",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0026",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Mrs Pearson's family encounters an unexpectedly assertive mother.",
+    "options": {
+      "A": "Mother’s Day",
+      "B": "We’re Not Afraid to Die…",
+      "C": "The Portrait of a Lady",
+      "D": "The Voice of the Rain",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Mother’s Day fits the clue. Two women exchange personalities.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · Mother’s Day (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-mother",
+    "chapterTitle": "Mother’s Day",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0027",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Mother’s Day”, what does “assertive” mean? “Mrs Pearson's family encounters an unexpectedly assertive mother.”",
+    "options": {
+      "A": "limitation",
+      "B": "turns down",
+      "C": "confidently firm",
+      "D": "concrete and perceptible",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “assertive” means “confidently firm”. The context is the following idea — mrs Pearson's family encounters an unexpectedly assertive mother.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · Mother’s Day (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-address",
+    "chapterTitle": "The Address",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0028",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Address”, consider this observation. Familiar household objects look alien in another home. Which reading best explains its significance?",
+    "options": {
+      "A": "Mechanical obedience reduces government to absurdity",
+      "B": "Possessions cannot restore a lost world",
+      "C": "Personification gives a natural cycle a speaking voice",
+      "D": "Changing education alters an intimate relationship",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Familiar household objects look alien in another home. A daughter decides to forget an address after the war. These details support the following reading — possessions cannot restore a lost world.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Address (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-address",
+    "chapterTitle": "The Address",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0029",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A daughter decides to forget an address after the war.",
+    "options": {
+      "A": "A Thing of Beauty",
+      "B": "A Roadside Stand",
+      "C": "The Voice of the Rain",
+      "D": "The Address",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Address fits the clue. Familiar household objects look alien in another home.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Address (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-address",
+    "chapterTitle": "The Address",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0030",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Address”, what does “alien” mean? “Familiar household objects look alien in another home.”",
+    "options": {
+      "A": "strange",
+      "B": "ambitions",
+      "C": "seemingly believable",
+      "D": "unpleasant",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “alien” means “strange”. The context is the following idea — familiar household objects look alien in another home.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Address (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-summer-of-the-beautiful-white-horse",
+    "chapterTitle": "The Summer of the Beautiful White Horse",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0031",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Summer of the Beautiful White Horse”, consider this observation. Two boys return a beautiful horse secretly. Which reading best explains its significance?",
+    "options": {
+      "A": "A comic reversal exposes domestic exploitation",
+      "B": "Mechanical obedience reduces government to absurdity",
+      "C": "Family honour competes with private desire",
+      "D": "Aesthetic irritation conceals economic indifference",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Two boys return a beautiful horse secretly. The Garoghlanian reputation complicates an apparent theft. These details support the following reading — family honour competes with private desire.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Summer of the Beautiful White Horse (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-summer-of-the-beautiful-white-horse",
+    "chapterTitle": "The Summer of the Beautiful White Horse",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0032",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? The Garoghlanian reputation complicates an apparent theft.",
+    "options": {
+      "A": "Mother’s Day",
+      "B": "The Summer of the Beautiful White Horse",
+      "C": "Aunt Jennifer’s Tigers",
+      "D": "We’re Not Afraid to Die…",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "The Summer of the Beautiful White Horse fits the clue. Two boys return a beautiful horse secretly.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Summer of the Beautiful White Horse (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-summer-of-the-beautiful-white-horse",
+    "chapterTitle": "The Summer of the Beautiful White Horse",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0033",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Summer of the Beautiful White Horse”, what does “reputation” mean? “The Garoghlanian reputation complicates an apparent theft.”",
+    "options": {
+      "A": "false impression",
+      "B": "public estimation",
+      "C": "period of time",
+      "D": "ambitions",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “reputation” means “public estimation”. The context is the following idea — the Garoghlanian reputation complicates an apparent theft.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Summer of the Beautiful White Horse (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-tale-of-melon-city",
+    "chapterTitle": "The Tale of Melon City",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0034",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Tale of Melon City”, consider this observation. A ruler is hanged under his own system of justice. Which reading best explains its significance?",
+    "options": {
+      "A": "A comic reversal exposes domestic exploitation",
+      "B": "Deliberate practice must be followed by self-verification",
+      "C": "Mechanical obedience reduces government to absurdity",
+      "D": "Fantasy offers escape from limited opportunities",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A ruler is hanged under his own system of justice. A fruit is installed on a throne. These details support the following reading — mechanical obedience reduces government to absurdity.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Tale of Melon City (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-tale-of-melon-city",
+    "chapterTitle": "The Tale of Melon City",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0035",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A fruit is installed on a throne.",
+    "options": {
+      "A": "Deep Water",
+      "B": "The Address",
+      "C": "Birth",
+      "D": "The Tale of Melon City",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "The Tale of Melon City fits the clue. A ruler is hanged under his own system of justice.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Tale of Melon City (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 11 Snapshots",
+    "chapterId": "ncert-class-11-snapshots-the-tale-of-melon-city",
+    "chapterTitle": "The Tale of Melon City",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 11",
+    "textbook": "Snapshots",
+    "id": "TRE-X31-TEXTBOOKS-1112-0036",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Tale of Melon City”, what does “absurdity” mean? “Mechanical obedience reduces government to absurdity.”",
+    "options": {
+      "A": "ridiculousness",
+      "B": "disappeared",
+      "C": "memories",
+      "D": "spelling conventions",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “absurdity” means “ridiculousness”. The context is the following idea — mechanical obedience reduces government to absurdity.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Snapshots · The Tale of Melon City (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-a-thing-of-beauty",
+    "chapterTitle": "A Thing of Beauty",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0037",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “A Thing of Beauty”, consider this observation. Beautiful things offer shelter from despondency. Which reading best explains its significance?",
+    "options": {
+      "A": "Different occupations reproduce inherited deprivation",
+      "B": "Cultural distance obstructs communication",
+      "C": "Lasting delight can counter human suffering",
+      "D": "Collective attendance expresses belated appreciation",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Beautiful things offer shelter from despondency. A flowery band binds human beings to the earth. These details support the following reading — lasting delight can counter human suffering.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · A Thing of Beauty (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-a-thing-of-beauty",
+    "chapterTitle": "A Thing of Beauty",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0038",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A flowery band binds human beings to the earth.",
+    "options": {
+      "A": "Indigo",
+      "B": "Deep Water",
+      "C": "A Thing of Beauty",
+      "D": "Aunt Jennifer’s Tigers",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A Thing of Beauty fits the clue. Beautiful things offer shelter from despondency.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · A Thing of Beauty (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-a-thing-of-beauty",
+    "chapterTitle": "A Thing of Beauty",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0039",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “A Thing of Beauty”, what does “despondency” mean? “Beautiful things offer shelter from despondency.”",
+    "options": {
+      "A": "required",
+      "B": "low spirits",
+      "C": "dangerous",
+      "D": "borders",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “despondency” means “low spirits”. The context is the following idea — beautiful things offer shelter from despondency.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · A Thing of Beauty (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-aunt-jennifer",
+    "chapterTitle": "Aunt Jennifer’s Tigers",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0040",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Aunt Jennifer’s Tigers”, consider this observation. Embroidered animals move fearlessly while their maker trembles. Which reading best explains its significance?",
+    "options": {
+      "A": "A shared interval may interrupt destructive habits",
+      "B": "Cultural distance obstructs communication",
+      "C": "Different occupations reproduce inherited deprivation",
+      "D": "Art projects the freedom denied to its creator",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Embroidered animals move fearlessly while their maker trembles. A wedding band weighs heavily on a sewing hand. These details support the following reading — art projects the freedom denied to its creator.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Aunt Jennifer’s Tigers (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-aunt-jennifer",
+    "chapterTitle": "Aunt Jennifer’s Tigers",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0041",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A wedding band weighs heavily on a sewing hand.",
+    "options": {
+      "A": "Aunt Jennifer’s Tigers",
+      "B": "A Thing of Beauty",
+      "C": "Indigo",
+      "D": "Deep Water",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Aunt Jennifer’s Tigers fits the clue. Embroidered animals move fearlessly while their maker trembles.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Aunt Jennifer’s Tigers (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-aunt-jennifer",
+    "chapterTitle": "Aunt Jennifer’s Tigers",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0042",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Aunt Jennifer’s Tigers”, what does “trembles” mean? “Embroidered animals move fearlessly while their maker trembles.”",
+    "options": {
+      "A": "shakes",
+      "B": "entice",
+      "C": "contrasting",
+      "D": "first-hand account",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “trembles” means “shakes”. The context is the following idea — embroidered animals move fearlessly while their maker trembles.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Aunt Jennifer’s Tigers (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-deep-water",
+    "chapterTitle": "Deep Water",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0043",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Deep Water”, consider this observation. A swimmer tests his recovery in open water. Which reading best explains its significance?",
+    "options": {
+      "A": "Different occupations reproduce inherited deprivation",
+      "B": "A shared interval may interrupt destructive habits",
+      "C": "Art projects the freedom denied to its creator",
+      "D": "Deliberate practice must be followed by self-verification",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A swimmer tests his recovery in open water. A terrifying experience at a YMCA pool leaves lasting fear. These details support the following reading — deliberate practice must be followed by self-verification.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Deep Water (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-deep-water",
+    "chapterTitle": "Deep Water",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0044",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A terrifying experience at a YMCA pool leaves lasting fear.",
+    "options": {
+      "A": "Lost Spring",
+      "B": "Aunt Jennifer’s Tigers",
+      "C": "Deep Water",
+      "D": "Keeping Quiet",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Deep Water fits the clue. A swimmer tests his recovery in open water.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Deep Water (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-deep-water",
+    "chapterTitle": "Deep Water",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0045",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Deep Water”, what does “deliberate” mean? “Deliberate practice must be followed by self-verification.”",
+    "options": {
+      "A": "duties",
+      "B": "intentional",
+      "C": "resists",
+      "D": "unfortunate events",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “deliberate” means “intentional”. The context is the following idea — deliberate practice must be followed by self-verification.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Deep Water (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-indigo",
+    "chapterTitle": "Indigo",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0046",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Indigo”, consider this observation. A leader accepts a partial refund for cultivators. Which reading best explains its significance?",
+    "options": {
+      "A": "A shared interval may interrupt destructive habits",
+      "B": "Cultural distance obstructs communication",
+      "C": "Breaking the prestige of authority matters beyond the amount",
+      "D": "Art projects the freedom denied to its creator",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A leader accepts a partial refund for cultivators. Champaran peasants challenge a compulsory crop arrangement. These details support the following reading — breaking the prestige of authority matters beyond the amount.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Indigo (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-indigo",
+    "chapterTitle": "Indigo",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0047",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Champaran peasants challenge a compulsory crop arrangement.",
+    "options": {
+      "A": "My Mother at Sixty-Six",
+      "B": "A Thing of Beauty",
+      "C": "Indigo",
+      "D": "Going Places",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Indigo fits the clue. A leader accepts a partial refund for cultivators.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Indigo (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-indigo",
+    "chapterTitle": "Indigo",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0048",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Indigo”, what does “compulsory” mean? “Champaran peasants challenge a compulsory crop arrangement.”",
+    "options": {
+      "A": "ridiculousness",
+      "B": "required",
+      "C": "corresponding partner",
+      "D": "bring about improvement",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “compulsory” means “required”. The context is the following idea — champaran peasants challenge a compulsory crop arrangement.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Indigo (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-keeping-quiet",
+    "chapterTitle": "Keeping Quiet",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0049",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Keeping Quiet”, consider this observation. A speaker invites everyone to pause together. Which reading best explains its significance?",
+    "options": {
+      "A": "Different occupations reproduce inherited deprivation",
+      "B": "Lasting delight can counter human suffering",
+      "C": "Outward vitality sharpens anxiety about mortality",
+      "D": "A shared interval may interrupt destructive habits",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A speaker invites everyone to pause together. A brief count introduces an appeal for global stillness. These details support the following reading — a shared interval may interrupt destructive habits.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Keeping Quiet (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-keeping-quiet",
+    "chapterTitle": "Keeping Quiet",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0050",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A brief count introduces an appeal for global stillness.",
+    "options": {
+      "A": "Keeping Quiet",
+      "B": "The Last Lesson",
+      "C": "My Mother at Sixty-Six",
+      "D": "Deep Water",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Keeping Quiet fits the clue. A speaker invites everyone to pause together.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Keeping Quiet (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-keeping-quiet",
+    "chapterTitle": "Keeping Quiet",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0051",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Keeping Quiet”, what does “interval” mean? “A shared interval may interrupt destructive habits.”",
+    "options": {
+      "A": "period of time",
+      "B": "water flowing over land",
+      "C": "directed at the wrong target",
+      "D": "suggests",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "Here “interval” means “period of time”. The context is the following idea — a shared interval may interrupt destructive habits.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Keeping Quiet (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-lost-spring",
+    "chapterTitle": "Lost Spring",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0052",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “Lost Spring”, consider this observation. A ragpicker and a bangle worker face distinct constraints. Which reading best explains its significance?",
+    "options": {
+      "A": "Temptation can imprison the person who yields",
+      "B": "Breaking the prestige of authority matters beyond the amount",
+      "C": "Different occupations reproduce inherited deprivation",
+      "D": "Art projects the freedom denied to its creator",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A ragpicker and a bangle worker face distinct constraints. Seemapuri and Firozabad frame two accounts of childhood. These details support the following reading — different occupations reproduce inherited deprivation.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Lost Spring (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-lost-spring",
+    "chapterTitle": "Lost Spring",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0053",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Seemapuri and Firozabad frame two accounts of childhood.",
+    "options": {
+      "A": "The Rattrap",
+      "B": "The Last Lesson",
+      "C": "Keeping Quiet",
+      "D": "Lost Spring",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Lost Spring fits the clue. A ragpicker and a bangle worker face distinct constraints.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Lost Spring (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-lost-spring",
+    "chapterTitle": "Lost Spring",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0054",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “Lost Spring”, what does “deprivation” mean? “Different occupations reproduce inherited deprivation.”",
+    "options": {
+      "A": "generous welcome",
+      "B": "lack of basic opportunities",
+      "C": "slightly wet",
+      "D": "carries imaginatively",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “deprivation” means “lack of basic opportunities”. The context is the following idea — different occupations reproduce inherited deprivation.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · Lost Spring (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-my-mother-at-sixty-six",
+    "chapterTitle": "My Mother at Sixty-Six",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0055",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “My Mother at Sixty-Six”, consider this observation. An ageing face is juxtaposed with running trees. Which reading best explains its significance?",
+    "options": {
+      "A": "Outward vitality sharpens anxiety about mortality",
+      "B": "Art projects the freedom denied to its creator",
+      "C": "Fantasy offers escape from limited opportunities",
+      "D": "Different occupations reproduce inherited deprivation",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "An ageing face is juxtaposed with running trees. An airport farewell ends with repeated smiles. These details support the following reading — outward vitality sharpens anxiety about mortality.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · My Mother at Sixty-Six (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-my-mother-at-sixty-six",
+    "chapterTitle": "My Mother at Sixty-Six",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0056",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? An airport farewell ends with repeated smiles.",
+    "options": {
+      "A": "Deep Water",
+      "B": "My Mother at Sixty-Six",
+      "C": "Going Places",
+      "D": "The Rattrap",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "My Mother at Sixty-Six fits the clue. An ageing face is juxtaposed with running trees.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · My Mother at Sixty-Six (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-my-mother-at-sixty-six",
+    "chapterTitle": "My Mother at Sixty-Six",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0057",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “My Mother at Sixty-Six”, what does “vitality” mean? “Outward vitality sharpens anxiety about mortality.”",
+    "options": {
+      "A": "confused",
+      "B": "follower",
+      "C": "restore value to",
+      "D": "energy and life",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Here “vitality” means “energy and life”. The context is the following idea — outward vitality sharpens anxiety about mortality.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · My Mother at Sixty-Six (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-the-last-lesson",
+    "chapterTitle": "The Last Lesson",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0058",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Last Lesson”, consider this observation. Villagers occupy the back benches for a final class. Which reading best explains its significance?",
+    "options": {
+      "A": "Outward vitality sharpens anxiety about mortality",
+      "B": "Lasting delight can counter human suffering",
+      "C": "Collective attendance expresses belated appreciation",
+      "D": "Temptation can imprison the person who yields",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Villagers occupy the back benches for a final class. M Hamel teaches French under a new language order. These details support the following reading — collective attendance expresses belated appreciation.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · The Last Lesson (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-the-last-lesson",
+    "chapterTitle": "The Last Lesson",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0059",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? M Hamel teaches French under a new language order.",
+    "options": {
+      "A": "The Last Lesson",
+      "B": "Going Places",
+      "C": "Deep Water",
+      "D": "Poets and Pancakes",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Last Lesson fits the clue. Villagers occupy the back benches for a final class.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · The Last Lesson (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-the-last-lesson",
+    "chapterTitle": "The Last Lesson",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0060",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Last Lesson”, what does “belated” mean? “Collective attendance expresses belated appreciation.”",
+    "options": {
+      "A": "looks like",
+      "B": "coming late",
+      "C": "stays on",
+      "D": "used",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “belated” means “coming late”. The context is the following idea — collective attendance expresses belated appreciation.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · The Last Lesson (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-the-rattrap",
+    "chapterTitle": "The Rattrap",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0061",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Rattrap”, consider this observation. A peddler compares worldly attractions to bait. Which reading best explains its significance?",
+    "options": {
+      "A": "Fantasy offers escape from limited opportunities",
+      "B": "Outward vitality sharpens anxiety about mortality",
+      "C": "Lasting delight can counter human suffering",
+      "D": "Temptation can imprison the person who yields",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A peddler compares worldly attractions to bait. Edla extends hospitality after a mistaken identity is exposed. These details support the following reading — temptation can imprison the person who yields.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Flamingo · The Rattrap (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-the-rattrap",
+    "chapterTitle": "The Rattrap",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0062",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Edla extends hospitality after a mistaken identity is exposed.",
+    "options": {
+      "A": "The Rattrap",
+      "B": "Lost Spring",
+      "C": "Going Places",
+      "D": "Poets and Pancakes",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Rattrap fits the clue. A peddler compares worldly attractions to bait.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · The Rattrap (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Flamingo",
+    "chapterId": "ncert-class-12-flamingo-the-rattrap",
+    "chapterTitle": "The Rattrap",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Flamingo",
+    "id": "TRE-X31-TEXTBOOKS-1112-0063",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Rattrap”, what does “hospitality” mean? “Edla extends hospitality after a mistaken identity is exposed.”",
+    "options": {
+      "A": "extreme fatigue",
+      "B": "quick at finding solutions",
+      "C": "generous welcome",
+      "D": "makes up",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "Here “hospitality” means “generous welcome”. The context is the following idea — edla extends hospitality after a mistaken identity is exposed.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Flamingo · The Rattrap (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-enemy",
+    "chapterTitle": "The Enemy",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0064",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Enemy”, consider this observation. A surgeon operates on an enemy prisoner. Which reading best explains its significance?",
+    "options": {
+      "A": "Temptation can imprison the person who yields",
+      "B": "Attempts to control fate bring about ironic defeat",
+      "C": "Collective attendance expresses belated appreciation",
+      "D": "Professional duty conflicts with wartime allegiance",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A surgeon operates on an enemy prisoner. Dr Sadao shelters an injured American. These details support the following reading — professional duty conflicts with wartime allegiance.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Enemy (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-enemy",
+    "chapterTitle": "The Enemy",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0065",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Dr Sadao shelters an injured American.",
+    "options": {
+      "A": "The Friendly Mongoose",
+      "B": "On the Face of It",
+      "C": "The Enemy",
+      "D": "Journey to the End of the Earth",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The Enemy fits the clue. A surgeon operates on an enemy prisoner.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Enemy (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-enemy",
+    "chapterTitle": "The Enemy",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0066",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Enemy”, what does “allegiance” mean? “Professional duty conflicts with wartime allegiance.”",
+    "options": {
+      "A": "memories",
+      "B": "loyalty",
+      "C": "quiet refuge",
+      "D": "actions",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “allegiance” means “loyalty”. The context is the following idea — professional duty conflicts with wartime allegiance.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Enemy (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-third-level",
+    "chapterTitle": "The Third Level",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0067",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Third Level”, consider this observation. A commuter discovers an unexpected railway level. Which reading best explains its significance?",
+    "options": {
+      "A": "Remote landscapes make planetary interdependence visible",
+      "B": "Attempts to control fate bring about ironic defeat",
+      "C": "An imagined past offers refuge from modern strain",
+      "D": "Temptation can imprison the person who yields",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "A commuter discovers an unexpected railway level. Old currency is needed for a journey to Galesburg. These details support the following reading — an imagined past offers refuge from modern strain.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Third Level (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-third-level",
+    "chapterTitle": "The Third Level",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0068",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? Old currency is needed for a journey to Galesburg.",
+    "options": {
+      "A": "The Third Level",
+      "B": "Journey to the End of the Earth",
+      "C": "Tansen",
+      "D": "The Friendly Mongoose",
+      "E": "Not Attempted"
+    },
+    "answer": "A",
+    "explanation": "The Third Level fits the clue. A commuter discovers an unexpected railway level.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Third Level (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-third-level",
+    "chapterTitle": "The Third Level",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0069",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Third Level”, what does “refuge” mean? “An imagined past offers refuge from modern strain.”",
+    "options": {
+      "A": "looks like",
+      "B": "shelter",
+      "C": "used",
+      "D": "flourish",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “refuge” means “shelter”. The context is the following idea — an imagined past offers refuge from modern strain.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Third Level (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-tiger-king",
+    "chapterTitle": "The Tiger King",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0070",
+    "subtopic": "Interpretation",
+    "stem": "In the context of “The Tiger King”, consider this observation. A wooden toy fulfils a prophecy unexpectedly. Which reading best explains its significance?",
+    "options": {
+      "A": "Conversation challenges internalised social exclusion",
+      "B": "Foresight helps counter the danger of a performance",
+      "C": "Relationships transform shelter into a home",
+      "D": "Attempts to control fate bring about ironic defeat",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "A wooden toy fulfils a prophecy unexpectedly. A ruler hunts animals to escape a prediction about his death. These details support the following reading — attempts to control fate bring about ironic defeat.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Tiger King (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-tiger-king",
+    "chapterTitle": "The Tiger King",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0071",
+    "subtopic": "Text identification",
+    "stem": "Which selection or study topic best fits this clue? A ruler hunts animals to escape a prediction about his death.",
+    "options": {
+      "A": "The Third Level",
+      "B": "Journey to the End of the Earth",
+      "C": "The Tiger King",
+      "D": "Memories of Childhood",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The Tiger King fits the clue. A wooden toy fulfils a prophecy unexpectedly.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Tiger King (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "NCERT 12 Vistas",
+    "chapterId": "ncert-class-12-vistas-the-tiger-king",
+    "chapterTitle": "The Tiger King",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "NCERT",
+    "schoolClass": "Class 12",
+    "textbook": "Vistas",
+    "id": "TRE-X31-TEXTBOOKS-1112-0072",
+    "subtopic": "Vocabulary in context",
+    "stem": "In this comment on “The Tiger King”, what does “prophecy” mean? “A wooden toy fulfils a prophecy unexpectedly.”",
+    "options": {
+      "A": "confused",
+      "B": "prediction",
+      "C": "careful with resources",
+      "D": "believed to exist",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Here “prophecy” means “prediction”. The context is the following idea — a wooden toy fulfils a prophecy unexpectedly.",
+    "difficulty": "Easy",
+    "sourceRef": "Original practice based on NCERT · Vistas · The Tiger King (paraphrase)",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-british-vs-american-spelling",
+    "chapterTitle": "British vs American Spelling",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0073",
+    "subtopic": "Applied reading",
+    "stem": "“British vs American Spelling” — The editor replaced the spelling theatre with theater for a US readership. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "an origin story",
+      "B": "impulsive choice",
+      "C": "public responsibility",
+      "D": "regional usage",
+      "E": "Not Attempted"
+    },
+    "answer": "D",
+    "explanation": "Both spellings are standard in their respective conventions.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Story of English · British vs American Spelling",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-indian-english-drama-novel",
+    "chapterTitle": "Indian English Drama/Novel",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0074",
+    "subtopic": "Applied reading",
+    "stem": "“Indian English Drama/Novel” — The dramatist revealed a family conflict through a tense exchange on stage. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "restraint in care",
+      "B": "dialogue",
+      "C": "insatiability",
+      "D": "dramatic delay",
+      "E": "Not Attempted"
+    },
+    "answer": "B",
+    "explanation": "Spoken interaction can convey conflict without a narrator.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Story of English · Indian English Drama/Novel",
+    "verificationStatus": "needs-review"
+  },
+  {
+    "section": "textbooks-1112",
+    "sectionLabel": "NCERT & SCERT (Classes 11–12)",
+    "subject": "NCERT & SCERT (Classes 11–12)",
+    "topic": "SCERT 11-12 Story of Eng",
+    "chapterId": "bihar-scert-class-11-12-story-of-english-old-middle-modern-english",
+    "chapterTitle": "Old, Middle & Modern English",
+    "levels": [
+      "11-12"
+    ],
+    "primaryLevel": "11-12",
+    "board": "Bihar SCERT",
+    "schoolClass": "Classes 11–12",
+    "textbook": "Story of English",
+    "id": "TRE-X31-TEXTBOOKS-1112-0075",
+    "subtopic": "Applied reading",
+    "stem": "“Old, Middle & Modern English” — The historian traced a change in vocabulary across successive centuries. Which idea does this example illustrate most directly?",
+    "options": {
+      "A": "inward transformation",
+      "B": "humility",
+      "C": "diachronic study",
+      "D": "dialogue",
+      "E": "Not Attempted"
+    },
+    "answer": "C",
+    "explanation": "The analysis follows language through time.",
+    "difficulty": "Moderate",
+    "sourceRef": "Original contextual exercise · Bihar SCERT · Story of English · Old, Middle & Modern English",
+    "verificationStatus": "needs-review"
   }
 ]

@@ -36,7 +36,8 @@ import type {
 } from '../types';
 
 export type AttemptStatusFilter = 'all' | 'unattempted' | 'incorrect';
-export type SessionSizeOption = 10 | 25 | 50 | 100 | 'all';
+export type SessionSizeOption = 5 | 10 | 15 | 20 | 25 | 30 | 40 | 50 | 100 | 'all';
+const VALID_SESSION_SIZES: readonly number[] = [5, 10, 15, 20, 25, 30, 40, 50, 100];
 export type ResultReviewTab = 'all' | 'incorrect' | 'unattempted';
 
 export interface ReportedQuestionEntry {
@@ -501,7 +502,7 @@ export const TopicPracticePage: React.FC = () => {
   const [sessionSize, setSessionSize] = useState<SessionSizeOption>(() => {
     if (requestedSizeParam === 'all') return 'all';
     const n = Number(requestedSizeParam);
-    if (n === 10 || n === 25 || n === 50 || n === 100) return n;
+    if (VALID_SESSION_SIZES.includes(n)) return n as SessionSizeOption;
     return autostartParam ? 'all' : 25;
   });
   const [mode, setMode] = useState<'learning' | 'test'>(
@@ -738,13 +739,10 @@ export const TopicPracticePage: React.FC = () => {
     );
 
     if (autostartParam && hasDirectFilter) {
-      const launchSize: SessionSizeOption =
-        requestedSizeParam === '10' ||
-        requestedSizeParam === '25' ||
-        requestedSizeParam === '50' ||
-        requestedSizeParam === '100'
-          ? (Number(requestedSizeParam) as SessionSizeOption)
-          : 'all';
+      const reqN = Number(requestedSizeParam);
+      const launchSize: SessionSizeOption = VALID_SESSION_SIZES.includes(reqN)
+        ? (reqN as SessionSizeOption)
+        : 'all';
       let chosen: Question[] = [];
       if (retryIdsParam) {
         const wanted = new Set(retryIdsParam.split(',').map((s) => s.trim()).filter(Boolean));
@@ -852,8 +850,64 @@ export const TopicPracticePage: React.FC = () => {
     setReportNote('');
   }, [idx, session]);
 
+  // Persistent fresh-question cycle per user/level/section/topic/chapter
+  const cycleStorageKey = useMemo(
+    () => getPracticeCycleStorageKey(getActiveDbUserId(), level, selectedSection, selectedTopic, selectedChapter),
+    [level, selectedSection, selectedTopic, selectedChapter],
+  );
+  const [servedCycleIds, setServedCycleIds] = useState<string[]>([]);
+
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem(cycleStorageKey);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          setServedCycleIds(parsed.filter((x): x is string => typeof x === 'string'));
+          return;
+        }
+      }
+    } catch { /* ignore */ }
+    setServedCycleIds([]);
+  }, [cycleStorageKey]);
+
+  const servedCycleSet = useMemo(() => new Set(servedCycleIds), [servedCycleIds]);
+  const freshRemainingCount = useMemo(
+    () => filteredQuestions.filter((q) => !servedCycleSet.has(q.id)).length,
+    [filteredQuestions, servedCycleSet],
+  );
+
+  const resetPracticeCycle = () => {
+    setServedCycleIds([]);
+    try { localStorage.removeItem(cycleStorageKey); } catch { /* ignore */ }
+  };
+
+  const startFreshTest = () => {
+    const { chosen, exhaustedBefore } = selectFreshPracticeBatch(filteredQuestions, sessionSize, servedCycleSet);
+    if (exhaustedBefore || chosen.length === 0) {
+      resetPracticeCycle();
+      const restarted = selectFreshPracticeBatch(filteredQuestions, sessionSize, new Set());
+      if (restarted.chosen.length === 0) return;
+      const nextServed = restarted.chosen.map((q) => q.id);
+      setServedCycleIds(nextServed);
+      try { localStorage.setItem(cycleStorageKey, JSON.stringify(nextServed)); } catch { /* ignore */ }
+      clearPersistedSession();
+      setAutostartEmptyNotice(false);
+      setSession(restarted.chosen);
+      setIdx(0); setAnswers({}); setRevealed({}); setSkipped({}); setElapsedSeconds(0); setSubmitted(false); setIsIncorrectRetry(false); setReviewTab('all');
+      return;
+    }
+    const nextServed = Array.from(new Set([...servedCycleIds, ...chosen.map((q) => q.id)]));
+    setServedCycleIds(nextServed);
+    try { localStorage.setItem(cycleStorageKey, JSON.stringify(nextServed)); } catch { /* ignore */ }
+    clearPersistedSession();
+    setAutostartEmptyNotice(false);
+    setSession(chosen);
+    setIdx(0); setAnswers({}); setRevealed({}); setSkipped({}); setElapsedSeconds(0); setSubmitted(false); setIsIncorrectRetry(false); setReviewTab('all');
+  };
+
   const startSession = () => {
-    const pool = shuffleOrder ? [...filteredQuestions].sort(() => Math.random() - 0.5) : filteredQuestions;
+    const pool = shuffleOrder ? fisherYatesShuffle(filteredQuestions) : filteredQuestions;
     const chosen = sliceSessionQuestions(pool, sessionSize);
     if (chosen.length === 0) return;
     clearPersistedSession();
@@ -1507,7 +1561,7 @@ export const TopicPracticePage: React.FC = () => {
 
             <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Inline Session Size">
               <span className="text-[11px] font-semibold text-muted mr-1">Size:</span>
-              {([10, 25, 50, 100] as const).map((sz) => (
+              {([5, 10, 15, 20, 25, 30, 40, 50, 100] as const).map((sz) => (
                 <button
                   key={sz}
                   type="button"
@@ -2074,7 +2128,7 @@ export const TopicPracticePage: React.FC = () => {
               }}
               className="w-full rounded-lg border px-3 py-2 text-sm"
             >
-              {([10, 25, 50, 100] as const).map((n) => (
+              {([5, 10, 15, 20, 25, 30, 40, 50, 100] as const).map((n) => (
                 <option key={n} value={String(n)} disabled={n > filteredQuestions.length}>
                   {n} Questions ({Math.min(n, filteredQuestions.length)} available)
                 </option>
@@ -2111,6 +2165,34 @@ export const TopicPracticePage: React.FC = () => {
             <span>Shuffle question order</span>
           </label>
           <div className="flex flex-wrap items-center gap-2.5">
+            <span className="text-xs text-muted font-medium">
+              Fresh Remaining: <b>{freshRemainingCount}</b> / {filteredQuestions.length}
+            </span>
+            {servedCycleIds.length > 0 && (
+              <button
+                type="button"
+                onClick={resetPracticeCycle}
+                className="btn-ghost py-1.5 px-2.5 text-xs"
+                title="Reset fresh-question cycle (preserves all past attempts & scores)"
+              >
+                Reset Practice Cycle
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={startFreshTest}
+              disabled={loading || filteredQuestions.length === 0}
+              className="btn-teal"
+            >
+              <Sparkles className="w-4 h-4" />
+              {freshRemainingCount === 0 && filteredQuestions.length > 0
+                ? 'Restart Fresh Cycle'
+                : `Start Fresh Test (${
+                    sessionSize === 'all'
+                      ? Math.max(freshRemainingCount, filteredQuestions.length)
+                      : Math.min(sessionSize, freshRemainingCount || filteredQuestions.length)
+                  } Qs)`}
+            </button>
             <button
               type="button"
               onClick={startSession}

@@ -37,10 +37,10 @@
 
 | Metric | Count / Progress | Track & Status |
 |---|---|---|
-| Structurally validated questions | **7,501** | Structural (`0` missing ans, `0` missing/dup opts A–D, `0` duplicate stems) |
-| Academically verified questions | **7,501** | Academic Track (`verificationStatus === 'academic-verified'`: **100% of all 12 baseline sections**) |
-| Verified answer keys | **7,501** | Academic Track (`7,501 / 7,501` audited against BPSC keys, NCERT, SCERT, Swan, Quirk, Abrams, Jones) |
-| Meaningful explanations authored | **7,501** | Academic Track (`7,501` non-template conceptual explanations; `657` Math/Reasoning include `solutionSteps[]`) |
+| Structurally validated questions | **9,004** | Structural (`0` missing ans, `0` missing/dup opts A–D, `0` duplicate stems) |
+| Academically verified questions | **7,501** | Academic Track (`verificationStatus === 'academic-verified'`; **`1,503`** incoming `TRE_1503` drafts honestly kept as `needs-review`) |
+| Verified answer keys | **7,501** | Academic Track (`7,501` verified; `1,503` incoming drafts queued for faculty review) |
+| Meaningful explanations authored | **9,004** | Non-empty explanations across all `9,004` unique MCQs |
 | Corrected distractors | **2,447+** | Academic Track (141 Batch A + 262 GS/Math + 570 Vocab + 214 RC/Terms + 506 PG-Adv + 754+ Textbooks) |
 | Newly authored unique questions | **120+** | Expansion Track (`75` new `grammar-06` MCQs `V4-GRM-0681`–`0755` + `45` distinct RC replacements `V4-RCM-0056`–`0100`) |
 | Expanded academic topics (Learn–Master–Revise) | **1 / 58+** | Expansion Track (`grammar-06` Gold-Standard Checkpoint approved; M7–M10 expansion queued next) |

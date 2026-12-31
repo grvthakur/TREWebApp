@@ -692,6 +692,30 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
   };
 
   if (err) return <div className="card p-6 text-sm text-rose-600">{err}</div>;
+  const [relatedMcqCount, setRelatedMcqCount] = useState<number | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    const pf = lesson?.practiceFilter;
+    if (!pf?.section || pf.section === 'all') {
+      setRelatedMcqCount(null);
+      return;
+    }
+    contentService
+      .getQuestionSection(pf.section)
+      .then((qs) => {
+        if (!active) return;
+        const matched = qs.filter((q) => {
+          if (pf.chapterId) return q.chapterId === pf.chapterId;
+          if (pf.topic) return (q.topic || q.subtopic || '').toLowerCase() === pf.topic.toLowerCase();
+          return true;
+        });
+        setRelatedMcqCount(matched.length);
+      })
+      .catch(() => { if (active) setRelatedMcqCount(null); });
+    return () => { active = false; };
+  }, [lesson?.id, lesson?.practiceFilter?.section, lesson?.practiceFilter?.chapterId, lesson?.practiceFilter?.topic]);
+
   if (!mod || !lesson) return <div className="card p-6 text-sm text-muted">Loading lesson...</div>;
 
   const isDone = doneIds.has(lesson.id);
@@ -1152,7 +1176,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
                 </button>
               )}
               <Link to={topicPracticeUrl} className="btn-teal py-1.5 px-3.5 text-xs whitespace-nowrap">
-                <Sparkles className="w-4 h-4 shrink-0" /> Practise Related MCQs
+                <Sparkles className="w-4 h-4 shrink-0" /> Practise Related MCQs{relatedMcqCount !== null ? ` (${relatedMcqCount})` : ''}
               </Link>
             </div>
           </div>

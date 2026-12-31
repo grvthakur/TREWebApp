@@ -11,10 +11,10 @@ const grammarQs = (Array.isArray(grammarQsData) ? grammarQsData : (grammarQsData
 const litQs = (Array.isArray(litQsData) ? litQsData : (litQsData as { questions: Question[] }).questions) as Question[];
 
 describe('Phase 1–4 & Phase 9 — Canonical Mapping, Fresh Practice Cycle & Sticky Toolbar', () => {
-  it('has ZERO missing chapterId across all 1,230 Grammar and 905 Literature questions', () => {
-    expect(grammarQs.length).toBe(1230);
+  it('has ZERO missing chapterId across all 1,262 Grammar and 1,025 Literature questions', () => {
+    expect(grammarQs.length).toBe(1262);
     expect(grammarQs.filter((q) => !q.chapterId).length).toBe(0);
-    expect(litQs.length).toBe(905);
+    expect(litQs.length).toBe(1025);
     expect(litQs.filter((q) => !q.chapterId).length).toBe(0);
   });
 
@@ -30,7 +30,7 @@ describe('Phase 1–4 & Phase 9 — Canonical Mapping, Fresh Practice Cycle & St
     expect(countCh(grammarQs, 'grammar-13')).toBe(55); // Phrases & Clauses
     expect(countCh(grammarQs, 'grammar-14')).toBe(55); // Non-Finite
     expect(countCh(grammarQs, 'grammar-15')).toBe(56); // Transformation
-    expect(countCh(grammarQs, 'grammar-16')).toBe(18); // Conditionals & Tags
+    expect(countCh(grammarQs, 'grammar-16')).toBe(50); // Conditionals & Tags
     expect(countCh(grammarQs, 'grammar-17')).toBe(54); // Punctuation
     expect(countCh(grammarQs, 'grammar-18')).toBe(54); // Error Detection
 
