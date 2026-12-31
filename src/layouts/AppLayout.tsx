@@ -186,7 +186,7 @@ export const AppLayout: React.FC<Props> = ({
                     <NavLink
                       key={item.to}
                       to={item.to}
-                      className="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[13px] font-medium transition hover:opacity-90"
+                      className="sidebar-nav-link flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[13px] font-medium"
                       style={{ color: 'var(--sidebar-text)' }}
                     >
                       <Icon className="w-4 h-4 shrink-0" style={{ color: 'var(--accent)' }} />
@@ -212,8 +212,8 @@ export const AppLayout: React.FC<Props> = ({
                       to={item.to}
                       end={item.to === '/'}
                       className={({ isActive }) =>
-                        `flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-[13px] font-medium transition ${
-                          isActive ? 'font-semibold shadow-sm' : 'hover:opacity-90'
+                        `sidebar-nav-link flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-[13px] font-medium ${
+                          isActive ? 'font-semibold shadow-sm' : ''
                         }`
                       }
                       style={({ isActive }) =>
