@@ -697,7 +697,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
   useEffect(() => {
     let active = true;
     const pf = lesson?.practiceFilter;
-    if (!pf?.section || pf.section === 'all') {
+    if (!pf?.section || pf.section === 'all' || typeof contentService.getQuestionSection !== 'function') {
       setRelatedMcqCount(null);
       return;
     }
