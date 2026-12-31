@@ -393,6 +393,7 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
   const [focusMode, setFocusMode] = useState(false);
   const [viewMode, setViewMode] = useState<'read' | 'revision'>('read');
   const [tocOpen, setTocOpen] = useState(false);
+  const [toolsOpen, setToolsOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [searchCursor, setSearchCursor] = useState(0);
@@ -1116,31 +1117,71 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
             <button onClick={() => setSearchOpen((v) => !v)} className={`py-1 px-2 text-xs ${searchOpen ? 'btn-teal' : 'btn-ghost'}`} title="Search inside chapter">
               <Search className="w-3.5 h-3.5" />
             </button>
-            <button onClick={() => setFontSize((f) => Math.max(14, f - 1))} className="btn-ghost py-1 px-2 text-xs" title="Smaller text">A−</button>
-            <button onClick={() => setFontSize((f) => Math.min(22, f + 1))} className="btn-ghost py-1 px-2 text-xs" title="Larger text">A+</button>
-            <button onClick={() => setHighlightMode((v) => !v)} className={`py-1 px-2 text-xs ${highlightMode ? 'btn-teal' : 'btn-ghost'}`} title="Highlight paragraphs">
-              <Highlighter className="w-3.5 h-3.5" />
-            </button>
-            <button onClick={() => setInkOpen((v) => !v)} className={`py-1 px-2 text-xs ${inkOpen ? 'btn-teal' : 'btn-ghost'}`} title="Handwritten ink overlay">
-              <PenTool className="w-3.5 h-3.5" />
-            </button>
-            <button onClick={toggleBookmark} className={`btn-ghost py-1 px-2 text-xs ${bookmarked ? 'text-amber-600' : ''}`} title="Bookmark chapter">
-              <Bookmark className="w-3.5 h-3.5" />
-            </button>
-            <button onClick={() => setNoteOpen((v) => !v)} className="btn-ghost py-1 px-2 text-xs" title="Personal note">
-              <StickyNote className="w-3.5 h-3.5" />
-            </button>
+            <div className="relative">
+              <button
+                type="button"
+                onClick={() => setToolsOpen((v) => !v)}
+                className={`py-1 px-2.5 text-xs ${toolsOpen || highlightMode || inkOpen || noteOpen ? 'btn-teal' : 'btn-ghost'}`}
+                title="Reading & annotation tools"
+              >
+                <PenTool className="w-3.5 h-3.5" />
+                <span>Tools</span>
+                <ChevronDown className="w-3 h-3" />
+              </button>
+              {toolsOpen && (
+                <div className="absolute right-0 mt-1.5 w-52 card p-2 z-30 shadow-xl space-y-1 text-xs">
+                  <div className="flex items-center justify-between px-2 py-1 border-b" style={{ borderColor: 'var(--border-subtle)' }}>
+                    <span className="text-muted font-semibold">Text Size</span>
+                    <div className="flex items-center gap-1">
+                      <button onClick={() => setFontSize((f) => Math.max(14, f - 1))} className="btn-ghost py-0.5 px-2 text-xs">A−</button>
+                      <button onClick={() => setFontSize((f) => Math.min(22, f + 1))} className="btn-ghost py-0.5 px-2 text-xs">A+</button>
+                    </div>
+                  </div>
+                  <button
+                    onClick={() => { setHighlightMode((v) => !v); setToolsOpen(false); }}
+                    className={`w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-left hover:bg-indigo-500/10 ${highlightMode ? 'font-bold text-teal-700 dark:text-teal-300' : ''}`}
+                  >
+                    <Highlighter className="w-3.5 h-3.5" /> {highlightMode ? 'Stop Highlighting' : 'Highlight Text'}
+                  </button>
+                  <button
+                    onClick={() => { setInkOpen((v) => !v); setToolsOpen(false); }}
+                    className={`w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-left hover:bg-indigo-500/10 ${inkOpen ? 'font-bold text-teal-700 dark:text-teal-300' : ''}`}
+                  >
+                    <PenTool className="w-3.5 h-3.5" /> {inkOpen ? 'Close Drawing Pen' : 'Study Ink / Draw'}
+                  </button>
+                  <button
+                    onClick={() => { toggleBookmark(); setToolsOpen(false); }}
+                    className={`w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-left hover:bg-indigo-500/10 ${bookmarked ? 'text-amber-600 font-bold' : ''}`}
+                  >
+                    <Bookmark className="w-3.5 h-3.5" /> {bookmarked ? 'Bookmarked' : 'Bookmark Chapter'}
+                  </button>
+                  <button
+                    onClick={() => { setNoteOpen((v) => !v); setToolsOpen(false); }}
+                    className="w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-left hover:bg-indigo-500/10"
+                  >
+                    <StickyNote className="w-3.5 h-3.5" /> Personal Note
+                  </button>
+                  <button
+                    onClick={() => { setFocusMode((v) => !v); setToolsOpen(false); }}
+                    className="w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-left hover:bg-indigo-500/10"
+                  >
+                    {focusMode ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
+                    {focusMode ? 'Exit Focus Mode' : 'Focus Mode'}
+                  </button>
+                  <button
+                    onClick={() => { setReportOpen((v) => !v); setToolsOpen(false); }}
+                    className="w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-left hover:bg-indigo-500/10 text-rose-600 dark:text-rose-400"
+                  >
+                    <Flag className="w-3.5 h-3.5" /> Report Issue
+                  </button>
+                </div>
+              )}
+            </div>
             <button onClick={toggleDone} className={isDone ? 'btn-teal py-1 px-2.5 text-xs' : 'btn-primary py-1 px-2.5 text-xs'} title="Mark chapter complete">
               <CheckCircle2 className="w-3.5 h-3.5" /> <span className="hidden md:inline">{isDone ? 'Completed' : 'Mark Complete'}</span>
             </button>
             <button onClick={() => downloadLessonPdf(mod.title, lesson)} className="btn-ghost py-1 px-2.5 text-xs" title="Download chapter as PDF">
               <Download className="w-3.5 h-3.5" /> <span className="hidden sm:inline">PDF</span>
-            </button>
-            <button onClick={() => setReportOpen((v) => !v)} className="btn-ghost py-1 px-2 text-xs" title="Report an error or broken link">
-              <Flag className="w-3.5 h-3.5" />
-            </button>
-            <button onClick={() => setFocusMode((v) => !v)} className="btn-ghost py-1 px-2 text-xs" title={focusMode ? 'Exit Focus Mode' : 'Focus Mode'}>
-              {focusMode ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
             </button>
             <button
               onClick={() => {

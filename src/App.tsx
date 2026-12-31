@@ -1,5 +1,5 @@
 import React, { Suspense, useEffect, useState } from 'react';
-import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import type { Session } from '@supabase/supabase-js';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { AppLayout } from './layouts/AppLayout';
@@ -46,6 +46,14 @@ import { isSupabaseConfigured, supabase } from './services/supabaseClient';
 import { checkCurrentUserRole, pullCloudProgress, runCloudSync, setSyncOwner } from './services/syncEngine';
 import { db, getOrCreateProfile, switchDatabaseToUser } from './storage/db';
 import type { ThemeMode, UserProfile } from './types';
+
+const ScrollToTop: React.FC = () => {
+  const { pathname, search } = useLocation();
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }, [pathname, search]);
+  return null;
+};
 
 export const App: React.FC = () => {
   const [profile, setProfile] = useState<UserProfile | null>(null);
@@ -179,6 +187,7 @@ export const App: React.FC = () => {
 
   return (
     <HashRouter>
+      <ScrollToTop />
       {welcomeQuote && (
         <WelcomeOverlay name={profile.name} quote={welcomeQuote} onContinue={() => setWelcomeQuote(null)} />
       )}
