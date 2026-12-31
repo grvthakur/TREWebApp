@@ -25,6 +25,10 @@ import { contentService } from '../services/contentService';
 import { downloadQuestionsPdf } from '../services/pdfService';
 import { QuestionBookView } from '../components/QuestionBookView';
 import { PassageCard } from '../components/PassageCard';
+import {
+  buildTopicsKeySegment,
+  dedupeQuestionsById,
+} from '../utils/practiceFilter';
 import { db, getActiveDbUserId } from '../storage/db';
 import type {
   AttemptRecord,
@@ -197,6 +201,8 @@ export function computeDynamicFacets(
   requestedSection: string,
   requestedTopic: string,
   requestedChapter: string,
+  requestedTopics?: string[],
+  requestedSubtopicPrefixes?: string[],
 ): DynamicTopicFacets {
   const levelPool = filterQuestionsByLevel(allQuestions, level);
 
@@ -237,8 +243,19 @@ export function computeDynamicFacets(
     .sort((a, b) => a[0].localeCompare(b[0]))
     .map(([val, count]) => ({ value: val, label: val, count }));
 
+  const activeMultiTopics = (requestedTopics ?? [])
+    .map((t) => t.trim().toLowerCase())
+    .filter((t) => t && t !== 'all');
+  const activePrefixes = (requestedSubtopicPrefixes ?? [])
+    .map((p) => p.trim().toLowerCase())
+    .filter(Boolean);
+
   let resolvedTopic = 'all';
-  if (requestedTopic && requestedTopic !== 'all') {
+  if (activeMultiTopics.length === 1) {
+    const single = activeMultiTopics[0];
+    const ci = topics.find((t) => t.value.toLowerCase() === single);
+    if (ci) resolvedTopic = ci.value;
+  } else if (activeMultiTopics.length === 0 && requestedTopic && requestedTopic !== 'all') {
     if (topicCounts.has(requestedTopic)) {
       resolvedTopic = requestedTopic;
     } else {
@@ -247,10 +264,23 @@ export function computeDynamicFacets(
     }
   }
 
-  const topicPool =
-    resolvedTopic === 'all'
-      ? sectionPool
-      : sectionPool.filter((q) => getQuestionTopic(q) === resolvedTopic);
+  let topicPool = sectionPool;
+  if (activeMultiTopics.length > 1) {
+    const wantedSet = new Set(activeMultiTopics);
+    topicPool = sectionPool.filter((q) => wantedSet.has(getQuestionTopic(q).toLowerCase()));
+  } else if (resolvedTopic !== 'all') {
+    topicPool = sectionPool.filter((q) => getQuestionTopic(q) === resolvedTopic);
+  } else if (activeMultiTopics.length === 1) {
+    // Explicit single requested topic does not exist in this section -> empty (never broaden silently!)
+    topicPool = [];
+  }
+
+  if (activePrefixes.length > 0) {
+    topicPool = topicPool.filter((q) => {
+      const sub = (q.subtopic || '').trim().toLowerCase();
+      return activePrefixes.some((p) => sub.startsWith(p));
+    });
+  }
 
   // Chapter counts from level + section + topic filtered pool
   const chapterCounts = new Map<string, { label: string; count: number }>();
@@ -279,11 +309,13 @@ export function computeDynamicFacets(
     }
   }
 
-  const matchingQuestions = explicitChapterMissing
-    ? []
-    : resolvedChapter === 'all'
-      ? topicPool
-      : topicPool.filter((q) => getQuestionChapterId(q) === resolvedChapter);
+  const matchingQuestions = dedupeQuestionsById(
+    explicitChapterMissing
+      ? []
+      : resolvedChapter === 'all'
+        ? topicPool
+        : topicPool.filter((q) => getQuestionChapterId(q) === resolvedChapter),
+  );
 
   return {
     sections,
@@ -470,7 +502,17 @@ export const TopicPracticePage: React.FC = () => {
 
   const initialLevel = normalizeLevelParam(searchParams.get('level'));
   const initialSection = searchParams.get('section') || 'all';
-  const initialTopic = searchParams.get('topic') || 'all';
+  const initialTopics = useMemo(
+    () => searchParams.getAll('topic').map((t) => t.trim()).filter((t) => t && t !== 'all'),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [],
+  );
+  const initialSubtopicPrefixes = useMemo(
+    () => searchParams.getAll('subtopicPrefix').map((p) => p.trim()).filter(Boolean),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [],
+  );
+  const initialTopic = initialTopics.length === 1 ? initialTopics[0] : 'all';
   const initialChapter = searchParams.get('chapter') || 'all';
   const moduleParam = searchParams.get('module');
   const lessonParam = searchParams.get('lesson');
@@ -498,6 +540,8 @@ export const TopicPracticePage: React.FC = () => {
   const [level, setLevel] = useState<TeachingLevel>(initialLevel);
   const [selectedSection, setSelectedSection] = useState<string>(initialSection);
   const [selectedTopic, setSelectedTopic] = useState<string>(initialTopic);
+  const [selectedTopics, setSelectedTopics] = useState<string[]>(initialTopics.length > 1 ? initialTopics : []);
+  const [selectedSubtopicPrefixes, setSelectedSubtopicPrefixes] = useState<string[]>(initialSubtopicPrefixes);
   const [selectedChapter, setSelectedChapter] = useState<string>(initialChapter);
   const [statusFilter, setStatusFilter] = useState<AttemptStatusFilter>('all');
   const [sessionSize, setSessionSize] = useState<SessionSizeOption>(() => {
@@ -563,11 +607,13 @@ export const TopicPracticePage: React.FC = () => {
       getTopicSessionStorageKey(
         getActiveDbUserId(),
         selectedSection,
-        selectedTopic,
+        selectedTopics.length > 1 || selectedSubtopicPrefixes.length > 0
+          ? buildTopicsKeySegment(selectedTopics, selectedSubtopicPrefixes)
+          : selectedTopic,
         selectedChapter,
         lessonParam,
       ),
-    [selectedSection, selectedTopic, selectedChapter, lessonParam],
+    [selectedSection, selectedTopic, selectedTopics, selectedSubtopicPrefixes, selectedChapter, lessonParam],
   );
 
   const clearPersistedSession = useCallback(
@@ -633,7 +679,14 @@ export const TopicPracticePage: React.FC = () => {
     if (lessonParam) next.set('lesson', lessonParam);
     if (level !== 'all') next.set('level', level);
     if (selectedSection !== 'all') next.set('section', selectedSection);
-    if (selectedTopic !== 'all') next.set('topic', selectedTopic);
+    if (selectedTopics.length > 1) {
+      for (const t of selectedTopics) next.append('topic', t);
+    } else if (selectedTopic !== 'all') {
+      next.set('topic', selectedTopic);
+    }
+    for (const p of selectedSubtopicPrefixes) {
+      next.append('subtopicPrefix', p);
+    }
     if (selectedChapter !== 'all') next.set('chapter', selectedChapter);
     if (autostartParam && session !== null) next.set('autostart', '1');
     if (backToLessonRoute) next.set('returnTo', backToLessonRoute);
@@ -645,6 +698,8 @@ export const TopicPracticePage: React.FC = () => {
     level,
     selectedSection,
     selectedTopic,
+    selectedTopics,
+    selectedSubtopicPrefixes,
     selectedChapter,
     autostartParam,
     session,
@@ -653,14 +708,14 @@ export const TopicPracticePage: React.FC = () => {
   ]);
 
   const facets = useMemo(
-    () => computeDynamicFacets(allQuestions, sectionMeta, level, selectedSection, selectedTopic, selectedChapter),
-    [allQuestions, sectionMeta, level, selectedSection, selectedTopic, selectedChapter],
+    () => computeDynamicFacets(allQuestions, sectionMeta, level, selectedSection, selectedTopic, selectedChapter, selectedTopics, selectedSubtopicPrefixes),
+    [allQuestions, sectionMeta, level, selectedSection, selectedTopic, selectedChapter, selectedTopics, selectedSubtopicPrefixes],
   );
 
   // All-levels facets for current section/topic/chapter (used for dynamic inline level pill counts!)
   const allLevelsFacets = useMemo(
-    () => computeDynamicFacets(allQuestions, sectionMeta, 'all', selectedSection, selectedTopic, selectedChapter),
-    [allQuestions, sectionMeta, selectedSection, selectedTopic, selectedChapter],
+    () => computeDynamicFacets(allQuestions, sectionMeta, 'all', selectedSection, selectedTopic, selectedChapter, selectedTopics, selectedSubtopicPrefixes),
+    [allQuestions, sectionMeta, selectedSection, selectedTopic, selectedChapter, selectedTopics, selectedSubtopicPrefixes],
   );
 
   const inlineLevelCounts = useMemo(() => {
@@ -732,6 +787,8 @@ export const TopicPracticePage: React.FC = () => {
     const hasDirectFilter = Boolean(
       (initialSection && initialSection !== 'all') ||
         (initialTopic && initialTopic !== 'all') ||
+        initialTopics.length > 0 ||
+        initialSubtopicPrefixes.length > 0 ||
         (initialChapter && initialChapter !== 'all') ||
         lessonParam ||
         mathOnlyParam ||
@@ -2003,6 +2060,37 @@ export const TopicPracticePage: React.FC = () => {
           </div>
         </div>
 
+        {(selectedTopics.length > 1 || selectedSubtopicPrefixes.length > 0) && (
+          <div className="flex flex-wrap items-center gap-1.5 text-xs pt-1">
+            <span className="font-semibold text-muted mr-1">
+              {selectedTopics.length > 1 ? 'Included Topics:' : 'Subtopic Scope:'}
+            </span>
+            {selectedTopics.length > 1 && selectedTopics.map((t) => (
+              <button
+                key={t}
+                type="button"
+                onClick={() => {
+                  setSelectedTopic(t);
+                  setSelectedTopics([]);
+                  setSelectedChapter('all');
+                }}
+                className="px-2.5 py-0.5 rounded-full font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20 hover:bg-indigo-500/20 transition-colors"
+                title={`Filter to ${t} only`}
+              >
+                {t}
+              </button>
+            ))}
+            {selectedSubtopicPrefixes.map((p) => (
+              <span
+                key={p}
+                className="px-2.5 py-0.5 rounded-full font-medium bg-teal-500/10 text-teal-700 dark:text-teal-300 border border-teal-500/20"
+              >
+                {p}
+              </span>
+            ))}
+          </div>
+        )}
+
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
           <div>
             <label htmlFor="tp-level" className="block text-xs font-semibold mb-1">
@@ -2035,6 +2123,8 @@ export const TopicPracticePage: React.FC = () => {
               onChange={(e) => {
                 setSelectedSection(e.target.value);
                 setSelectedTopic('all');
+                setSelectedTopics([]);
+                setSelectedSubtopicPrefixes([]);
                 setSelectedChapter('all');
               }}
               className="w-full rounded-lg border px-3 py-2 text-sm"
@@ -2060,6 +2150,8 @@ export const TopicPracticePage: React.FC = () => {
               value={facets.resolvedTopic}
               onChange={(e) => {
                 setSelectedTopic(e.target.value);
+                setSelectedTopics([]);
+                setSelectedSubtopicPrefixes([]);
                 setSelectedChapter('all');
               }}
               className="w-full rounded-lg border px-3 py-2 text-sm"

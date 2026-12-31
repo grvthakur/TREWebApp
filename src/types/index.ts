@@ -176,7 +176,9 @@ export interface Lesson {
   practiceFilter?: {
     section: string;
     topic?: string;
+    topics?: string[];
     subtopic?: string;
+    subtopicPrefixes?: string[];
     chapterId?: string;
     levels?: string[];
   };

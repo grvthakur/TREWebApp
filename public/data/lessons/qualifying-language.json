@@ -198,7 +198,10 @@
       ],
       "sourceRefs": [
         "BPSC — BPSC Official Recruitment Portal"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "qualifying"
+      }
     }
   ]
 }

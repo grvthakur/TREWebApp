@@ -195,7 +195,11 @@
       ],
       "sourceRefs": [
         "Purdue Online Writing Lab (OWL) — Reading Comprehension Strategies"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "comprehension",
+        "topic": "Prose & Poetry Analysis"
+      }
     }
   ]
 }

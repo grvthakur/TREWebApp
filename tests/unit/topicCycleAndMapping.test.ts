@@ -49,9 +49,17 @@ describe('Phase 1–4 & Phase 9 — Canonical Mapping, Fresh Practice Cycle & St
 
   it('aligns every Grammar (01–18) and Literature (01–13) lesson practiceFilter with exact canonical topic strings', () => {
     const gTopics = new Set(grammarQs.map((q) => q.topic));
-    const gLessons = (grammarLessonsData as { lessons: Array<{ id: string; practiceFilter?: { topic?: string; chapterId?: string } }> }).lessons;
+    const gLessons = (grammarLessonsData as { lessons: Array<{ id: string; practiceFilter?: { topic?: string; topics?: string[]; chapterId?: string } }> }).lessons;
     for (const l of gLessons) {
-      expect(l.practiceFilter?.topic && gTopics.has(l.practiceFilter.topic), `${l.id} topic mismatch: ${l.practiceFilter?.topic}`).toBe(true);
+      const list = l.practiceFilter?.topics?.length
+        ? l.practiceFilter.topics
+        : l.practiceFilter?.topic
+          ? [l.practiceFilter.topic]
+          : [];
+      expect(list.length, `${l.id} has no canonical topics`).toBeGreaterThan(0);
+      for (const t of list) {
+        expect(gTopics.has(t), `${l.id} topic mismatch: ${t}`).toBe(true);
+      }
       expect(l.practiceFilter?.chapterId).toBe(l.id);
     }
 

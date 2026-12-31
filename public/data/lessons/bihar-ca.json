@@ -115,7 +115,11 @@
       ],
       "sourceRefs": [
         "PRS Legislative Research — Official Bihar Budget 2026–27 Analysis"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topic": "Bihar Special"
+      }
     },
     {
       "id": "bihar-ca-02",
@@ -238,7 +242,14 @@
       "sourceRefs": [
         "NobelPrize.org — 2026 Nobel Prize in Literature — Official Release",
         "The Booker Prizes — The Booker Prize 2026 — Official Announcement"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "general-studies",
+        "topics": [
+          "Bihar Special",
+          "Current Affairs 2026"
+        ]
+      }
     },
     {
       "id": "bihar-ca-03",

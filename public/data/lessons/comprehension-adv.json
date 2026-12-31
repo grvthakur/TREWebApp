@@ -204,7 +204,10 @@
       ],
       "sourceRefs": [
         "Purdue Online Writing Lab (OWL) — Literary Analysis & Close Reading"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "comprehension"
+      }
     }
   ]
 }

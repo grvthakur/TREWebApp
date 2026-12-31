@@ -339,8 +339,11 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "grammar",
-        "topic": "Nouns & Parts of Speech",
         "chapterId": "grammar-01",
+        "topics": [
+          "Nouns & Parts of Speech",
+          "Word Formation"
+        ],
         "levels": [
           "6-8",
           "9-10",

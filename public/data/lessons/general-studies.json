@@ -743,7 +743,11 @@
       ],
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Polity"
+        "topics": [
+          "Geography",
+          "Polity",
+          "Indian Economy"
+        ]
       }
     },
     {
@@ -933,7 +937,11 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "General Science"
+        "topic": "General Science",
+        "subtopicPrefixes": [
+          "Physics",
+          "Chemistry"
+        ]
       },
       "externalReferences": [
         {
@@ -1081,7 +1089,10 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "General Science"
+        "topic": "General Science",
+        "subtopicPrefixes": [
+          "Biology"
+        ]
       },
       "externalReferences": [
         {
@@ -1215,7 +1226,10 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Polity"
+        "topics": [
+          "Geography",
+          "Polity"
+        ]
       },
       "externalReferences": [
         {
@@ -1463,7 +1477,10 @@
       "lastVerified": "2026-12-30",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Environment and Ecology"
+        "topics": [
+          "Environment and Ecology",
+          "Static GK"
+        ]
       },
       "externalReferences": [
         {

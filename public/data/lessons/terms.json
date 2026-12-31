@@ -224,7 +224,11 @@
       ],
       "sourceUrls": [
         "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_terms/index.html"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literary-terms",
+        "topic": "Literary Terms & Devices"
+      }
     },
     {
       "id": "terms-02",
@@ -426,7 +430,14 @@
       ],
       "sourceUrls": [
         "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_theory_and_schools_of_criticism/index.html"
-      ]
+      ],
+      "practiceFilter": {
+        "section": "literary-terms",
+        "topics": [
+          "Literary Terms & Devices",
+          "Criticism & Movements"
+        ]
+      }
     }
   ]
 }

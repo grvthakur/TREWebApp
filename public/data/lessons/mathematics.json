@@ -20,7 +20,12 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "HCF & LCM"
+        "topics": [
+          "Number System",
+          "HCF & LCM",
+          "Fractions and Decimals",
+          "Simplification"
+        ]
       },
       "externalReferences": [
         {
@@ -127,7 +132,11 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Profit and Loss"
+        "topics": [
+          "Percentage",
+          "Profit and Loss",
+          "Discount"
+        ]
       },
       "externalReferences": [
         {
@@ -230,7 +239,10 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Simple Interest"
+        "topics": [
+          "Simple Interest",
+          "Compound Interest"
+        ]
       },
       "externalReferences": [
         {
@@ -333,7 +345,11 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Ratio and Proportion"
+        "topics": [
+          "Ratio and Proportion",
+          "Partnership",
+          "Ages"
+        ]
       },
       "externalReferences": [
         {
@@ -502,7 +518,11 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Average"
+        "topics": [
+          "Average",
+          "Data Interpretation",
+          "Elementary Statistics"
+        ]
       },
       "externalReferences": [
         {
@@ -574,7 +594,10 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Time and Work"
+        "topics": [
+          "Time and Work",
+          "Pipes and Cisterns"
+        ]
       },
       "externalReferences": [
         {
@@ -642,7 +665,11 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Speed, Time and Distance"
+        "topics": [
+          "Speed, Time and Distance",
+          "Trains",
+          "Boats and Streams"
+        ]
       },
       "externalReferences": [
         {
@@ -735,7 +762,11 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Mensuration"
+        "topics": [
+          "Geometry",
+          "Mensuration",
+          "Probability"
+        ]
       },
       "externalReferences": [
         {
@@ -836,7 +867,15 @@
       "lastVerified": "2026-12-31",
       "practiceFilter": {
         "section": "general-studies",
-        "topic": "Number Series"
+        "topics": [
+          "Number Series",
+          "Alphabet Series",
+          "Coding-Decoding",
+          "Blood Relations",
+          "Analogy",
+          "Direction Sense",
+          "Ranking & Order"
+        ]
       },
       "externalReferences": [
         {

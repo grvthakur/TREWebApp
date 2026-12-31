@@ -37,7 +37,7 @@ describe('Release 1 Gate Regressions', () => {
     expect(topicPracticeSrc).toContain('mathOnlyParam');
 
     const math = mathLessonsData as unknown as {
-      lessons: Array<{ id: string; practiceFilter?: { section: string; topic?: string } }>;
+      lessons: Array<{ id: string; practiceFilter?: { section: string; topic?: string; topics?: string[] } }>;
     };
     const gs = gsData as unknown as { questions?: Array<{ topic?: string }> } | Array<{ topic?: string }>;
     const gsQs = Array.isArray(gs) ? gs : gs.questions ?? [];
@@ -45,10 +45,17 @@ describe('Release 1 Gate Regressions', () => {
     expect(math.lessons.length).toBe(10);
     for (const lesson of math.lessons) {
       expect(lesson.practiceFilter?.section).toBe('general-studies');
-      expect(lesson.practiceFilter?.topic).toBeTruthy();
-      expect(lesson.practiceFilter?.topic).not.toBe('Elementary Math');
-      expect(lesson.practiceFilter?.topic).not.toBe('Math & Reasoning');
-      const matched = gsQs.filter((q) => q.topic === lesson.practiceFilter!.topic);
+      const topicList = lesson.practiceFilter?.topics?.length
+        ? lesson.practiceFilter.topics
+        : lesson.practiceFilter?.topic
+          ? [lesson.practiceFilter.topic]
+          : [];
+      expect(topicList.length, `${lesson.id} has no topics`).toBeGreaterThan(0);
+      for (const t of topicList) {
+        expect(t).not.toBe('Elementary Math');
+        expect(t).not.toBe('Math & Reasoning');
+      }
+      const matched = gsQs.filter((q) => q.topic && topicList.includes(q.topic));
       expect(matched.length, `${lesson.id} matched 0 GS Qs`).toBeGreaterThan(0);
     }
   });

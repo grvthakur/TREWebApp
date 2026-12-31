@@ -10,6 +10,11 @@ import { downloadLessonPdf, downloadLessonRevisionPdf } from '../services/pdfSer
 import { getReferencesForModule } from '../data/textbookReferences';
 import { TextbookReferenceCard } from '../components/TextbookReferenceCard';
 import { renderFormattedInline } from '../utils/inlineFormat';
+import {
+  dedupeQuestionsById,
+  matchesPracticeFilter,
+  resolveCanonicalPracticeFilter,
+} from '../utils/practiceFilter';
 import { db, getActiveDbUserId } from '../storage/db';
 import type { Lesson, LessonBlock, LessonModuleData, TeachingLevel } from '../types';
 
@@ -198,7 +203,9 @@ const KindIcon: React.FC<{ kind: SemanticKind }> = ({ kind }) => {
 export interface LessonPracticeMapping {
   section: string;
   topic?: string;
+  topics?: string[];
   subtopic?: string;
+  subtopicPrefixes?: string[];
   chapterId?: string;
   level?: string;
 }
@@ -300,13 +307,19 @@ export function resolveLessonPracticeFilter(
   lesson: Pick<Lesson, 'id' | 'title' | 'module' | 'levels' | 'practiceFilter'>,
 ): LessonPracticeMapping {
   if (lesson.practiceFilter?.section) {
-    return {
-      section: lesson.practiceFilter.section,
-      topic: lesson.practiceFilter.topic || lesson.practiceFilter.subtopic,
-      subtopic: lesson.practiceFilter.subtopic,
-      chapterId: lesson.practiceFilter.chapterId || lesson.id,
-      level: lesson.practiceFilter.levels?.length === 1 ? lesson.practiceFilter.levels[0] : undefined,
-    };
+    const canonical = resolveCanonicalPracticeFilter(lesson);
+    if (canonical) {
+      return {
+        section: canonical.section,
+        topic: canonical.topic,
+        topics: canonical.topics,
+        subtopic: canonical.subtopic,
+        subtopicPrefixes: canonical.subtopicPrefixes,
+        // NEVER force lesson.id as chapterId when practiceFilter omits chapterId!
+        chapterId: canonical.chapterId,
+        level: canonical.level,
+      };
+    }
   }
 
   const exact = EXACT_LESSON_PRACTICE_MAP[lesson.id];
@@ -353,7 +366,15 @@ export function buildTopicPracticeUrl(
   qs.set('module', moduleSlug);
   qs.set('lesson', lesson.id);
   qs.set('section', mapping.section);
-  if (mapping.topic) qs.set('topic', mapping.topic);
+  // Use repeated `topic` params (NEVER comma-split, since topics like "Speed, Time and Distance" contain commas).
+  if (mapping.topics?.length) {
+    for (const t of mapping.topics) qs.append('topic', t);
+  } else if (mapping.topic) {
+    qs.set('topic', mapping.topic);
+  }
+  if (mapping.subtopicPrefixes?.length) {
+    for (const p of mapping.subtopicPrefixes) qs.append('subtopicPrefix', p);
+  }
   if (mapping.chapterId) qs.set('chapter', mapping.chapterId);
   qs.set('level', lvl);
   qs.set('autostart', '1');
@@ -697,25 +718,29 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
 
   useEffect(() => {
     let active = true;
-    const pf = lesson?.practiceFilter;
-    if (!pf?.section || pf.section === 'all' || typeof contentService.getQuestionSection !== 'function') {
+    const filter = lesson ? resolveCanonicalPracticeFilter(lesson) : null;
+    if (!filter || filter.section === 'all' || typeof contentService.getQuestionSection !== 'function') {
       setRelatedMcqCount(null);
       return;
     }
     contentService
-      .getQuestionSection(pf.section)
+      .getQuestionSection(filter.section)
       .then((qs) => {
         if (!active) return;
-        const matched = qs.filter((q) => {
-          if (pf.chapterId) return q.chapterId === pf.chapterId;
-          if (pf.topic) return (q.topic || q.subtopic || '').toLowerCase() === pf.topic.toLowerCase();
-          return true;
-        });
+        const matched = dedupeQuestionsById(qs.filter((q) => matchesPracticeFilter(q, filter, { ignoreLevel: true })));
         setRelatedMcqCount(matched.length);
       })
       .catch(() => { if (active) setRelatedMcqCount(null); });
     return () => { active = false; };
-  }, [lesson?.id, lesson?.practiceFilter?.section, lesson?.practiceFilter?.chapterId, lesson?.practiceFilter?.topic]);
+  }, [
+    lesson?.id,
+    lesson?.practiceFilter?.section,
+    lesson?.practiceFilter?.chapterId,
+    lesson?.practiceFilter?.topic,
+    lesson?.practiceFilter?.topics?.join('\u0000'),
+    lesson?.practiceFilter?.subtopic,
+    lesson?.practiceFilter?.subtopicPrefixes?.join('\u0000'),
+  ]);
 
   if (!mod || !lesson) return <div className="card p-6 text-sm text-muted">Loading lesson...</div>;
 
@@ -1216,9 +1241,17 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
                   Continue reading
                 </button>
               )}
-              <Link to={topicPracticeUrl} className="btn-teal py-1.5 px-3.5 text-xs whitespace-nowrap">
-                <Sparkles className="w-4 h-4 shrink-0" /> Practise Related MCQs{relatedMcqCount !== null ? ` (${relatedMcqCount})` : ''}
-              </Link>
+              {lesson.practiceFilter?.section ? (
+                relatedMcqCount === 0 ? (
+                  <button type="button" disabled className="btn-ghost py-1.5 px-3.5 text-xs whitespace-nowrap opacity-60 cursor-not-allowed" title="No matching MCQs available for this lesson yet">
+                    <Sparkles className="w-4 h-4 shrink-0" /> Practise Related MCQs (0)
+                  </button>
+                ) : (
+                  <Link to={topicPracticeUrl} className="btn-teal py-1.5 px-3.5 text-xs whitespace-nowrap">
+                    <Sparkles className="w-4 h-4 shrink-0" /> Practise Related MCQs{relatedMcqCount !== null ? ` (${relatedMcqCount})` : ''}
+                  </Link>
+                )
+              ) : null}
             </div>
           </div>
 
@@ -1366,9 +1399,17 @@ export const StudyLessonPage: React.FC<StudyLessonProps> = ({ defaultModuleSlug 
             {prevLesson ? (
               <Link to={`/study/${moduleSlug}/${prevLesson.id}`} className="btn-ghost text-xs"><ChevronLeft className="w-4 h-4" /> Previous</Link>
             ) : <span />}
-            <Link to={topicPracticeUrl} className="btn-teal text-xs">
-              <Sparkles className="w-3.5 h-3.5" /> Practise Related MCQs
-            </Link>
+            {lesson.practiceFilter?.section ? (
+              relatedMcqCount === 0 ? (
+                <button type="button" disabled className="btn-ghost text-xs opacity-60 cursor-not-allowed">
+                  <Sparkles className="w-3.5 h-3.5" /> Practise Related MCQs (0)
+                </button>
+              ) : (
+                <Link to={topicPracticeUrl} className="btn-teal text-xs">
+                  <Sparkles className="w-3.5 h-3.5" /> Practise Related MCQs{relatedMcqCount !== null ? ` (${relatedMcqCount})` : ''}
+                </Link>
+              )
+            ) : <span />}
             {nextLesson ? (
               <Link to={`/study/${moduleSlug}/${nextLesson.id}`} className="btn-primary text-xs">Next <ChevronRight className="w-4 h-4" /></Link>
             ) : <span />}
