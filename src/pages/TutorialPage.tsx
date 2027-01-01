@@ -150,7 +150,7 @@ const GUIDE_SECTIONS: GuideSection[] = [
   },
   {
     title: '10. Vocabulary, Comprehension, Bihar Special & CA',
-    badge: '955 Words + CA',
+    badge: '947 Words + CA',
     icon: Sparkles,
     to: '/vocabulary',
     cta: 'Open Vocabulary',
