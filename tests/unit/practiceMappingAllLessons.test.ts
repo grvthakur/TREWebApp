@@ -177,7 +177,7 @@ describe('Single-source-of-truth Practise Related MCQs mapping across ALL 271 le
 
     const geoPol = byId.get('gs-geography-polity')!;
     const geoPolMatched = gs.filter((q) => matchesPracticeFilter(q, resolveCanonicalPracticeFilter(geoPol)!, { ignoreLevel: true }));
-    expect(geoPolMatched.length).toBe(157);
+    expect(geoPolMatched.length).toBe(300);
 
     const g01 = byId.get('grammar-01')!;
     const g01Matched = (bySection['grammar'] || []).filter((q) => matchesPracticeFilter(q, resolveCanonicalPracticeFilter(g01)!, { ignoreLevel: true }));

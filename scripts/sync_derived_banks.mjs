@@ -56,6 +56,10 @@ const SYNC_OPTIONAL_FIELDS = [
   'topic',
   'chapterId',
   'chapterTitle',
+  'passage',
+  'passageTitle',
+  'passageId',
+  'mathCategory',
   'sourceRef',
   'solutionSteps',
   'verificationStatus',
@@ -85,6 +89,11 @@ function mergeEmbeddedQuestion(embedded, canonical) {
   for (const key of SYNC_OPTIONAL_FIELDS) {
     if (canonical[key] !== undefined) {
       updated[key] = structuredClone(canonical[key]);
+    } else if (
+      (key === 'passage' || key === 'passageTitle' || key === 'passageId') &&
+      embedded[key] !== undefined
+    ) {
+      updated[key] = structuredClone(embedded[key]);
     }
   }
 

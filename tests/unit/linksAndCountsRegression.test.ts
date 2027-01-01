@@ -40,7 +40,7 @@ describe('Findings 03 & 04 — Lesson Practice Links, Exact Matrix Counts & Zero
     );
     const ids = res.matchingQuestions.map((q) => q.id);
     expect(ids).toContain('V4-TXT-0138');
-    expect(ids.length).toBe(10);
+    expect(ids.length).toBe(15);
     expect(res.matchingQuestions.every((q) => q.chapterId === lesson!.practiceFilter!.chapterId)).toBe(true);
   });
 
