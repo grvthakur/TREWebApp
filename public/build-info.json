@@ -2,20 +2,20 @@
   "appVersion": "1.0.0",
   "environment": "Local Development",
   "branch": "main",
-  "fullSha": "04d2bae444a06a9d8d98903a2b94e4b111de1af0",
-  "shortSha": "04d2bae",
-  "commitMessage": "fix(vocab): remove 8 corrupted PDF TOC rows (VOC-0001..0008), sync search index (955 -> 947 words)",
-  "commitDate": "2027-01-01T14:51:14+05:30",
-  "builtAt": "2027-01-01T09:46:56.517Z",
+  "fullSha": "5cd14d17d2a160a9fded104eaa124572783a6c4d",
+  "shortSha": "5cd14d1",
+  "commitMessage": "feat(content,mocks): integrate 2,621 MCQs (9,004->11,625, needs-review), register 20 Panorama I chapters, repair 62 mock passages, fix sync_derived_banks, rebalance 60 mocks (v2)",
+  "commitDate": "2027-01-01T15:18:04+05:30",
+  "builtAt": "2027-01-01T10:32:47.310Z",
   "deployedAt": null,
   "deploymentStatus": "Local Build",
   "workflowRunNumber": null,
   "workflowUrl": "https://github.com/grvthakur/TREWebApp/actions",
   "repositoryUrl": "https://github.com/grvthakur/TREWebApp",
-  "commitUrl": "https://github.com/grvthakur/TREWebApp/commit/04d2bae444a06a9d8d98903a2b94e4b111de1af0",
+  "commitUrl": "https://github.com/grvthakur/TREWebApp/commit/5cd14d17d2a160a9fded104eaa124572783a6c4d",
   "latestChangesUrl": "https://github.com/grvthakur/TREWebApp/commits/main",
   "stats": {
-    "totalUniqueMcqs": 11625,
+    "totalUniqueMcqs": 12468,
     "officialPyqs": 520,
     "studyLessons": 271,
     "textbooks": 19,
@@ -25,6 +25,6 @@
     "weeklyTests": 12,
     "generalStudiesQuestions": 2598,
     "mathAndReasoningQuestions": 1048,
-    "englishSubjectQuestions": 8127
+    "englishSubjectQuestions": 8970
   }
 }

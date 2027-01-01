@@ -104,6 +104,11 @@ export interface VocabItem {
   synAntRaw: string;
   example: string;
   letter: string;
+  ipaUs?: string;
+  priorityTier?: number;
+  revisionDay?: number;
+  partOfSpeech?: string;
+  pyqIds?: string[];
 }
 
 export interface LessonRuleExample {
